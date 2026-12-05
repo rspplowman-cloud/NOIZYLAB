@@ -1,0 +1,285 @@
+{
+  "checked": "2026-12-05",
+  "versions": {
+    "npm:cloudflare": "7.5.0",
+    "npm:cf": "1.0.0-rc.7",
+    "npm:wrangler": "4.171.0",
+    "npm:create-cloudflare": "2.75.4",
+    "npm:workerd": "1.20261203.1",
+    "npm:miniflare": "4.20260730.0",
+    "npm:@cloudflare/workers-types": "5.20261203.1",
+    "npm:@cloudflare/vite-plugin": "1.72.1",
+    "npm:@cloudflare/vitest-plugin": "1.10.3",
+    "npm:agents": "0.35.0",
+    "npm:@cloudflare/ai-chat": "0.12.4",
+    "npm:@cloudflare/think": "0.25.0",
+    "npm:@cloudflare/sandbox": "1.0.3",
+    "npm:@cloudflare/puppeteer": "2.0.1",
+    "npm:@cloudflare/playwright": "1.4.0",
+    "npm:@cloudflare/containers": "0.3.7",
+    "npm:@cloudflare/flagship": "0.7.0",
+    "npm:@cloudflare/workers-oauth-provider": "1.4.0",
+    "npm:workers-ai-provider": "4.0.1",
+    "npm:@cloudflare/kv-asset-handler": "0.5.1",
+    "npm:@cloudflare/realtimekit": "2.2.0",
+    "pypi:cloudflare": "5.11.0",
+    "pypi:cloudflare-flagship": "0.7.0",
+    "go:github.com/cloudflare/cloudflare-go/v7": "v7.16.0",
+    "terraform:cloudflare/cloudflare": "5.30.0",
+    "github_releases:cloudflare/cloudflared": "2026.12.0",
+    "github_releases:cloudflare/mcp-server-cloudflare": "docs-ai-search@0.5.0",
+    "github_releases:cloudflare/workers-sdk": "@cloudflare/vite-plugin@1.72.1"
+  },
+  "changelog": [
+    {
+      "title": "AI Gateway - Control spend and model access with AI Gateway policies",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-04-policies/",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Browser Run - Kitesurf adds WebMCP updates, custom elements, and rendering improvements",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-04-kitesurf-updates/",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare Fundamentals - Recover access to your User Profile after losing your 2FA device.",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-self-serve-user-recovery/",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "K2 - Lower latency and higher throughput for K2 Consume",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-04-consume-latency/",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Basin Catalog, Basin - Basin Catalog now supports object-level role-based access control",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-basin-catalog-object-rbac/",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Basin SQL, Basin - Basin SQL JSON functions now support documents up to 16 MiB",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-json-document-size-limit-increase/",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Stream, Queues - Subscribe to Stream events with Queues",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-event-subscriptions/",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare Tunnel, Cloudflare Tunnel for SASE - Disconnect Cloudflare Tunnel replicas from the dashboard",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-disconnect-replicas-dashboard/",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Workers, Durable Objects - Self-host Workers and Durable Objects with workerd clustering (experimental)",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects/",
+      "date": "Thu, 03 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "AI Gateway - Route requests to any provider that offers a model with multi-provider routing",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-multi-provider-routing/",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloud Workload Security - Cloud Workload Security supports Google Cloud",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-google-cloud-support/",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare WAN, Magic Transit, Cloudflare One - Control static route redistribution to BGP peers",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-static-route-redistribution/",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Stream - Clip videos, get caption files, and customize signed tokens with the Stream binding",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-stream-binding-clips-captions-tokens/",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Turnstile - Turnstile in China",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-02-turnstile-in-china/",
+      "date": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare One Client - Cloudflare One Client for Windows (version 2026.9.4083.0)",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-warp-windows-ga/",
+      "date": "Tue, 01 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare Network Firewall, Magic Transit, Cloudflare WAN - Rate limiting supported in Unified Routing",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-unified-routing-rate-limiting/",
+      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "R2 - R2 default bandwidth limit",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-r2-bandwidth-limit/",
+      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "WAF - WAF Release - 2026-12-01",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/",
+      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "WAF - WAF Release - Scheduled changes for 2026-12-08",
+      "link": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/",
+      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Workers - The Temporal API is now available in Workers",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-temporal-api/",
+      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare One Client - Cloudflare One Client for Linux (version 2026.9.3927.0)",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-linux-ga/",
+      "date": "Mon, 30 Nov 2026 15:27:17 GMT"
+    },
+    {
+      "title": "Cloudflare One Client - Cloudflare One Client for Windows (version 2026.9.3927.0)",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-windows-ga/",
+      "date": "Mon, 30 Nov 2026 15:13:29 GMT"
+    },
+    {
+      "title": "Cloudflare One Client - Cloudflare One Client for macOS (version 2026.9.3927.0)",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-macos-ga/",
+      "date": "Mon, 30 Nov 2026 15:12:20 GMT"
+    },
+    {
+      "title": "AI Gateway - Send up to 10 custom metadata entries per request",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-custom-metadata-limit/",
+      "date": "Mon, 30 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "BYOIP - Bring your own ASN with BYOIP",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-bring-your-own-asn/",
+      "date": "Mon, 30 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Load Balancing, Data Localization Suite - Load balancing analytics available with Customer Metadata Boundary set to EU",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-cmb-eu-analytics/",
+      "date": "Mon, 30 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Workers - Reject redirects in Workers fetch requests",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-28-fetch-redirect-error/",
+      "date": "Sat, 28 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Rules - Use IP and ASN lists in response-side and other CDN rule filters",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-27-ip-asn-lists-cdn-phases/",
+      "date": "Fri, 27 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Rules - Inspect multipart part headers, preambles, and empty parts",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-27-multipart-inspection-fields/",
+      "date": "Fri, 27 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Rules - Match response cookies by name in Rules expressions",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-27-parsed-response-cookies/",
+      "date": "Fri, 27 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Rules - Sign storage requests with HMAC and automatic UTC dates",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-27-sigv4-hmac-date-functions/",
+      "date": "Fri, 27 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "AI Search - Introducing Search for Agents",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Basin Pipelines, Basin - Pipelines Sink credentials can now be updated",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-update-sink-credentials-and-pipelines/",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Billing, Cloudflare CLI, Agents - Activate Cloudflare subscriptions from the CLI and MCP",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-activate-pay-as-you-go-cli-mcp/",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare One Appliance, Cloudflare One, Cloudflare WAN - Reach overlapping remote networks with DNAT translations on Cloudflare One Appliance",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-appliance-dnat-translations/",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare One Appliance, Cloudflare One, Cloudflare WAN - Prioritized traffic now takes effect on congested WAN circuits for Cloudflare One Appliance",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-appliance-qos-provisioned-bandwidth/",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "D1 - D1 Insights index recommendations",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-d1-index-recommendations/",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare Images, Workers - URL-based image optimization in Workers",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-worker-scoped-url-transformations/",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Workers for Platforms - Dispatch namespace names now follow Worker naming rules",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-dispatch-namespace-naming-rules/",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cache - Range requests respect client Accept-Encoding",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-range-requests-content-encoding/",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Email Service - Email Sending is now available on the Workers Free plan",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-email-sending-workers-free/",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare Fundamentals - Set up two-factor authentication without a password",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-2fa-enrollment-email-verification/",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare Images - Automatic AVIF conversion with Polish",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-avif-in-polish/",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Spectrum - Connect clients that require ALPN to Spectrum applications",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-edge-alpn/",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "WAF - Updated prompt logging for AI Security for Apps",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-ai-security-prompt-logging/",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "WAF - WAF Emergency Release - 2026-11-24",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-24-emergency-waf-release/",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare CLI - Send feedback from the Cloudflare CLI and MCP",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-23-agent-feedback/",
+      "date": "Mon, 23 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "DNS - DNS settings endpoints remove deprecated Foundation DNS boolean",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-23-remove-foundation-dns-boolean/",
+      "date": "Mon, 23 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare Images - Expanded support for EXIF, XMP, and IPTC-IIM metadata in Images",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-23-expanded-metadata-preservation/",
+      "date": "Mon, 23 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "title": "K2 - K2 metrics in the dashboard and GraphQL Analytics API",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-11-23-k2-metrics/",
+      "date": "Mon, 23 Nov 2026 00:00:00 GMT"
+    }
+  ]
+}
