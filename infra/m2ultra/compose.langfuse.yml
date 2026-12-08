@@ -1,0 +1,176 @@
+# NOIZY Langfuse: LLM tracing, prompts and evals for GABRIEL, LUCY, NOIZYARMY and n8n.
+#
+# Based on the official file: github.com/langfuse/langfuse/blob/main/docker-compose.yml
+# (read 2026-12-08, release v4.95.0). Changes for NOIZY:
+#   - every port binds to 127.0.0.1; the only way in from outside is the Cloudflare Tunnel
+#   - no default secrets: compose refuses to start if a secret is missing from .env.langfuse
+#   - telemetry to Langfuse GmbH is off
+#   - backing services get NOIZY-unique names (lf-*) and a private network, so they never
+#     clash with other stacks on noizy-mesh; only langfuse-web joins noizy-mesh
+#   - the optional AI gateway is left out (one provider, one job: models stay on Ollama)
+#   - resource limits, per doctrine/LIGHTNING_AND_RAIN.md
+#
+# Start:  docker compose -f compose.langfuse.yml --env-file .env.langfuse up -d
+# killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+
+name: noizy-langfuse
+
+x-langfuse-env: &langfuse-env
+  NEXTAUTH_URL: https://${LANGFUSE_PUBLIC_HOST:?set LANGFUSE_PUBLIC_HOST in .env.langfuse}
+  DATABASE_URL: postgresql://langfuse:${LF_POSTGRES_PASSWORD:?set LF_POSTGRES_PASSWORD}@lf-postgres:5432/langfuse
+  SALT: ${LF_SALT:?set LF_SALT}
+  ENCRYPTION_KEY: ${LF_ENCRYPTION_KEY:?set LF_ENCRYPTION_KEY (openssl rand -hex 32)}
+  TELEMETRY_ENABLED: "false"
+  LANGFUSE_ENABLE_EXPERIMENTAL_FEATURES: "false"
+  # Model connections may only reach the Mac's own model server (Ollama), nothing else.
+  LANGFUSE_LLM_CONNECTION_ALLOWED_HOSTS: ${LF_LLM_ALLOWED_HOSTS:-host.docker.internal}
+  CLICKHOUSE_MIGRATION_URL: clickhouse://lf-clickhouse:9000
+  CLICKHOUSE_URL: http://lf-clickhouse:8123
+  CLICKHOUSE_USER: clickhouse
+  CLICKHOUSE_PASSWORD: ${LF_CLICKHOUSE_PASSWORD:?set LF_CLICKHOUSE_PASSWORD}
+  CLICKHOUSE_CLUSTER_ENABLED: "false"
+  LANGFUSE_S3_EVENT_UPLOAD_BUCKET: langfuse
+  LANGFUSE_S3_EVENT_UPLOAD_REGION: auto
+  LANGFUSE_S3_EVENT_UPLOAD_ACCESS_KEY_ID: minio
+  LANGFUSE_S3_EVENT_UPLOAD_SECRET_ACCESS_KEY: ${LF_MINIO_PASSWORD:?set LF_MINIO_PASSWORD}
+  LANGFUSE_S3_EVENT_UPLOAD_ENDPOINT: http://lf-minio:9000
+  LANGFUSE_S3_EVENT_UPLOAD_FORCE_PATH_STYLE: "true"
+  LANGFUSE_S3_EVENT_UPLOAD_PREFIX: events/
+  LANGFUSE_S3_MEDIA_UPLOAD_BUCKET: langfuse
+  LANGFUSE_S3_MEDIA_UPLOAD_REGION: auto
+  LANGFUSE_S3_MEDIA_UPLOAD_ACCESS_KEY_ID: minio
+  LANGFUSE_S3_MEDIA_UPLOAD_SECRET_ACCESS_KEY: ${LF_MINIO_PASSWORD}
+  LANGFUSE_S3_MEDIA_UPLOAD_ENDPOINT: http://lf-minio:9000
+  LANGFUSE_S3_MEDIA_UPLOAD_FORCE_PATH_STYLE: "true"
+  LANGFUSE_S3_MEDIA_UPLOAD_PREFIX: media/
+  REDIS_HOST: lf-redis
+  REDIS_PORT: "6379"
+  REDIS_AUTH: ${LF_REDIS_PASSWORD:?set LF_REDIS_PASSWORD}
+
+x-depends: &depends
+  lf-postgres: { condition: service_healthy }
+  lf-minio: { condition: service_healthy }
+  lf-redis: { condition: service_healthy }
+  lf-clickhouse: { condition: service_healthy }
+
+services:
+  langfuse-worker:
+    image: docker.langfuse.com/langfuse/langfuse-worker:${LANGFUSE_TAG:?set LANGFUSE_TAG in .env.langfuse}
+    restart: unless-stopped
+    deploy: { resources: { limits: { cpus: "2", memory: 4G } } }
+    depends_on: *depends
+    environment: *langfuse-env
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    # noizy-mesh as well: LLM-as-judge evals reach Ollama on the Mac (internal networks cannot).
+    networks: [langfuse-private, noizy-mesh]
+
+  langfuse-web:
+    image: docker.langfuse.com/langfuse/langfuse:${LANGFUSE_TAG}
+    restart: unless-stopped
+    deploy: { resources: { limits: { cpus: "2", memory: 4G } } }
+    depends_on: *depends
+    ports:
+      # Host 3100 -> Langfuse's own 3000 inside the container (3000 inside is not Forgejo's).
+      - "127.0.0.1:3100:3000"
+    environment:
+      <<: *langfuse-env
+      NEXTAUTH_SECRET: ${LF_NEXTAUTH_SECRET:?set LF_NEXTAUTH_SECRET}
+      # Browsers upload media through the tunnel name; containers use the inside address.
+      LANGFUSE_S3_MEDIA_UPLOAD_ENDPOINT: https://${LANGFUSE_MEDIA_PUBLIC_HOST:?set LANGFUSE_MEDIA_PUBLIC_HOST}
+      LANGFUSE_S3_MEDIA_UPLOAD_INTERNAL_ENDPOINT: http://lf-minio:9000
+      # One-person show: no public sign-up. The first user is created from .env.langfuse.
+      AUTH_DISABLE_SIGNUP: "true"
+      LANGFUSE_INIT_ORG_ID: noizy
+      LANGFUSE_INIT_ORG_NAME: NOIZY
+      LANGFUSE_INIT_PROJECT_ID: noizyworld
+      LANGFUSE_INIT_PROJECT_NAME: NOIZYWORLD
+      LANGFUSE_INIT_USER_EMAIL: ${LF_ADMIN_EMAIL:?set LF_ADMIN_EMAIL}
+      LANGFUSE_INIT_USER_NAME: RSP_001
+      LANGFUSE_INIT_USER_PASSWORD: ${LF_ADMIN_PASSWORD:?set LF_ADMIN_PASSWORD}
+      # One trusted proxy in front: cloudflared.
+      LANGFUSE_TRUSTED_PROXY_COUNT: "1"
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    networks: [langfuse-private, noizy-mesh]
+
+  lf-clickhouse:
+    image: docker.io/clickhouse/clickhouse-server:${LF_CLICKHOUSE_TAG:?set LF_CLICKHOUSE_TAG}
+    restart: unless-stopped
+    deploy: { resources: { limits: { cpus: "2", memory: 6G } } }
+    user: "101:101"
+    environment:
+      CLICKHOUSE_DB: default
+      CLICKHOUSE_USER: clickhouse
+      CLICKHOUSE_PASSWORD: ${LF_CLICKHOUSE_PASSWORD}
+    volumes:
+      - ${LF_DATA_DIR:?set LF_DATA_DIR}/clickhouse:/var/lib/clickhouse
+      - ${LF_DATA_DIR}/clickhouse-logs:/var/log/clickhouse-server
+    healthcheck:
+      test: wget --no-verbose --tries=1 --spider http://localhost:8123/ping || exit 1
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks: [langfuse-private]
+
+  lf-minio:
+    # Chainguard's free images publish only "latest". Pin by digest in .env.langfuse
+    # (e.g. LF_MINIO_TAG=latest@sha256:...) so it never changes silently.
+    image: cgr.dev/chainguard/minio:${LF_MINIO_TAG:?set LF_MINIO_TAG}
+    restart: unless-stopped
+    deploy: { resources: { limits: { cpus: "1", memory: 1G } } }
+    entrypoint: sh
+    # Make the 'langfuse' bucket before the server starts.
+    command: -c 'mkdir -p /data/langfuse && minio server --address ":9000" --console-address ":9001" /data'
+    environment:
+      MINIO_ROOT_USER: minio
+      MINIO_ROOT_PASSWORD: ${LF_MINIO_PASSWORD}
+    ports:
+      # Media uploads reach this through the tunnel (LANGFUSE_MEDIA_PUBLIC_HOST).
+      - "127.0.0.1:9090:9000"
+    volumes:
+      - ${LF_DATA_DIR}/minio:/data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 2s
+      timeout: 5s
+      retries: 10
+    networks: [langfuse-private, noizy-mesh]
+
+  lf-redis:
+    image: docker.io/redis:${LF_REDIS_TAG:?set LF_REDIS_TAG}
+    restart: unless-stopped
+    deploy: { resources: { limits: { cpus: "1", memory: 1G } } }
+    command: --requirepass ${LF_REDIS_PASSWORD} --maxmemory-policy noeviction
+    volumes:
+      - ${LF_DATA_DIR}/redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${LF_REDIS_PASSWORD}", "--no-auth-warning", "ping"]
+      interval: 3s
+      timeout: 10s
+      retries: 10
+    networks: [langfuse-private]
+
+  lf-postgres:
+    image: docker.io/postgres:${LF_POSTGRES_TAG:?set LF_POSTGRES_TAG}
+    restart: unless-stopped
+    deploy: { resources: { limits: { cpus: "1", memory: 2G } } }
+    environment:
+      POSTGRES_USER: langfuse
+      POSTGRES_PASSWORD: ${LF_POSTGRES_PASSWORD}
+      POSTGRES_DB: langfuse
+      TZ: UTC
+      PGTZ: UTC
+    volumes:
+      - ${LF_DATA_DIR}/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U langfuse"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+    networks: [langfuse-private]
+
+networks:
+  langfuse-private:
+    internal: true
+  noizy-mesh:
+    name: noizy-mesh
+    external: true

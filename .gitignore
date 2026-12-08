@@ -7,9 +7,11 @@ docs/cloudflare/CF-WATCH-REPORT.md
 node_modules/
 dist/
 
-# Local secrets
+# Local secrets (every .env file; only the .example templates are committed)
 .env
+.env.*
 !.env.example
+!.env.*.example
 
 # Private notes export (never commit)
 notes-export/

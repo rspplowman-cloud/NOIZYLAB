@@ -8,7 +8,7 @@ it is already in `infra/m2ultra/docker-compose.yml` at `git.noizylab.ca`.
 
 | File | What it does |
 |---|---|
-| `forgejo_mirror.mjs` | Makes a **private pull mirror** in Forgejo for each repo in `repos.json`. Forgejo keeps them up to date. |
+| `forgejo_mirror.mjs` | Makes a **private pull mirror** in Forgejo for each repo in `repos.json`. Forgejo keeps them up to date. A name used by two GitHub owners gets the owner added (`FISHMUSICINC--RSPNOIZY`), so no copy is skipped. |
 | `notion_export.mjs` | Exports every Notion page to Markdown (uses `notion-to-md`, ISC). Fixes NOIZY names in the copies only. Skips unchanged pages. |
 | `sync.sh` | Daily runner: Notion export, then commit and push to `NOIZY/NOIZY-NOTION` on Forgejo. |
 

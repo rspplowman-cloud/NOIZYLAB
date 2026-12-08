@@ -2,6 +2,9 @@
 
 n8n, Qdrant and Forgejo in Docker. Cloudflare Tunnel for HTTPS. Models run natively on the Mac.
 
+- **Enterprise add-ons** (Langfuse, Mastodon, PyRIT): `ENTERPRISE-STACK.md`.
+- **The whole business on one page:** `docs/enterprise/FERRIS-WHEEL.md`.
+
 ## What runs where
 
 | Service | Where | Local address | Public address |
