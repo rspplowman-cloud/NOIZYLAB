@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NOIZY developer feeds for Thunderbird (File → New → Feed Account → Manage Subscriptions → Import).
+     Read-only news. Checked 2026-12-08: Apple, Forgejo and Thunderbird feeds answered 200.
+     GitHub release feeds use GitHub's standard /releases.atom address (not reachable from the build machine). -->
+<opml version="2.0">
+  <head><title>NOIZY developer feeds</title></head>
+  <body>
+    <outline text="Apple">
+      <outline type="rss" text="Apple Developer News" xmlUrl="https://developer.apple.com/news/rss/news.rss"/>
+      <outline type="rss" text="Apple Developer Releases" xmlUrl="https://developer.apple.com/news/releases/rss/releases.rss"/>
+    </outline>
+    <outline text="Anthropic">
+      <outline type="rss" text="Claude Code releases" xmlUrl="https://github.com/anthropics/claude-code/releases.atom"/>
+      <outline type="rss" text="Anthropic TypeScript SDK releases" xmlUrl="https://github.com/anthropics/anthropic-sdk-typescript/releases.atom"/>
+      <outline type="rss" text="Claude Agent SDK (TypeScript) releases" xmlUrl="https://github.com/anthropics/claude-agent-sdk-typescript/releases.atom"/>
+      <outline type="rss" text="MCP TypeScript SDK releases" xmlUrl="https://github.com/modelcontextprotocol/typescript-sdk/releases.atom"/>
+    </outline>
+    <outline text="The FOSS stack">
+      <outline type="rss" text="Forgejo releases" xmlUrl="https://codeberg.org/forgejo/forgejo/releases.rss"/>
+      <outline type="rss" text="n8n releases" xmlUrl="https://github.com/n8n-io/n8n/releases.atom"/>
+      <outline type="rss" text="Langfuse releases" xmlUrl="https://github.com/langfuse/langfuse/releases.atom"/>
+      <outline type="rss" text="Mastodon releases" xmlUrl="https://github.com/mastodon/mastodon/releases.atom"/>
+      <outline type="rss" text="PyRIT releases" xmlUrl="https://github.com/Azure/PyRIT/releases.atom"/>
+      <outline type="rss" text="markitdown releases" xmlUrl="https://github.com/microsoft/markitdown/releases.atom"/>
+      <outline type="rss" text="Thunderbird blog" xmlUrl="https://blog.thunderbird.net/feed/"/>
+    </outline>
+  </body>
+</opml>

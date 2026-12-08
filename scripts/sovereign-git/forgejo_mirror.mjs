@@ -15,10 +15,23 @@
 import { readFileSync } from "node:fs";
 import { halted } from "./lib.mjs";
 
+// Forgejo name for each repo. A name that appears under more than one GitHub owner
+// (e.g. RSPNOIZY/FISHMUSICINC and rspplowman-cloud/FISHMUSICINC) gets the owner added,
+// so no copy is silently skipped as "exists": FISHMUSICINC--RSPNOIZY, FISHMUSICINC--rspplowman-cloud.
+export function mirrorNames(repos) {
+  const count = {};
+  for (const full of repos) { const n = full.split("/")[1].toLowerCase(); count[n] = (count[n] || 0) + 1; }
+  return repos.map((full) => {
+    const [ghOwner, name] = full.split("/");
+    return count[name.toLowerCase()] > 1 ? `${name}--${ghOwner}` : name;
+  });
+}
+
 export async function plan({ repos, owner, base, token, fetchFn = fetch }) {
   const out = [];
-  for (const full of repos) {
-    const name = full.split("/")[1];
+  const names = mirrorNames(repos);
+  for (const [i, full] of repos.entries()) {
+    const name = names[i];
     const r = await fetchFn(`${base}/api/v1/repos/${owner}/${name}`, { headers: { authorization: `token ${token}` } });
     out.push({ full, name, action: r.status === 200 ? "exists" : "create" });
   }

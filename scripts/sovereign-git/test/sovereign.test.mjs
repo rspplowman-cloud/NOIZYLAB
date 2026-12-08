@@ -71,3 +71,14 @@ test("Notion export: dry run writes nothing; apply writes, repairs, and skips un
   assert.equal(readdirSync(out).length, 3); // 2 pages + index.json
   assert.equal(titleOf({ properties: {} }), "Untitled");
 });
+
+test("mirror names: a repo name under two owners keeps both copies", async () => {
+  const { mirrorNames } = await import("../forgejo_mirror.mjs");
+  assert.deepEqual(
+    mirrorNames(["RSPNOIZY/FISHMUSICINC", "rspplowman-cloud/FISHMUSICINC", "RSPNOIZY/NOIZYKIDZ", "NOIZYLAB-io/NOIZYLAB", "RSPNOIZY/noizylab"]),
+    ["FISHMUSICINC--RSPNOIZY", "FISHMUSICINC--rspplowman-cloud", "NOIZYKIDZ", "NOIZYLAB--NOIZYLAB-io", "noizylab--RSPNOIZY"],
+  );
+  const repos = JSON.parse((await import("node:fs")).readFileSync(new URL("../repos.json", import.meta.url), "utf8"));
+  const names = mirrorNames(repos);
+  assert.equal(new Set(names.map((n) => n.toLowerCase())).size, repos.length, "every repo gets its own Forgejo name");
+});

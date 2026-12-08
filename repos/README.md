@@ -29,3 +29,10 @@
 - Read `INHALE-REPORT.md`: what is kept, what was removed, and why.
 - Three stale `_mc96-common` copies removed (older versions of the live tree; nothing lost).
 - 16 risky scripts quarantined: `noizylab-io/QUARANTINE.md`.
+
+## Duplicates removed (2026-12-08)
+
+- **70 archived copies** in `noizylab-io/` were byte-identical to a live copy. They were removed.
+- **Rule:** only copies inside `archive/`, `downloads-backup/`, `root_backup/` or `imports_*/` folders, and only when an identical copy stays.
+- **Every removal and the copy kept:** `noizylab-io/DEDUPE-2026-12-08.tsv`. Nothing is lost: each file is also in git history.
+- `scripts/hygiene/check.py` stops new archived duplicates.

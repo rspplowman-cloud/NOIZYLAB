@@ -1,4 +1,4 @@
-# NOIZYLAB ⭐ CANONICAL REPOSITORY
+# NOIZYLAB: the canonical repository
 
 > *Experimental research lab and shared tooling core for NOIZYWORLD.*
 > 
@@ -8,71 +8,32 @@ See [CANON.md](./CANON.md) for the full canonical declaration.
 
 ---
 
-## Repository Structure
+## Repository map
 
-```
-RSPNOIZY/NOIZYLAB/
-│
-├── CANON.md                        ← Canonical repo declaration
-├── README.md                       ← This file
-│
-├── _mc96-common/gabriel/           ← Shared Gabriel agent corpus
-│   ├── agents/                     ← Agent definitions
-│   ├── doctrine/                   ← Agent doctrine
-│   ├── ios/                        ← iOS scaffolding
-│   ├── mcp/                        ← MCP bridge
-│   ├── meta/                       ← Metadata
-│   ├── reference/                  ← Reference docs
-│   ├── rules/                      ← Rule sets
-│   ├── scripts/                    ← Automation scripts
-│   ├── skills/                     ← Skill definitions
-│   ├── source/                     ← Source modules
-│   └── ui/                         ← UI components (characters/ = GABRIEL + LUCY portraits)
-│
-├── noizyfish/lifeluv/              ← NOIZYFISH LIFELUV program
-│   ├── myfamily/                   ← myFAMILY.AI family share app
-│   ├── tokens/                     ← LLT pay-it-forward ledger (code)
-│   └── LIFELUV.md                  ← Full program doctrine + LLT Ledger definition
-│
-├── voice/                          ← Sovereign voice pipeline
-│   ├── consent/                    ← ConsentOracle + token logic
-│   ├── dazeflow/                   ← DAZEFLOW session tracking
-│   ├── engine/                     ← Synthesis engine
-│   ├── mcp/                        ← MCP voice bridge (voice-mcp-server.js)
-│   ├── router/                     ← MC96 routing layer
-│   └── index.ts                    ← Pipeline entry point
-│
-├── noizybkz/                       ← Free cloud small-business books (Worker + D1)
-│
-├── dreamchamber/                   ← DreamChamber: multi-agent creative room (API + MCP)
-│
-├── redteam/                        ← Red-team profiles, cases + harness (every agent starts here)
-│
-├── workers/                        ← Cloudflare Workers
-│   ├── halt/                       ← HALT switch
-│   └── reminders/                  ← Apple Reminders bridge
-│
-├── scripts/                        ← Ops scripts (cf-watch, firebase, halt, noizyhive, notes, prune00, vault, weather)
-│
-├── infra/m2ultra/                  ← M2Ultra Docker stack (n8n, Qdrant, Forgejo, Cloudflare Tunnel)
-│
-├── fishmusicinc/                   ← FISHMUSICINC absorbed here
-│   └── README.md                   ← Full brand doctrine + infra
-│
-├── heaven/                         ← HEAVEN consent kernel
-│   └── README.md                   ← API docs + deploy guide
-│
-├── governance/                     ← Empire doctrine
-│   ├── GOSPEL.md                   ← Core doctrine + sacred laws
-│   └── BRAND_MAP.md                ← All brands + domains + infra
-│
-├── docs/                           ← Operational documentation
-│   ├── README.md                   ← Index of every doc
-│   └── OPERATIONS_MANUAL.md        ← Quick ref + deploy commands
-│
-└── schemas/                        ← MC96 + consent schemas
-    └── README.md                   ← Schema definitions
-```
+One folder, one job. Every doc is listed in [docs/README.md](./docs/README.md).
+
+| Folder | Its one job |
+|---|---|
+| `docs/` | Plans, runbooks and decisions. **Start at `docs/README.md`** |
+| `governance/` | Doctrine: GOSPEL and the brand map |
+| `redteam/` | Where every agent starts: profiles, cases, harness, PyRIT |
+| `_mc96-common/gabriel/` | GABRIEL and LUCY: agents, doctrine, MCP servers, skills, portraits |
+| `services/` | Hub code: ledger, covenant-math, NOIZYCONTACT, NOIZYSTRMZ, NOIZYARMY, bots, bridge, voice, talk |
+| `workers/` | Cloudflare Workers: HALT, reminders |
+| `heaven/` | HEAVEN, the consent kernel |
+| `voice/` | Sovereign voice pipeline: consent, engine, router |
+| `noizybkz/` | The books: Worker + D1 |
+| `dreamchamber/` | The creative room: API + MCP |
+| `noizyfish/` | LIFELUV, myFAMILY.AI, the LLT ledger |
+| `fishmusicinc/` | FISHMUSICINC brand doctrine |
+| `apple/`, `apps/` | Siri and iPhone (NOIZYIntents), GABRIEL's avatar |
+| `sites/` | Draft web pages (not live) |
+| `infra/` | M2Ultra Docker stacks, Thunderbird feeds, Warp |
+| `scripts/` | Ops tools: domain audit, hygiene, markdown, notes, sovereign-git, HALT and more |
+| `schemas/`, `evals/` | Data schemas; evaluation sets |
+| `repos/` | Older NOIZY repos, brought home as files (lineage; read only) |
+
+**Kept clean by** `scripts/hygiene/check.py`, which runs on every pull request.
 
 ---
 

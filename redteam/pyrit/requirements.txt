@@ -1,0 +1,2 @@
+# PyRIT, pinned. Checked on PyPI 2026-12-08. MIT licence.
+pyrit==1.2.1

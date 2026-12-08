@@ -1,0 +1,19 @@
+# Hygiene: docs index complete, no junk, no secret-shaped strings, no archived duplicates.
+# Read-only, free, under a minute.
+name: hygiene
+on:
+  pull_request:
+  workflow_dispatch:
+concurrency:
+  group: hygiene-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Hygiene check
+        run: python3 scripts/hygiene/check.py
