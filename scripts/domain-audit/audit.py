@@ -54,6 +54,7 @@ def audit(d):
         r[t] = dns(d, t)
     r["DMARC"] = dns("_dmarc." + d, "TXT")
     r["www"] = dns("www." + d, "CNAME")
+    r["autodiscover"] = dns("autodiscover." + d, "CNAME")
     txt = r["TXT"].get("answers", [])
     r["spf"] = next((t.strip('"') for t in txt if "v=spf1" in t), "")
     r["dmarc"] = next((t.strip('"') for t in r["DMARC"].get("answers", []) if "v=DMARC1" in t), "")
@@ -66,6 +67,11 @@ def audit(d):
                    else "Google/Squarespace" if "googledomains" in ns else "Netlify (NS1)" if "nsone.net" in ns
                    else "NameBright parking" if "namebright" in ns else "Bluehost parking (expired)" if "domainparkingserver" in ns
                    else ("other: " + ns[:60]) if ns else "none")
+    # Microsoft 365 traces: a tenant ownership record (MS=ms...) or Outlook autodiscover.
+    ms = [t.strip('"') for t in txt if t.strip('"').startswith("MS=")]
+    if "outlook" in " ".join(r["autodiscover"].get("answers", [])).lower():
+        ms.append("autodiscover->outlook")
+    r["ms_tenant"] = ms
     exp = r["rdap"].get("expires")
     if exp:
         days = (dt.date.fromisoformat(exp) - dt.date.today()).days
@@ -81,4 +87,5 @@ if __name__ == "__main__":
         a = r["rdap"]
         print(f'{r["domain"]:20} {"REG" if a.get("registered") else "FREE" if a.get("registered") is False else "?":4} '
               f'{a.get("registrar","")[:22]:22} exp {a.get("expires",""):10} ({r.get("days_left","")}) '
-              f'DNS {r["dns_at"][:14]:14} mail {r["mail_to"][:26]:26} spf {"y" if r["spf"] else "-"} dmarc {"y" if r["dmarc"] else "-"}')
+              f'DNS {r["dns_at"][:14]:14} mail {r["mail_to"][:26]:26} spf {"y" if r["spf"] else "-"} dmarc {"y" if r["dmarc"] else "-"} '
+              f'ms {",".join(r["ms_tenant"]) or "-"}')

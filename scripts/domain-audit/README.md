@@ -16,3 +16,9 @@
 - Run it monthly, and after any DNS change.
 
 `killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+
+## The `ms` column
+
+- Shows Microsoft 365 traces: a tenant ownership record (`MS=ms...`) or autodiscover pointing at Outlook.
+- `-` means none. After the GoDaddy clean-up, every domain except a live Microsoft 365 one should show `-`.
+- Steps: `docs/domains/GODADDY-M365-AND-INFOMANIAK-MOVE.md`.
