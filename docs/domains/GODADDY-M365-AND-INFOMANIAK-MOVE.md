@@ -24,7 +24,7 @@
 
 | Domain | Registrar | DNS | Microsoft trace | Mail today |
 |---|---|---|---|---|
-| fishmusicinc.com (2003) | GoDaddy | Netlify (NS1) | **Live Microsoft 365**: MX, SPF and autodiscover point at Outlook | Real mail may be there |
+| fishmusicinc.com (2003) | GoDaddy | Netlify (NS1) | **Live Microsoft 365 in your own account** (`fishmusicinc.onmicrosoft.com`, made 30 Oct 2026), **not GoDaddy's**. See `FISHMUSICINC-MAIL-FIX.md` | Real mail may be there |
 | noizyfish.com (2025) | GoDaddy | Netlify (NS1) | None in DNS. Product in GoDaddy account | **None: all mail bounces** |
 | noizylab.ca (2025) | CentralNic Canada | Cloudflare | `MS=ms86233933` left in DNS | ImprovMX |
 | noizy.ai | GoDaddy | Cloudflare | None | Cloudflare Email Routing |
@@ -42,7 +42,7 @@ Do these on M2Ultra, signed in yourself. **Step 1 first:** without it, every lat
 3. **Cancel the Microsoft products in GoDaddy.**
    - GoDaddy → **My Products → Email & Office**. List every Microsoft 365 plan and trial, with its domain and mailbox.
    - For noizylab.ca and noizyfish.com: **Cancel**. Also turn off **auto-renew**.
-   - For fishmusicinc.com: cancel only after step 2 and once mail has a new home (section 4).
+   - fishmusicinc.com is **not** in GoDaddy: its Microsoft 365 is your own account. Handle it with `FISHMUSICINC-MAIL-FIX.md`.
 4. **Take the domains out of GoDaddy's Microsoft tenant.**
    - GoDaddy help: "Remove my email's domain from Microsoft". GoDaddy's support must do this when the tenant is theirs.
    - If they cannot: open a case with Microsoft 365 support. Ask them to release the domain, and prove you own it with a new TXT record.
@@ -92,9 +92,9 @@ Do these on M2Ultra, signed in yourself. **Step 1 first:** without it, every lat
 
 1. Section 2, steps 1 to 6.
 2. Open the Infomaniak account (login `rsp@noizy.ai`; save it in VAULT-OPS).
-3. Create the fishmusicinc.com mailboxes at Infomaniak. Import the backup from section 2, step 2.
-4. Point fishmusicinc.com mail at Infomaniak (MX, SPF, DKIM, DMARC). Send test mail both ways.
-5. Cancel Microsoft 365 for fishmusicinc.com in GoDaddy.
+3. Choose the fishmusicinc.com mail home (`FISHMUSICINC-MAIL-FIX.md`: iCloud, Microsoft 365 or Infomaniak). Import the backup from section 2, step 2.
+4. Point fishmusicinc.com mail at that home (MX, SPF, DKIM, DMARC). Send test mail both ways.
+5. If it left Microsoft: cancel Microsoft 365 at admin.microsoft.com and remove the domain there.
 6. In GoDaddy, for fishmusicinc.com and noizyfish.com:
    1. Turn off the domain lock.
    2. Copy the authorization code.
@@ -104,7 +104,7 @@ Do these on M2Ultra, signed in yourself. **Step 1 first:** without it, every lat
 ## 5. Decisions only RSP_001 can make
 
 1. **Registrar:** Infomaniak, as asked. This **replaces** the earlier plan of Cloudflare Registrar (`docs/SOVEREIGN-STACK.md`). Cloudflare Registrar does not offer .ca.
-2. **fishmusicinc.com mail:** Infomaniak mailboxes, or Cloudflare forwarding to Proton as `docs/identity/MAIL-HUB-SPEC.md` plans.
+2. **fishmusicinc.com mail:** iCloud+ (recommended), Microsoft 365, or Infomaniak. See `FISHMUSICINC-MAIL-FIX.md`.
 3. **noizy.ai:** move it to Infomaniak (about US$187), or leave it at GoDaddy until its renewal date.
 4. **noizyfish.com mail:** locked (no mail), or forwarded to rsp@noizy.ai.
 
