@@ -1,0 +1,285 @@
+{
+  "checked": "2026-12-19",
+  "versions": {
+    "npm:cloudflare": "7.5.0",
+    "npm:cf": "1.2.0",
+    "npm:wrangler": "4.176.0",
+    "npm:create-cloudflare": "2.76.3",
+    "npm:workerd": "1.20261217.1",
+    "npm:miniflare": "5.20261216.0",
+    "npm:@cloudflare/workers-types": "5.20261217.1",
+    "npm:@cloudflare/vite-plugin": "2.2.0",
+    "npm:@cloudflare/vitest-plugin": "1.13.0",
+    "npm:agents": "0.37.1",
+    "npm:@cloudflare/ai-chat": "0.13.0",
+    "npm:@cloudflare/think": "0.26.0",
+    "npm:@cloudflare/sandbox": "1.0.3",
+    "npm:@cloudflare/puppeteer": "3.0.0",
+    "npm:@cloudflare/playwright": "1.5.0",
+    "npm:@cloudflare/containers": "0.3.7",
+    "npm:@cloudflare/flagship": "0.7.1",
+    "npm:@cloudflare/workers-oauth-provider": "1.5.0",
+    "npm:workers-ai-provider": "4.0.1",
+    "npm:@cloudflare/kv-asset-handler": "0.5.1",
+    "npm:@cloudflare/realtimekit": "2.2.0",
+    "pypi:cloudflare": "5.11.0",
+    "pypi:cloudflare-flagship": "0.7.0",
+    "go:github.com/cloudflare/cloudflare-go/v7": "v7.16.0",
+    "terraform:cloudflare/cloudflare": "5.30.0",
+    "github_releases:cloudflare/cloudflared": "2026.12.2",
+    "github_releases:cloudflare/mcp-server-cloudflare": "docs-ai-search@0.5.0",
+    "github_releases:cloudflare/workers-sdk": "@cloudflare/vite-plugin@1.72.3"
+  },
+  "changelog": [
+    {
+      "title": "Cloud Workload Security - CWS proxy 0.4.0",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-cws-proxy-0-4-0/",
+      "date": "Sat, 19 Dec 2026 09:54:49 GMT"
+    },
+    {
+      "title": "Cache, Cache Reserve - Cache Reserve storage price increase in 2027",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-16-cache-reserve-storage-pricing/",
+      "date": "Fri, 18 Dec 2026 22:19:25 GMT"
+    },
+    {
+      "title": "WAF - WAF Emergency Release - 2026-12-18",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-emergency-waf-release/",
+      "date": "Fri, 18 Dec 2026 22:09:01 GMT"
+    },
+    {
+      "title": "Realtime - Faster, more reliable TURN credential generation with new TURN keys",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-turn-credential-keys/",
+      "date": "Fri, 18 Dec 2026 21:53:25 GMT"
+    },
+    {
+      "title": "Cloudflare One, Access - MCP server portals support Events over MCP",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-mcp-portals-events/",
+      "date": "Fri, 18 Dec 2026 21:27:19 GMT"
+    },
+    {
+      "title": "Cloudflare One, Data Localization Suite - Regional Gateway certificates and self-service region switching",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-regional-gateway-certificates/",
+      "date": "Fri, 18 Dec 2026 20:22:29 GMT"
+    },
+    {
+      "title": "Cloudflare One, Access - MCP server portals support Enterprise-Managed Authorization",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-mcp-portals-ema/",
+      "date": "Fri, 18 Dec 2026 19:40:21 GMT"
+    },
+    {
+      "title": "Access, Cloudflare One - Connect to Access for Infrastructure targets by hostname instead of IP address (beta)",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-hostname-targets/",
+      "date": "Fri, 18 Dec 2026 19:35:39 GMT"
+    },
+    {
+      "title": "Cloudflare One, Cloudflare Tunnel, Cloudflare Tunnel for SASE, Cloudflare Mesh - Route a single hostname without its subdomains with Cloudflare Tunnel and Mesh",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-exact-hostname-routes/",
+      "date": "Fri, 18 Dec 2026 19:35:39 GMT"
+    },
+    {
+      "title": "Access, Cloudflare One - Access service token default limit increased to 1,000",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-service-token-limit-increase/",
+      "date": "Fri, 18 Dec 2026 18:19:34 GMT"
+    },
+    {
+      "title": "Cloudflare One, Access - OAuth 2.0 Device Authorization Grant for Cloudflare Access",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-access-oauth-device-flow/",
+      "date": "Fri, 18 Dec 2026 18:17:17 GMT"
+    },
+    {
+      "title": "Cloudflare OHTTP Gateway - Cloudflare&apos;s managed OHTTP Gateway is now available",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-10-ohttp-gateway-launch/",
+      "date": "Fri, 18 Dec 2026 18:08:20 GMT"
+    },
+    {
+      "title": "AI Gateway - AI Gateway API tokens can now be scoped to specific gateways",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-gateway-scoped-tokens/",
+      "date": "Fri, 18 Dec 2026 17:19:38 GMT"
+    },
+    {
+      "title": "Google tag gateway for advertisers, Rules - Turn off Google tag gateway for specific hostnames with Configuration Rules",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-disable-google-tag-gateway/",
+      "date": "Fri, 18 Dec 2026 17:00:17 GMT"
+    },
+    {
+      "title": "Bots - Precursor adds interstitial outcome charts",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-precursor-interstitial-analytics/",
+      "date": "Fri, 18 Dec 2026 16:29:30 GMT"
+    },
+    {
+      "title": "Cloudflare One - Review and revoke OAuth permission grants",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-oauth-permission-grants/",
+      "date": "Fri, 18 Dec 2026 16:23:39 GMT"
+    },
+    {
+      "title": "Cloudflare One, Access - Restrict SSH sessions to specific actions with Access for Infrastructure (beta)",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-infrastructure-ssh-allowed-actions/",
+      "date": "Fri, 18 Dec 2026 16:15:13 GMT"
+    },
+    {
+      "title": "SSL/TLS, GraphQL Analytics API, Analytics - JWT discovery analytics for post-quantum readiness",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-jwt-discovery/",
+      "date": "Fri, 18 Dec 2026 13:39:51 GMT"
+    },
+    {
+      "title": "Browser Run - Crawl your own site faster with /crawl",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-crawl-owned-zones/",
+      "date": "Fri, 18 Dec 2026 12:33:51 GMT"
+    },
+    {
+      "title": "Cloudflare WAN, Cloudflare One - Automatic Return Routing for traffic between WAN sites",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-arr-wan-to-wan/",
+      "date": "Fri, 18 Dec 2026 12:30:34 GMT"
+    },
+    {
+      "title": "Workers, Cloudflare CLI - Import a deployed Worker with the Cloudflare CLI",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-import-a-deployed-worker/",
+      "date": "Fri, 18 Dec 2026 12:09:36 GMT"
+    },
+    {
+      "title": "WAF - Update: WAF Emergency Release - 2026-12-17",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-emergency-waf-release/#update-2026-12-17T23-59",
+      "date": "Fri, 18 Dec 2026 07:25:26 GMT"
+    },
+    {
+      "title": "Bots - Legacy Anomaly Detection engine retired for Bot Management",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-anomaly-detection-retired/",
+      "date": "Fri, 18 Dec 2026 04:54:45 GMT"
+    },
+    {
+      "title": "Cloudflare Tunnel, Cloudflare Tunnel for SASE - Post-quantum ML-DSA-44 certificates available in Cloudflare Tunnel beta",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-pq-mldsa-certificates/",
+      "date": "Thu, 17 Dec 2026 18:34:56 GMT"
+    },
+    {
+      "title": "Agents, Workers - Agent tracing: inspect every session, model call, and tool run",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-agent-tracing/",
+      "date": "Thu, 17 Dec 2026 17:40:59 GMT"
+    },
+    {
+      "title": "Realtime - You can now call into Cloudflare&apos;s network with native SIP support",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-16-sip-dial-in/",
+      "date": "Thu, 17 Dec 2026 17:35:40 GMT"
+    },
+    {
+      "title": "logpush, Logs - Edge Log Delivery supports 27 datasets, including Zero Trust logs",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-edge-log-delivery-more-datasets/",
+      "date": "Thu, 17 Dec 2026 15:37:58 GMT"
+    },
+    {
+      "title": "WAF - WAF Emergency Release - 2026-12-17",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-emergency-waf-release/",
+      "date": "Thu, 17 Dec 2026 15:21:36 GMT"
+    },
+    {
+      "title": "Artifacts, Workers - Introducing the Artifacts SDK",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-artifacts-sdk/",
+      "date": "Thu, 17 Dec 2026 15:01:33 GMT"
+    },
+    {
+      "title": "Workers - More data and custom views in the rebuilt Workers Metrics tab",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-16-new-workers-metrics-page/",
+      "date": "Wed, 16 Dec 2026 21:36:26 GMT"
+    },
+    {
+      "title": "Gateway, Cloudflare One - Gateway adds WebSocket upgrade filtering and logging",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-16-websocket-upgrade-filtering/",
+      "date": "Wed, 16 Dec 2026 17:48:47 GMT"
+    },
+    {
+      "title": "Workers - Call AWS, Google Cloud, Anthropic, and OpenAI without extractable tokens using federated credential bindings",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-16-federated-credential-bindings/",
+      "date": "Wed, 16 Dec 2026 14:26:45 GMT"
+    },
+    {
+      "title": "Analytics - Canonical names for GraphQL Analytics API fields and nodes",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-16-graphql-canonical-names/",
+      "date": "Wed, 16 Dec 2026 14:05:08 GMT"
+    },
+    {
+      "title": "Workers, Durable Objects - Workers tracing — synchronous Durable Object storage calls no longer emit spans",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-15-sync-durable-object-storage-spans/",
+      "date": "Wed, 16 Dec 2026 13:20:30 GMT"
+    },
+    {
+      "title": "Spectrum, Workers - Inbound UDP for Workers is now in public beta",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-16-inbound-udp/",
+      "date": "Wed, 16 Dec 2026 08:52:00 GMT"
+    },
+    {
+      "title": "Access, Cloudflare One - MCP Server Portal automatic OAuth now uses the shared callback URL for all new server registrations",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-15-mcp-dcr-shared-callback-url/",
+      "date": "Tue, 15 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "AI Gateway - Use the REST API with AI Gateway custom domains",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-15-custom-domains-rest-api/",
+      "date": "Tue, 15 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Basin SQL, Basin - Basin SQL now supports automatic table statistics",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-15-automatic-statistics/",
+      "date": "Tue, 15 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "WAF - WAF Release - 2026-12-15",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-15-waf-release/",
+      "date": "Tue, 15 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Workers - Detect post-quantum TLS connections in Workers",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-15-tls-client-key-exchange-group/",
+      "date": "Tue, 15 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare One, Access - MCP server portals support Skills over MCP",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-14-mcp-portals-skills/",
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Browser Isolation, Cloudflare One - Use screen watermarking with Browser Isolation to protect sensitive data (beta)",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-14-screen-watermarking/",
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Browser Run - Browser Run: WebGL in lab sessions",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-14-lab-webgl/",
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "K2 - K2 Consume latency down 19%",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-14-consume-read-throughput/",
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Workers AI - DeepSeek V4.1 Flash 1214 now available on Workers AI",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai/",
+      "date": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "date": "Fri, 11 Dec 2026 17:00:00 GMT"
+    },
+    {
+      "title": "AI Search - Turn on Search for Agents with the API",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-search-for-agents-api/",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Cloudflare Fundamentals - Organization user roles",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-organization-user-roles/",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Rules - Cloud Connector supports Amazon S3 in the AWS China Regions",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-cloud-connector-aws-china/",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "Rules - Client TLS key exchange group now available in Rulesets",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-tls-client-key-exchange-group/",
+      "date": "Fri, 11 Dec 2026 00:00:00 GMT"
+    }
+  ]
+}
