@@ -4,6 +4,8 @@
 **Asked for:** "ALL CLOUD NOW" · "WE WANT THE M2Ultra TO BE CLOUD" · "LEAN & LIGHT FOR LOCAL"
 **Checked:** 2026-10-15, against Cloudflare Tunnel and Access docs.
 
+> **Superseded in part (RSP001, 2026-12-26):** local first. GOD now hosts the canonical FOSS stack and GABRIEL's local brain. See `docs/infra/LOCAL-FIRST-LUCY-GABRIEL.md` and `docs/infra/CANONICAL-FOSS-STACK.md`. Cloudflare stays for the public edge and as the fallback link.
+
 ---
 
 ## 1. The idea in one line
