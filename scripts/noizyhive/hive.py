@@ -21,7 +21,7 @@ How copies are matched
 The "best copy" of a family is the one with a remote, no unsaved changes,
 nothing unpushed, and the newest work. That is a suggestion, not an action.
 
-killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 """
 import csv, hashlib, os, re, subprocess, sys, time
 from collections import defaultdict
@@ -167,7 +167,7 @@ def main(roots):
          f"- **At risk — commits never pushed:** {len(unpushed)}",
          f"- **At risk — git but no remote (one copy only):** {len(no_remote)}",
          f"- **Loose secret files (.env, keys):** {len(secrets)} projects",
-         "", "Nothing was changed. \"Best copy\" is a suggestion for RSP_001 to confirm.", "",
+         "", "Nothing was changed. \"Best copy\" is a suggestion for RSP001 to confirm.", "",
          "## Families of copies", ""]
     for fam in multi[:150]:
         fam.sort(key=score, reverse=True)

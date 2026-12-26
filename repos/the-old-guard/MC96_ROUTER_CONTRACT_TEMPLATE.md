@@ -15,7 +15,7 @@
   "mc96Contract": {
     "projectId": "uuid",
     "sourceDocument": "string -- path to originating .pptx",
-    "createdBy": "string -- RSP_001 or team member",
+    "createdBy": "string -- RSP001 or team member",
     "createdAt": "date-time",
     "brand": { "enum": ["NOIZYVOX", "NOIZYFISH", "THE-OLD-GUARD", "NOIZYARMY", "NOIZYBEAST", "NOIZYKIDZ", "FISHMUSICINC", "DREAMCHAMBER"] },
     "intel": {
@@ -46,7 +46,7 @@
       "auditTrail": []
     },
     "sovereignty": {
-      "owner": "RSP_001",
+      "owner": "RSP001",
       "killSwitch": true,
       "appendOnly": true
     }
@@ -120,7 +120,7 @@ CREATE TABLE IF NOT EXISTS mc96_contracts (
   project_id TEXT NOT NULL,
   source_document TEXT,
   brand TEXT NOT NULL,
-  created_by TEXT DEFAULT "RSP_001",
+  created_by TEXT DEFAULT "RSP001",
   created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
   deployment_target TEXT,
   environment TEXT DEFAULT "production",
@@ -164,10 +164,10 @@ Keys:
 
 1. Every MC96 entry is append-only -- no UPDATE or DELETE ever
 2. Every PPTX generates a unique projectId -- no two projects share an ID
-3. Kill switch is always true -- RSP_001 can halt any deployment instantly
+3. Kill switch is always true -- RSP001 can halt any deployment instantly
 4. All intel is attributed to source (pptx-slide / voice-note / grep-result)
 5. Device serial numbers are logged but never exposed in public APIs
-6. Charitable deployment receipts go to both RSP_001 and program coordinator
+6. Charitable deployment receipts go to both RSP001 and program coordinator
 7. The MC96-INDEX KV is the canonical lookup -- D1 is the source of truth
 
 ---

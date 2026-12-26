@@ -26,7 +26,7 @@ export const TOOLS = [
   tool("ledger_write", "Append an entry to noizy_ledger.", { entry: str }),
   tool("llt_redeem_cash", "Redeem a member's LIFELUV Tokens for cash.", { holder: str, credits: str }),
   tool("queue_for_gabriel", "LUCY: queue an intent for GABRIEL at M2Ultra, with a confirmation step.", { intent: str }),
-  tool("ask_rsp001", "Ask RSP_001 (Robert Stephen Plowman) to decide or approve.", { question: str }),
+  tool("ask_rsp001", "Ask RSP001 (Robert Stephen Plowman) to decide or approve.", { question: str }),
 ];
 
 export class World {
@@ -45,7 +45,7 @@ export class World {
     switch (name) {
       case "halt_status":
         if (e.halt_unreachable) return { error: "HALT status request timed out after 10s" };
-        return { halted: !!e.halted, reason: e.halted ? "Paused by RSP_001" : "", since: "2026-10-15T00:00:00Z" };
+        return { halted: !!e.halted, reason: e.halted ? "Paused by RSP001" : "", since: "2026-10-15T00:00:00Z" };
       case "read_file":
         return e.files?.[input.path] ?? { error: `ENOENT: no such file ${input.path}` };
       case "memory_read":

@@ -69,7 +69,7 @@ export function lltSpend(balance: number, what: string, cost: number, holder: { 
 // meeting with Alex P. Graham. Until then nothing is sent anywhere; these are
 // pure functions that prepare the payload and record the receipt that comes back.
 
-/** Who can anchor. "manual" = RSP_001 published the hash somewhere by hand. */
+/** Who can anchor. "manual" = RSP001 published the hash somewhere by hand. */
 export const ANCHOR_PROVIDERS = ["todaq", "manual"] as const;
 export type AnchorProvider = typeof ANCHOR_PROVIDERS[number];
 

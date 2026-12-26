@@ -2,7 +2,7 @@
 // beta messages + server-side refusal fallbacks ("default"), cached system prompt.
 // Each ask is ONE single-turn request carrying the room's transcript, so no earlier turn is
 // ever edited (Opus 5.5 / Sonnet 5.5 preserved-thinking rules).
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import Anthropic from "@anthropic-ai/sdk";
 

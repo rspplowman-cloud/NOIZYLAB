@@ -14,7 +14,7 @@ Usage:
 - Never overwrites. Never deletes anything that was not copied and verified.
 - Without --yes it only prints what it would do.
 
-killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 """
 import csv, hashlib, os, shutil, subprocess, sys
 from pathlib import Path

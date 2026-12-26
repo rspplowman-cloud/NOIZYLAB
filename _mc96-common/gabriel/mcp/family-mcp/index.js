@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 // FAMILY MCP — POPS (grounding, the 100-year view) and SHIRL (wellbeing, burnout watch).
-// Both look after RSP_001. Neither operates infrastructure.
+// Both look after RSP001. Neither operates infrastructure.
 // POPS is R.K. Plowman, a real person: this server NEVER invents words in his name. Grounding
-// lines come from RSP_001's ratified canon and are labelled as such. Recorded POPS lines can be
+// lines come from RSP001's ratified canon and are labelled as such. Recorded POPS lines can be
 // added to $FAMILY_DIR/pops-lines.txt (one per line), and only those are quoted as his.
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { appendFileSync, mkdirSync, readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
@@ -22,12 +22,12 @@ const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
 const tools = [
   {
     name: "family_pops_wisdom",
-    description: "A grounding line for the long view. Quotes POPS only from lines RSP_001 recorded in pops-lines.txt; otherwise offers a ratified canon line, clearly labelled.",
+    description: "A grounding line for the long view. Quotes POPS only from lines RSP001 recorded in pops-lines.txt; otherwise offers a ratified canon line, clearly labelled.",
     handler: () => {
       const recorded = popsLines();
-      if (recorded.length) return { from: "POPS (recorded by RSP_001)", line: pick(recorded) };
+      if (recorded.length) return { from: "POPS (recorded by RSP001)", line: pick(recorded) };
       const c = canonLines();
-      return { from: "MISSION_CANON.md (ratified by RSP_001)", line: c.length ? pick(c) : "Build for a hundred years, not for tonight.",
+      return { from: "MISSION_CANON.md (ratified by RSP001)", line: c.length ? pick(c) : "Build for a hundred years, not for tonight.",
         note: `No recorded POPS lines yet. To add his real words, put them one per line in ${join(DIR, "pops-lines.txt")}. They will never be invented.` };
     },
   },
@@ -46,7 +46,7 @@ const tools = [
     inputSchema: { type: "object", properties: { win: { type: "string" } }, required: ["win"] },
     handler: ({ win }) => {
       mkdirSync(DIR, { recursive: true });
-      appendFileSync(join(DIR, "wins.jsonl"), JSON.stringify({ at: new Date().toISOString(), win, by: "RSP_001" }) + "\n");
+      appendFileSync(join(DIR, "wins.jsonl"), JSON.stringify({ at: new Date().toISOString(), win, by: "RSP001" }) + "\n");
       return { logged: true, file: join(DIR, "wins.jsonl"), message: `That's real. "${win}" is done and on the record.` };
     },
   },

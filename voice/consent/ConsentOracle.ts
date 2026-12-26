@@ -6,14 +6,14 @@
  *
  * Heaven endpoint: https://heaven.rsp-5f3.workers.dev (→ heaven.noizy.ai)
  * Doctrine: Consent as executable code. Revocation as sacred.
- * killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+ * killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
 import { env } from "node:process";
 
 // ═══════════════════════════════════════════════════════════════
-// NEVER CLAUSES — immovable law (RSP_001, 9 total)
+// NEVER CLAUSES — immovable law (RSP001, 9 total)
 // ═══════════════════════════════════════════════════════════════
 
 export const NEVER_CLAUSES = [
@@ -154,7 +154,7 @@ export class ConsentOracle {
 
   /**
    * Revoke a consent token instantly (Kill Switch).
-   * RSP_001 can revoke any token at any time.
+   * RSP001 can revoke any token at any time.
    * Revocation is permanent — no undo.
    */
   async revoke(tokenId: string, reason: string): Promise<boolean> {

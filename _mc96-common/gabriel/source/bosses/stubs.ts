@@ -13,7 +13,7 @@ export const lucy = makeMcpBoss({
 export const pops = makeMcpBoss({
   name: "pops", server: "family-mcp", statusTool: "family_status",
   toolPrefixes: ["family_pops_", "family_session_", "family_celebrate"],
-  description: "Grounding and the long view. Quotes R.K. Plowman only from lines RSP_001 recorded.",
+  description: "Grounding and the long view. Quotes R.K. Plowman only from lines RSP001 recorded.",
   aliases: { wisdom: "family_pops_wisdom", celebrate: "family_celebrate", session: "family_session_check" },
 });
 

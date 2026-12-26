@@ -11,7 +11,7 @@ One MCP server per agent, all in this folder. They share one core (`lib/noizy-mc
 | `cb01-mcp` | CB01 | Deploy status, health checks, offline test run, GoDaddy exit checklist, env check | No |
 | `shirley-mcp` | SHIRLEY | File inventory, dependency audit (incl. known-bad LiteLLM), code stats, TODOs, format check | No |
 | `family-mcp` | POPS + SHIRL | Grounding line, session check, wins log, wellbeing check, break reminder | Wins log (append) |
-| `heaven-mcp` | HEAVEN | Consent kernel, **GET only**: health, actors, never clauses, consent tokens, ledger, rate table, stats. **Cloudflare side** (`h17_cf_*`): the Worker, its live deployment, versions, binding names (never values), D1 and KV, and a rollback *plan* that only runs through NOIZYARMY with RSP_001's approval | **Never** |
+| `heaven-mcp` | HEAVEN | Consent kernel, **GET only**: health, actors, never clauses, consent tokens, ledger, rate table, stats. **Cloudflare side** (`h17_cf_*`): the Worker, its live deployment, versions, binding names (never values), D1 and KV, and a rollback *plan* that only runs through NOIZYARMY with RSP001's approval | **Never** |
 | `infomaniak-mcp` | (provider) | Swiss-hosted open models through Infomaniak AI Tools: status, model list, ask. HALT first; refuses consent, NOIZYKIDZ, family and vault material | **Never** |
 
 ## Used by GABRIEL's daemon
@@ -27,7 +27,7 @@ Each boss in `source/bosses/` talks to its server here:
 - **No secrets are ever shown.** Env checks say set or missing only. HEAVEN's key is sent as a header and never printed.
 - **HEAVEN is read-only.** Issuing or revoking consent, licences and synthesis requests are deliberately left out (OC-2).
 - **POPS is never misquoted.** POPS is R.K. Plowman, a real person.
-  - Only lines RSP_001 records in `~/NOIZYBEAST/family/pops-lines.txt` are quoted as his.
+  - Only lines RSP001 records in `~/NOIZYBEAST/family/pops-lines.txt` are quoted as his.
   - Otherwise the line comes from the ratified canon, and is labelled that way.
 - **DREAM quotes only ratified doctrine** (`MISSION_CANON.md`, `NEVER_CLAUSES_OPS.md`).
 - **The HALT check fails closed.** If it is unset or unreachable, it counts as halted.

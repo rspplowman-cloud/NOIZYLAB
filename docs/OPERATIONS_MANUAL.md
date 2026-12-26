@@ -89,4 +89,4 @@ Mic → Loopback NOIZY_BUS (9ch) → Audio Hijack
 5. Kill Switch parity required for every new system
 6. GPG sign all AI-authored commits
 
-killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai

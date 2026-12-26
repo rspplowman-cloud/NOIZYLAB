@@ -10,7 +10,7 @@
 #   - Plugins synced from claude.ai or managed by the organization are left alone:
 #     the account updates those.
 #   - Never auto-accepts a marketplace-declared command (no -y). If an update needs a
-#     human to approve a command, it is skipped and listed for RSP_001.
+#     human to approve a command, it is skipped and listed for RSP001.
 #   - Runs at background priority (the rain never blocks the lightning).
 #   - Every --apply run leaves a receipt in ~/.noizy/receipts/<date>/.
 #
@@ -54,7 +54,7 @@ echo "HALT clear."
 DIR="${NOIZY_RECEIPTS_DIR:-$HOME/.noizy/receipts}/$(date -u +%F)"; mkdir -p "$DIR"
 RECEIPT="$DIR/claude-tune-up-$(date -u +%H%M%S).log"
 {
-  echo "actor=GABRIEL for RSP_001 · action=claude-tune-up · at=$(date -u +%FT%TZ) · host=$(hostname -s)"
+  echo "actor=GABRIEL for RSP001 · action=claude-tune-up · at=$(date -u +%FT%TZ) · host=$(hostname -s)"
   echo "-- claude update";              $NICE claude update 2>&1
   echo "-- marketplace update";         $NICE claude plugin marketplace update 2>&1
   NEEDS_HUMAN=()
@@ -63,7 +63,7 @@ RECEIPT="$DIR/claude-tune-up-$(date -u +%H%M%S).log"
     out="$($NICE claude plugin update "$id" --json 2>&1)"; echo "$out"
     case "$out" in *shownCommand*) NEEDS_HUMAN+=("$id");; esac
   done
-  [ ${#NEEDS_HUMAN[@]} -gt 0 ] && echo "NEEDS RSP_001: these plugins want a new install command approved: ${NEEDS_HUMAN[*]}"
+  [ ${#NEEDS_HUMAN[@]} -gt 0 ] && echo "NEEDS RSP001: these plugins want a new install command approved: ${NEEDS_HUMAN[*]}"
   echo "-- after"; claude --version; claude plugin list 2>&1
 } | tee "$RECEIPT"
 echo; echo "Receipt: $RECEIPT"

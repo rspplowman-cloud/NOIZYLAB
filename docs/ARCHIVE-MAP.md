@@ -1,6 +1,6 @@
 # Where the 29 months live
 
-**Owner:** Robert Stephen Plowman (RSP_001)
+**Owner:** Robert Stephen Plowman (RSP001)
 **Checked:** 2026-11-11, read-only, from this cloud session. Nothing was moved, copied or deleted.
 
 ## ⚠️ Protect the archive first
@@ -32,6 +32,6 @@ A Notion page (NOIZY MCP & API Stack Map, 2026-10-28) records a **12 TB drive th
 3. **Connect the RSPNOIZY GitHub account** at claude.ai/connect-github.
 4. **Connect the Google account** that holds `NOIZY_Claude_WorkPackage`.
 5. **One index, in Notion** (the shared memory): one row per source, with where it is, what it holds, and its state.
-6. **Only then** decide what moves where, one source at a time, with RSP_001's go and an undo log.
+6. **Only then** decide what moves where, one source at a time, with RSP001's go and an undo log.
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

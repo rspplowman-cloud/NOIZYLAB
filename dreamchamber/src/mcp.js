@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // DreamChamber MCP — the same chamber as the API, as 13 MCP tools.
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { Server } from "@modelcontextprotocol/sdk/server/index.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";

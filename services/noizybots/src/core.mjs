@@ -1,6 +1,6 @@
 // NOIZYBOTS core: one command line in, one short plain answer out. Shared by Slack and Discord.
 //
-//   /noizy brief            what is red, what waits on RSP_001, the one thing to ship
+//   /noizy brief            what is red, what waits on RSP001, the one thing to ship
 //   /noizy ask <question>   GABRIEL and LUCY answer in role (DreamChamber; advice only)
 //   /noizy army             NOIZYARMY roster and open tasks (read only)
 //   /noizy drives           NOIZYTEK drive grades
@@ -35,7 +35,7 @@ const clip = (s, n = 1500) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
 
 /** Run one command for one user. Never throws: errors come back as a plain sentence. */
 export async function handle(text, userId, bridge, allowList) {
-  if (!allowed(userId, allowList)) return "This NOIZY bot answers RSP_001 only.";
+  if (!allowed(userId, allowList)) return "This NOIZY bot answers RSP001 only.";
   const [cmd = "help", ...rest] = String(text || "").trim().split(/\s+/);
   const arg = rest.join(" ").slice(0, 300);
   try {

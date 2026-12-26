@@ -5,7 +5,7 @@
   python3 scripts/archive/project_finder.py --list
 
 Projects (add more to PROJECTS below):
-  talespin  TaleSpin, the 2020 VR project: RSP_001's voice performances and music.
+  talespin  TaleSpin, the 2020 VR project: RSP001's voice performances and music.
   clac      CLAC = Cook Like A Chef, for GUSTO (Chris Knight): about 11 tracks, written fast,
             experimental. Also matches "Gusto" and the client's name. Rights to be confirmed before release.
 

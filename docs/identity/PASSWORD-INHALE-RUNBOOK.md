@@ -1,6 +1,6 @@
 # Password Inhale Runbook (M2Ultra → Proton Pass)
 
-**Owner:** Robert Stephen Plowman (RSP_001)
+**Owner:** Robert Stephen Plowman (RSP001)
 **Asked for:** "Inhale all of the passwords on the M2Ultra" and align them with Proton Pass.
 **Builds on:** `NOIZY-VAULT-SPEC.md` (secrets live in Proton Pass only).
 

@@ -1,6 +1,6 @@
 # iPhone 15 Pro Max playbook: "Hey GABRIEL", "Hey LUCY" (written 2026-11-12)
 
-**For Robert Stephen Plowman (RSP_001).** What this phone can really do, and the shortest path to saying a name and
+**For Robert Stephen Plowman (RSP001).** What this phone can really do, and the shortest path to saying a name and
 having GABRIEL or LUCY answer.
 
 ## 1. "Hey GABRIEL" and "Hey LUCY": how to get it tonight

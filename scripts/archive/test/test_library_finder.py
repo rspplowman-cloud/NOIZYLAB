@@ -22,7 +22,7 @@ class LibraryFinder(unittest.TestCase):
         make(self.vol, ["Strings Pro/Instruments/a.nki", "Strings Pro/Library.nicnt", "Strings Pro/Samples/a.nkx",
                         "Hollywood Choirs/Instruments/a.ewi", "Hollywood Choirs/Samples/b.ewc",
                         "TaleSpin Stems/cue1.wav", "Field Recordings/Session.logicx/",
-                        "My Kontakt Mods/RSP_001 pad.nki", "My Kontakt Mods/factory.nkx",
+                        "My Kontakt Mods/RSP001 pad.nki", "My Kontakt Mods/factory.nkx",
                         "Old Stuff/a.wav"])
         k = self.kinds()
         self.assertEqual(k["Strings Pro"], ("commercial", "Native Instruments"))

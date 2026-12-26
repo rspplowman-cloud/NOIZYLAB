@@ -2,8 +2,8 @@
 //
 //   GET  /status  → {"halted":bool,"reason":str,"since":iso,"by":str}  (public, no secrets)
 //   GET  /halt    → minimal form for a trusted human
-//   POST /halt    → halt   (HALT_KEY:   RSP_001, trusted human, SHIRL)
-//   POST /resume  → resume (RESUME_KEY: RSP_001 only)
+//   POST /halt    → halt   (HALT_KEY:   RSP001, trusted human, SHIRL)
+//   POST /resume  → resume (RESUME_KEY: RSP001 only)
 //
 // Stopping is easy, starting is hard. Callers must treat any non-200 or
 // unreadable /status as HALTED (fail closed).

@@ -22,7 +22,7 @@ What it does, per project in hive.csv:
 Never committed: .env*, keys/certs, credential files, and files over 50 MB.
 Writes rescue.md in the run folder.
 
-killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 """
 import csv, os, re, subprocess, sys, tempfile, time
 from pathlib import Path
@@ -33,7 +33,7 @@ SECRET = re.compile(r"(^|/)(\.env(\..*)?|.*\.(pem|key|p12|pfx|keystore|jks)|id_r
                     r"credentials\.json|service-account.*\.json|\.npmrc|\.netrc|\.pypirc)$")
 SKIP = {"node_modules", ".venv", "venv", "dist", "build", ".next", "target", "__pycache__", ".DS_Store"}
 MAX_BYTES = 50 * 1024 * 1024
-ME = ["-c", "user.name=RSP_001 (NOIZYHIVE rescue)", "-c", "user.email=noizyhive@localhost"]
+ME = ["-c", "user.name=RSP001 (NOIZYHIVE rescue)", "-c", "user.email=noizyhive@localhost"]
 
 
 def git(path, *args, env=None, check=False):

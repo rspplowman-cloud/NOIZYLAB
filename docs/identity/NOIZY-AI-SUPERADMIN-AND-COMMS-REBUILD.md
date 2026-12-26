@@ -1,12 +1,12 @@
 # NOIZY.AI: Cloudflare super admin, domains, Slack and Discord rebuild
 
-**Owner:** Robert Stephen Plowman (RSP_001)
+**Owner:** Robert Stephen Plowman (RSP001)
 **Written:** 2026-11-11, from a read-only scan of the repo, Slack, mail and the Cloudflare connector.
-**Status:** Plan. Nothing in Cloudflare, Slack or Discord has been changed. Every step below is done by RSP_001 (or an admin), in order.
+**Status:** Plan. Nothing in Cloudflare, Slack or Discord has been changed. Every step below is done by RSP001 (or an admin), in order.
 
 ---
 
-## 1. Decisions (RSP_001, 2026-11-11)
+## 1. Decisions (RSP001, 2026-11-11)
 
 - **Cloudflare Super Administrator:** `rsp@noizy.ai` for daily use.
 - **Break-glass Super Administrator:** `noizyworld@proton.me` (the Proton identity root).
@@ -14,7 +14,7 @@
   - It is never used day to day.
 - **Both accounts:** two hardware security keys each (one carried, one stored).
 - **`ops@noizy.ai`:** Administrator (not Super Administrator). It gets alerts and API-token ownership.
-- **Slack and Discord:** this plan only. Nothing is deleted or archived without RSP_001 doing it.
+- **Slack and Discord:** this plan only. Nothing is deleted or archived without RSP001 doing it.
 
 This replaces three older, conflicting instructions:
 
@@ -44,7 +44,7 @@ This replaces three older, conflicting instructions:
      - Any GoDaddy reply (ticket number, transfer codes) went to a dead inbox.
      - **No reply from GoDaddy was found.**
      - This is the most likely reason the domain transfer stalled.
-  2. **HEAVEN** `hvs_actors.email` for RSP_001. The fix (`rsp@noizy.ai`) waits on RSP_001's "go" (gabriel_db is read-only by doctrine).
+  2. **HEAVEN** `hvs_actors.email` for RSP001. The fix (`rsp@noizy.ai`) waits on RSP001's "go" (gabriel_db is read-only by doctrine).
   3. `governance/BRAND_MAP.md` lists it as forwarding to `rsp@noizy.ai`. If that forward existed, it would not bounce. The forward is missing.
   4. The Slack note from 25 Apr 2026 says every `rsp@` address was routed to one personal inbox. That routing does not cover `rsp@noizyfish.com` any more.
 - **Other dead addresses seen bouncing:** `rsp@fishmusicinc.com` (Jun 2026) and `gabriel@noizy.ai` (May 2026).
@@ -87,7 +87,7 @@ Subdomains on noizy.ai: `dream.`, `theoldguard.`, `2ndact.`, `gabriel.`
 
 ---
 
-## 3. Cloudflare: steps for RSP_001
+## 3. Cloudflare: steps for RSP001
 
 Do these in order. Stop if any step fails.
 
@@ -142,7 +142,7 @@ One bot (`@gabriel`). Brands are channels. Taken from `doctrine/DISCORD_FLEET.md
 | `#the-aqaurium` and `#team-the-aquarium` | Merge into one, spelt `#the-aquarium` |
 | `#social` | Keep |
 
-**Steps for RSP_001:**
+**Steps for RSP001:**
 
 1. Decide: rename this workspace to NOIZY.AI, or start a new NOIZY.AI workspace.
    - Renaming keeps the history. Recommended.
@@ -165,7 +165,7 @@ Six brand bots, one per brand server, from `doctrine/DISCORD_FLEET.md`:
 | FISHMUSICINC | Fish Music Inc. | `DISCORD_TOKEN_FISHMUSICINC` |
 | NOIZYKIDZ | NOIZYKIDZ | `DISCORD_TOKEN_NOIZYKIDZ` |
 
-**Steps for RSP_001:**
+**Steps for RSP001:**
 
 1. In the Discord Developer Portal, list the apps that exist. Note which servers each is in.
 2. Reset every bot token. Old tokens may be in old files.
@@ -175,7 +175,7 @@ Six brand bots, one per brand server, from `doctrine/DISCORD_FLEET.md`:
 
 ---
 
-## 6. Open questions for RSP_001
+## 6. Open questions for RSP001
 
 1. noizylab.com or noizylab.ca, or both?
 2. noizy.ai mail: Google Workspace (Contract v1.0) or the Cloudflare hub (MAIL-HUB-SPEC)?
@@ -183,4 +183,4 @@ Six brand bots, one per brand server, from `doctrine/DISCORD_FLEET.md`:
 4. HEAVEN: may GABRIEL change your actor email from `rsp@noizyfish.com` to `rsp@noizy.ai`?
 5. Agent roster: Contract v1.0 merges ENGR_KEITH and POPS into **ENGR_POPS** (five agents). The code and red team still use seven bosses. Make the merge in code?
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

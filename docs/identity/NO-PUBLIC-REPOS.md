@@ -1,6 +1,6 @@
 # No public repos anywhere. NOIZYGIT-MASTER is the master.
 
-**Decision:** Robert Stephen Plowman (RSP_001), 2026-11-11.
+**Decision:** Robert Stephen Plowman (RSP001), 2026-11-11.
 **Rule:** every NOIZY repo, on every host, is **private**. The canonical repo is **NOIZYGIT-MASTER**.
 
 ---
@@ -20,7 +20,7 @@ Renaming keeps everything: GitHub redirects the old name, so links and clones ke
 - When the **parent** (`RSPNOIZY/NOIZYLAB`) is made private, GitHub splits its public forks off into their own network. After that, the fork can be made private.
 - So the parent goes private **first**.
 
-## 3. Steps for RSP_001 (github.com, about 10 minutes)
+## 3. Steps for RSP001 (github.com, about 10 minutes)
 
 **A. Make every RSPNOIZY repo private (signed in as RSPNOIZY)**
 
@@ -60,4 +60,4 @@ Renaming keeps everything: GitHub redirects the old name, so links and clones ke
 - `docs/identity/NOIZY-MAIL-AND-IDENTITY.md`: decision D2 answered.
 - `scripts/sovereign-git/repos.json`: every known repo, ready to mirror privately to Forgejo.
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai | repo: NOIZYGIT-MASTER`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai | repo: NOIZYGIT-MASTER`

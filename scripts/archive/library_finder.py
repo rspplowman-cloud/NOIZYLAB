@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Find every sound library on the drives, and sort it: ORIGINAL (RSP_001's own work) or COMMERCIAL (bought).
+"""Find every sound library on the drives, and sort it: ORIGINAL (RSP001's own work) or COMMERCIAL (bought).
 
     python3 library_finder.py <drive or folder> [<drive or folder> ...]
 
@@ -7,7 +7,7 @@ READ ONLY. Nothing is moved, renamed or opened for writing. Writes to ~/.noizy/l
 
 Why it matters:
   - ORIGINAL libraries exist nowhere else. They are rescued first (cloud_rescue.sh, workspace_plan.py).
-  - COMMERCIAL libraries can be downloaded again from the maker, with RSP_001's account. Uploading them wastes
+  - COMMERCIAL libraries can be downloaded again from the maker, with RSP001's account. Uploading them wastes
     days of the 750 GB daily limit, and most licences do not allow sharing them. For each one the report names
     the maker and where to download the original again (the maker's own app or account page).
   - MIXED folders hold both (for example your own Kontakt patches next to a bought library). Check by hand.
@@ -30,7 +30,7 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import skip_volumes, be_rain, out_dir, stamp
 
-# Maker -> where RSP_001 downloads the original again.
+# Maker -> where RSP001 downloads the original again.
 REDOWNLOAD = {
     "Native Instruments": "Native Access app (sign in with the NI account)",
     "EastWest": "EastWest Installation Center (sign in with the EastWest account)",

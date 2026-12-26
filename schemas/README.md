@@ -36,7 +36,7 @@ interface MC96Envelope {
 ```typescript
 interface ConsentToken {
   id: string;
-  actorId: string;      // RSP_001 format
+  actorId: string;      // RSP001 format
   grantedBy: string;    // who issued
   grantedAt: string;    // ISO 8601
   expiresAt: string | null;
@@ -69,4 +69,4 @@ interface NeverClause {
 }
 ```
 
-killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai

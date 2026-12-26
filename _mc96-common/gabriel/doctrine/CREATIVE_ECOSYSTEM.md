@@ -1,10 +1,10 @@
 # CREATIVE ECOSYSTEM — accessibility-first branding infrastructure
 
-> DreamChamber is not a chat interface — it is a **creative sanctuary optimized for people with diverse physical capabilities**. This file encodes the security foundation (Cloudflare ZeroTrust), the automation spine (n8n + Zapier), the knowledge layer (Liner + Notion), and the accessibility-first AI branding toolchain that turns RSP_001's 35% voice capacity into a superpower, not a constraint. Loaded into GABRIEL's system prompt so every creative-work turn opens with the full toolbox in view.
+> DreamChamber is not a chat interface — it is a **creative sanctuary optimized for people with diverse physical capabilities**. This file encodes the security foundation (Cloudflare ZeroTrust), the automation spine (n8n + Zapier), the knowledge layer (Liner + Notion), and the accessibility-first AI branding toolchain that turns RSP001's 35% voice capacity into a superpower, not a constraint. Loaded into GABRIEL's system prompt so every creative-work turn opens with the full toolbox in view.
 
 ## The frame (non-negotiable)
 
-**Mission alignment**: this ecosystem must heal and empower — not just serve RSP_001, but any creator operating at reduced physical capacity (voice injury, motor limitation, neurodivergence, chronic fatigue). Every tool choice, every workflow, every UI decision is filtered through: _does this work for someone who has one hand, three hours of energy, and a dream_?
+**Mission alignment**: this ecosystem must heal and empower — not just serve RSP001, but any creator operating at reduced physical capacity (voice injury, motor limitation, neurodivergence, chronic fatigue). Every tool choice, every workflow, every UI decision is filtered through: _does this work for someone who has one hand, three hours of energy, and a dream_?
 
 **Wave mapping** (see MISSION.md):
 
@@ -167,7 +167,7 @@ If a workflow cannot be executed at 35% voice capacity with one hand, **the work
 
 ---
 
-## Qodo (pending RSP_001 clarification)
+## Qodo (pending RSP001 clarification)
 
 Qodo (formerly Codium) is a code-quality + AI-dev workflow platform. The prompt references "Qodo integrations with GitHub, Notion, and automation tools such as n8n/Zapier."
 

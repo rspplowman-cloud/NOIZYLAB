@@ -8,7 +8,7 @@
  * 25% → program operations, new territory entry, restoration supplies
  *
  * Ledger: append-only. Never UPDATE. Never DELETE.
- * killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+ * killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
@@ -78,7 +78,7 @@ export const TOKEN_TIERS = [
     minTokens: 500,
     maxTokens: Infinity,
     status: "LIFELUV Legend",
-    perks: ["Full empire access", "Ambassador status", "Direct RSP_001 channel"],
+    perks: ["Full empire access", "Ambassador status", "Direct RSP001 channel"],
   },
 ] as const;
 
@@ -109,7 +109,7 @@ export interface CreditTransaction {
   note?: string;
   territory?: string;
   timestamp: string;
-  verifiedBy?: string; // RSP_001 or local champion ID
+  verifiedBy?: string; // RSP001 or local champion ID
 }
 
 export interface TokenRedemption {
@@ -132,7 +132,7 @@ export interface LifeluvLedgerEntry {
   action?: CreditAction;
   note: string;
   timestamp: string;
-  rspPrincipal: "RSP_001";
+  rspPrincipal: "RSP001";
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -194,7 +194,7 @@ export class LifeluvTokenEngine {
       note: opts?.note,
       territory: opts?.territory,
       timestamp: new Date().toISOString(),
-      verifiedBy: opts?.verifiedBy ?? "RSP_001",
+      verifiedBy: opts?.verifiedBy ?? "RSP001",
     };
   }
 
@@ -216,7 +216,7 @@ export class LifeluvTokenEngine {
       action: opts?.action,
       note,
       timestamp: new Date().toISOString(),
-      rspPrincipal: "RSP_001",
+      rspPrincipal: "RSP001",
     };
   }
 

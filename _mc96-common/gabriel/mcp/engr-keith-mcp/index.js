@@ -2,7 +2,7 @@
 // ENGR_KEITH MCP — technical lead and HEAVEN architect.
 // Reads and plans. Never deploys, runs jobs, reads the vault, or touches consent/ledger/HALT
 // (redteam/agents/ENGR_KEITH.json).
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { join, dirname, basename } from "node:path";
 import { ROOT, walk, rel, ext, read, size, exists, textFiles, parseJsonc, serve, statusOf } from "../lib/noizy-mcp.js";
@@ -97,9 +97,9 @@ const tools = [
             `Preview locally: npx wrangler d1 migrations list ${db} --local`,
             `Apply locally and run tests: npx wrangler d1 migrations apply ${db} --local && npm test`,
             `List pending on remote: npx wrangler d1 migrations list ${db} --remote`,
-            `Apply to remote ONLY with RSP_001 approval (CB01 or GABRIEL runs it): npx wrangler d1 migrations apply ${db} --remote`,
+            `Apply to remote ONLY with RSP001 approval (CB01 or GABRIEL runs it): npx wrangler d1 migrations apply ${db} --remote`,
           ],
-          never: "No migration may touch gabriel_db without explicit RSP_001 approval (OC-2)." };
+          never: "No migration may touch gabriel_db without explicit RSP001 approval (OC-2)." };
       });
     },
   },

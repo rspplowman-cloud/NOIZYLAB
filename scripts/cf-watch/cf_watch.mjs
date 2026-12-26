@@ -118,7 +118,7 @@ ${b(unreachable, "Everything was reachable.")}
 ## What to do
 - **A major version (first number changed):** read its migration guide before upgrading anything.
 - **A changelog post about Email Service, Workers, D1, R2, Tunnel or Agents:** check it against our specs.
-- **Nothing here is applied automatically.** RSP_001 decides.
+- **Nothing here is applied automatically.** RSP001 decides.
 `;
 
 console.log(report);

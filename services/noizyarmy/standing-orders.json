@@ -1,0 +1,26 @@
+{
+  "_rules": "GABRIEL only. Routine verbs only. At least every 15 minutes. A change to this file is a pull request RSP001 approves. See src/standing.mjs.",
+  "orders": [
+    {
+      "id": "health-check",
+      "target": "GABRIEL",
+      "verb": "gabriel_status",
+      "every_minutes": 60,
+      "why": "Hourly health: kernel, threads, watch list, cache. Read only."
+    },
+    {
+      "id": "watch-check",
+      "target": "GABRIEL",
+      "verb": "gabriel_watch_status",
+      "every_minutes": 60,
+      "why": "What GABRIEL is watching. Read only."
+    },
+    {
+      "id": "context-refresh",
+      "target": "GABRIEL",
+      "verb": "gabriel_refresh",
+      "every_minutes": 360,
+      "why": "Refresh live context from the HEAVEN consent kernel every 6 hours. Reads; writes nothing outside GABRIEL."
+    }
+  ]
+}

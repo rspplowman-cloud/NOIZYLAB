@@ -1,6 +1,6 @@
 # Spark Mail AI: complete setup
 
-**For:** RSP_001 (Robert Stephen Plowman)
+**For:** RSP001 (Robert Stephen Plowman)
 **Works with:** `NOIZY-MAIL-AND-IDENTITY.md` and `MAIL-HUB-SPEC.md`
 **Checked:** 2026-10-15, against Spark's help pages and Proton's Bridge documentation. Some details need checking in the app; they're marked ⚠️.
 
@@ -108,7 +108,7 @@ Your full account list (the addresses themselves) belongs in the **private** `no
 
 - **Decision D1 (2026-10-15):** the **brand Gmail** receives a copy of **all brand mail**. Its address is in the private `noizy-identity` repo.
 - **How it gets there:** the Cloudflare mail hub forwards each brand address to it, and keeps a copy in Proton.
-- **Not included until RSP_001 says so:** consent mail and NOIZYKIDZ mail (`ai: never` in `aliases.yaml`).
+- **Not included until RSP001 says so:** consent mail and NOIZYKIDZ mail (`ai: never` in `aliases.yaml`).
 - **Set it up:**
   1. Turn on **2-step verification** in that Google account.
   2. In Spark: **Add Account → Google** → sign in. No password goes into Spark.

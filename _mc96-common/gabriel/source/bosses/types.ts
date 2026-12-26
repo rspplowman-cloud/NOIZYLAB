@@ -28,11 +28,11 @@ export interface Intent {
   boss: BossName;
   /** Stable idempotency / tracing key. */
   correlation_id: string;
-  /** Who initiated — "RSP_001", "discord:<user_id>", "slack:<user_id>", etc. */
+  /** Who initiated — "RSP001", "discord:<user_id>", "slack:<user_id>", etc. */
   from: string;
   /** Free-form verb — e.g. "deploy.heaven", "audit.consent", "speak.ack". */
   verb: string;
-  /** Optional target identifier — e.g. "worker:heaven", "actor:RSP_001". */
+  /** Optional target identifier — e.g. "worker:heaven", "actor:RSP001". */
   target?: string;
   /** Verb-specific arguments. */
   args?: Record<string, unknown>;

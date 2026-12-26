@@ -14,7 +14,7 @@ Homes
 
 Usage:  python3 scripts/noizyhive/hive_plan.py <hive-folder> <dest>
 
-killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 """
 import csv, os, re, sys
 from collections import defaultdict

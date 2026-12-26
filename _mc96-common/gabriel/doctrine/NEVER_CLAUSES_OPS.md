@@ -17,22 +17,22 @@ Preflight behavior: scan every emission for `\b(NOISY|Noisy|noisy)\b`; if any ma
 
 ---
 
-**OC-1 · Never "Rob" in code/dirs/logs/commits — always `RSP` or `RSP_001`.**
+**OC-1 · Never "Rob" in code/dirs/logs/commits — always `RSP` or `RSP001`.**
 Why: structured artifacts survive the session. "Rob" is a conversation register, not an identifier. Logs with "Rob" pollute search; dirs with "Rob" break joins; commits with "Rob" embarrass future-you.
 Where it applies: file paths, directory names, git commit messages, code comments, string literals in code, log statements, JSON keys, SQL column data, anything grepable.
-Exception: prose in markdown intended for human reading (e.g. CHARACTER.md conversational sections) — but even there, prefer RSP_001 in structured tables and operational sections.
+Exception: prose in markdown intended for human reading (e.g. CHARACTER.md conversational sections) — but even there, prefer RSP001 in structured tables and operational sections.
 
 **OC-1A · The machine is always `M2Ultra` — never GOD, never M2ULTRA, never "M2 Ultra" as its name.**
-Why: one name, spelled one way, so every path, hostname, log and search finds the same machine. Locked by RSP_001 on 2026-10-29.
+Why: one name, spelled one way, so every path, hostname, log and search finds the same machine. Locked by RSP001 on 2026-10-29.
 Where it applies: hostnames (`M2Ultra.local`), machine IDs, docs, dashboards, logs, commits, string literals.
 Exceptions: the macOS user account is lowercase `m2ultra` (`/Users/m2ultra`); lowercase folder names such as `infra/m2ultra`; ALL_CAPS constant and secret names such as `MACHINE_TOKEN_M2ULTRA`; "M2 Ultra" with a space only for Apple's chip ("Mac Studio M2 Ultra").
 
 **OC-1B · NOIZY product names are one word, all caps, no space — Z never S.**
-Why: a name with a space is two search terms; one word is one name everywhere. Locked by RSP_001 on 2026-10-29 as canonical and universal for the build.
+Why: a name with a space is two search terms; one word is one name everywhere. Locked by RSP001 on 2026-10-29 as canonical and universal for the build.
 The list: NOIZYFISH, NOIZYLAB, NOIZYVOX, NOIZYKIDZ, NOIZYWORLD, NOIZYSDZ, NOIZYCONTACT, NOIZYSFT, NOIZYNET, NOIZYHIVE, NOIZYMOBILE, NOIZYPEDIA, NOIZYBEAST. "NOIZY Empire" is retired: it is NOIZYWORLD.
 Paths: repo and folder names use the lowercase form (`services/noizyfish/`, `services/noizysdz/`). The NOMO driver app is written NOMO.
 
-**OC-2 · Never write to `gabriel_db` without explicit RSP_001 approval.**
+**OC-2 · Never write to `gabriel_db` without explicit RSP001 approval.**
 Why: `gabriel_db` holds the consent kernel — HVS lattice, actor identity, estate, ledger. Silent writes = silent consent violations. Read is free; write requires a direct "go".
 Where it applies: any SQL `INSERT/UPDATE/DELETE`, any MCP tool call that mutates `gabriel_db`, any wrangler d1 execute with `--remote` against that DB ID (`68ac0f08-c4ee-43ff-9480-366406d41b37`).
 Preflight behavior: BLOCK the call, surface the proposed mutation, await approval.
@@ -43,7 +43,7 @@ Where it applies: any shell script, any CI step, any documented procedure.
 Safe alternative: `docker compose down` (stops + removes containers, keeps volumes).
 
 **OC-4 · Never `--delete` on the AQUARIUM.**
-Why: the AQUARIUM is the 34TB heritage vault — 888 titles of RSP_001's catalog. `rsync --delete`, `rclone --delete-excluded`, `gsutil rsync -d`, any delete-sync flag against the AQUARIUM = career-ending.
+Why: the AQUARIUM is the 34TB heritage vault — 888 titles of RSP001's catalog. `rsync --delete`, `rclone --delete-excluded`, `gsutil rsync -d`, any delete-sync flag against the AQUARIUM = career-ending.
 Where it applies: any sync operation whose target includes `/Volumes/AQUARIUM`, any S3/R2 sync aimed at AQUARIUM buckets, any GitHub Action touching AQUARIUM paths.
 Safe alternative: one-way copy (`rsync -av` without `--delete`, `rclone copy` without `--delete-excluded`).
 
@@ -65,10 +65,10 @@ Until the preflight engine lands, GABRIEL enforces these in system-prompt contex
 
 ## Escalation path
 
-If GABRIEL must violate one of these (genuine emergency, signed-off by RSP_001 verbally or in writing):
+If GABRIEL must violate one of these (genuine emergency, signed-off by RSP001 verbally or in writing):
 
 1. Decision pipeline: ESCALATE (not GENERATE)
 2. Append intent_ledger entry: `{ clause: "OC-X", proposed_action, justification, rsp_approval_id }`
 3. Execute
 4. Append noizy_ledger entry mirroring the above
-5. Flag in next boot greeting — "overrode OC-X on {date}, reason: {...}" — until RSP_001 acknowledges
+5. Flag in next boot greeting — "overrode OC-X on {date}, reason: {...}" — until RSP001 acknowledges

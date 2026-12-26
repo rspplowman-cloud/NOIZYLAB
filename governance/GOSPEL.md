@@ -1,7 +1,7 @@
 # GOSPEL — The NOIZY Empire Core Doctrine
 
 > *"Consent as executable code. Provenance as default. Revocation as sacred. Compensation as automatic."*
-> — Robert Stephen Plowman, RSP_001
+> — Robert Stephen Plowman, RSP001
 
 ---
 
@@ -63,7 +63,7 @@ If no: stop. Full stop.
 
 Every system built under the Gospel must have a Kill Switch:
 
-- **killSwitchHolder**: RSP_001 (`rsp@noizy.ai`)
+- **killSwitchHolder**: RSP001 (`rsp@noizy.ai`)
 - **Activation**: Any consent can be revoked in < 60 seconds
 - **Propagation**: Revocation propagates to all downstream systems automatically
 - **Ledger**: Every kill switch activation is logged on the immutable audit trail
@@ -73,8 +73,8 @@ Every system built under the Gospel must have a Kill Switch:
 
 ## The Covenant
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`
 
 Two years of deep work. This work saved his life. Treat it with that weight.
 
-**GORUNFREE. Built by RSP_001. Protected by HEAVEN. The future is unwritten.**
+**GORUNFREE. Built by RSP001. Protected by HEAVEN. The future is unwritten.**

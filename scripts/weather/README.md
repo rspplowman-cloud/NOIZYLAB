@@ -2,7 +2,7 @@
 
 Doctrine: `_mc96-common/gabriel/doctrine/LIGHTNING_AND_RAIN.md`. Picture: https://claude.ai/artifact/XEJN3zHK3RL6XRMfTKbsJv
 
-- **Lightning:** RSP_001's voice command, switch press or key. It always comes first.
+- **Lightning:** RSP001's voice command, switch press or key. It always comes first.
 - **Thunder:** the live answer to it: a voice reply, a DreamChamber ask. It runs at normal priority.
 - **Rain:** batch AI work (indexing, scans, embeddings). It runs in the background and steps aside instantly.
 

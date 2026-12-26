@@ -7,9 +7,9 @@
  *
  * Lucy routes:    dazeflow entries → long-term memory archive
  * Gabriel logs:   every mission step, consent event, kill switch activation
- * RSP_001 reads:  daily brief via gabriel.morning.md
+ * RSP001 reads:  daily brief via gabriel.morning.md
  *
- * killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+ * killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
@@ -50,7 +50,7 @@ export interface DazeflowEvent {
   detail?: Record<string, unknown>;
   timestamp: string;
   sessionId?: string;
-  rspPrincipal: "RSP_001";
+  rspPrincipal: "RSP001";
 }
 
 export interface DazeflowConfig {
@@ -102,7 +102,7 @@ export class DazeflowLogger {
       detail: opts?.detail,
       timestamp: new Date().toISOString(),
       sessionId: this.config.sessionId,
-      rspPrincipal: "RSP_001",
+      rspPrincipal: "RSP001",
     };
 
     this.buffer.push(event);
@@ -145,7 +145,7 @@ export class DazeflowLogger {
   /**
    * Log Kill Switch activation — highest priority event.
    */
-  killSwitch(tokenId: string, reason: string, activatedBy = "RSP_001"): Promise<void> {
+  killSwitch(tokenId: string, reason: string, activatedBy = "RSP001"): Promise<void> {
     return this.log("kill_switch", `KILL SWITCH: token ${tokenId} revoked — ${reason}`, {
       detail: { tokenId, reason, activatedBy, timestamp: new Date().toISOString() },
     });

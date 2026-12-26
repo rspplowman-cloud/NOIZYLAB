@@ -103,12 +103,12 @@ For every changed file, check against the Hard Safety Contract (A–F):
 
 ### D · No language drift
 
-- "Rob" → "RSP_001" in code/dirs/logs/commits (**OC-1**)
+- "Rob" → "RSP001" in code/dirs/logs/commits (**OC-1**)
 - "85/15" → "75/25" in any public-facing surface (**OC-6**)
 - Worker not called "HEAVEN17" (**OC-5**)
 - `docker compose down -v` not present (**OC-3**)
 - `--delete` not present in any sync against AQUARIUM paths (**OC-4**)
-- Writes against `gabriel_db` require explicit RSP_001 approval comment (**OC-2**)
+- Writes against `gabriel_db` require explicit RSP001 approval comment (**OC-2**)
 
 ### E · No speculation
 

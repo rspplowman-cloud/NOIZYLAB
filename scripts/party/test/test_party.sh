@@ -7,7 +7,7 @@ mkdir -p "$T/home/.noizy" "$T/vol/EW/Hollywood Strings" "$T/vol/RSP/NOIZY Voices
 echo x > "$T/vol/EW/Hollywood Strings/a.ewi"; echo x > "$T/vol/RSP/NOIZY Voices/TaleSpin take1.wav"; echo x > "$T/vol/CLICKING12TB/x/TaleSpin.wav"
 echo "$T/vol/CLICKING12TB" > "$T/home/.noizy/skip-volumes.txt"
 git init -q --bare "$T/forgejo.git"; git clone -q "$T/forgejo.git" "$T/catalog" 2>/dev/null
-git -C "$T/catalog" config user.email c@noizy.local; git -C "$T/catalog" config user.name RSP_001
+git -C "$T/catalog" config user.email c@noizy.local; git -C "$T/catalog" config user.name RSP001
 fail=0; ok() { echo "ok   $1"; }; bad() { echo "FAIL $1"; fail=1; }
 env_run() { HOME="$T/home" NOIZY_OUT_DIR="$T/out" NOIZY_CATALOG_DIR="$T/catalog" PARTY_VOLUMES="$T/vol" PARTY_SKIP_ALLGREEN=1 "$@"; }
 env_run env HALT_URL= bash "$here/party.sh" > "$T/nohalt.txt" 2>&1; [ $? -eq 2 ] && ok "no HALT = nothing runs" || bad "ran without HALT"

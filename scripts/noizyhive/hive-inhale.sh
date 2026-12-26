@@ -3,7 +3,7 @@
 #
 #   Inhale (read-only; nothing moves):
 #     HALT_URL=https://... scripts/noizyhive/hive-inhale.sh [folders or drives...]
-#   Exhale (after RSP_001 has read the plans):
+#   Exhale (after RSP001 has read the plans):
 #     HALT_URL=https://... scripts/noizyhive/hive-inhale.sh --apply <run folder>
 #   Undo an exhale:
 #     HALT_URL=https://... scripts/noizyhive/hive-inhale.sh --undo <run folder>
@@ -19,10 +19,10 @@
 #   6. NOIZYHIVE.md — one page tying it together.
 # Homes live under $NOIZYHIVE_DEST (default /Volumes/12TB/NOIZYHIVE):
 #   PROJECTS/<stack>/<name>   AUDIO|VIDEO|IMAGES|DOCS|CODE|ARCHIVES|APPS|OTHER/<year>
-#   AUDIO/VOICE-RSP_001       _COPIES_REVIEW   _DUPLICATES_REVIEW
+#   AUDIO/VOICE-RSP001       _COPIES_REVIEW   _DUPLICATES_REVIEW
 # Nothing is ever deleted. ~/Library, hidden folders and system folders are never touched.
 #
-# killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+# killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"

@@ -1,6 +1,6 @@
 # The NOIZY nervous system: iPhone 15 Pro Max ⇄ M2Ultra (control, voice, audio)
 
-**One private network, one safe door, and the audio routed like a studio.** Written 2026-11-12 for RSP_001.
+**One private network, one safe door, and the audio routed like a studio.** Written 2026-11-12 for RSP001.
 
 ## 1. The private network: Headscale (control) + Tailscale apps (clients)
 
@@ -55,7 +55,7 @@ tailnet), Shortcuts automations, and SonoBus audio (below). The phone never expo
 - **n8n** (`infra/n8n/`) and **Forgejo** (`scripts/sovereign-git/`) are already wired. Community templates used:
   n8n 17764 (local RAG with Ollama + Qdrant) and 2820 (back up n8n workflows to Forgejo).
 
-## 5. What RSP_001 does once
+## 5. What RSP001 does once
 
 1. Start Remote Control on M2Ultra (`claude remote-control` in Warp), so Claude can install and test all of this there.
 2. `brew install blackhole-16ch` and install SonoBus on Mac and iPhone.

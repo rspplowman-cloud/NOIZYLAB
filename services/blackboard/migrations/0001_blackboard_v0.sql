@@ -5,7 +5,7 @@
 CREATE TABLE IF NOT EXISTS missions (
   mission_id   TEXT PRIMARY KEY,                 -- e.g. M-001
   title        TEXT NOT NULL,
-  opened_by    TEXT NOT NULL,                    -- RSP_001 or an agent name
+  opened_by    TEXT NOT NULL,                    -- RSP001 or an agent name
   risk_class   TEXT NOT NULL CHECK (risk_class IN ('routine','irreversible','consent','money_legal','flagged')),
   status       TEXT NOT NULL DEFAULT 'open' CHECK (status IN ('open','synthesized','accepted','rejected','halted')),
   created_at   TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now'))
@@ -45,8 +45,8 @@ CREATE TABLE IF NOT EXISTS decisions (
   decision     TEXT NOT NULL CHECK (decision IN ('GENERATE','ASK_ARTIST','BLOCK','INHERIT','PROCEED','HOLD')),
   rationale    TEXT NOT NULL,
   claim_ids    TEXT NOT NULL,                    -- JSON array of claim ids relied on
-  decided_by   TEXT NOT NULL,                    -- GABRIEL for synthesis; RSP_001 for acceptance
-  accepted_by  TEXT,                             -- RSP_001 only. succeeded != accepted
+  decided_by   TEXT NOT NULL,                    -- GABRIEL for synthesis; RSP001 for acceptance
+  accepted_by  TEXT,                             -- RSP001 only. succeeded != accepted
   created_at   TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now'))
 );
 

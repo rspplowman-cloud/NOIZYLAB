@@ -181,4 +181,4 @@ Royalty: 75/25 (creators first)
 
 **Community:** [THE GATHERING OF NOIZYFISH](https://whatsapp.com/channel/0029VbC8Ujq96H4OSUbWQA0G) — the WhatsApp channel. Follow for news from every brand.
 
-**killSwitchHolder:** RSP_001 | **covenant:** 75/25 | **canon:** noizy.ai
+**killSwitchHolder:** RSP001 | **covenant:** 75/25 | **canon:** noizy.ai

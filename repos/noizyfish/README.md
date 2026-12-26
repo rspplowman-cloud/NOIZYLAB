@@ -13,7 +13,7 @@
 >
 > ## What Is NOIZYFISH
 >
-> NOIZYFISH is the living legacy vault and master creative brand of **Robert Stephen Plowman (RSP_001)**.
+> NOIZYFISH is the living legacy vault and master creative brand of **Robert Stephen Plowman (RSP001)**.
 >
 > It is the production company, the creative identity, and the archive — a museum-grade catalog of everything Rob has made, protected, and will make. Every track. Every session. Every story. Preserved for 100 years and beyond through OAIS/PREMIS archival standards and C2PA content credentials.
 >
@@ -68,7 +68,7 @@
 > >
 > > > *"We are the new punk rockers: capitalist free thinkers who believe in peace, love, and understanding. Creators take the driver's seat. Greedy interests take the backseat. Flood the world with new art, so well-protected that extraction becomes impossible."*
 > > >
-> > > — **Robert Stephen Plowman, RSP_001**
+> > > — **Robert Stephen Plowman, RSP001**
 > > >
 > > > ---
 > > >
@@ -92,4 +92,4 @@
 
 **Community:** [THE GATHERING OF NOIZYFISH](https://whatsapp.com/channel/0029VbC8Ujq96H4OSUbWQA0G) — the WhatsApp channel. Follow for news from every brand.
 
-**killSwitchHolder:** RSP_001 | **covenant:** 75/25 | **canon:** noizy.ai
+**killSwitchHolder:** RSP001 | **covenant:** 75/25 | **canon:** noizy.ai

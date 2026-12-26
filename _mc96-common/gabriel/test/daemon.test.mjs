@@ -26,7 +26,7 @@ async function daemon(env) {
   return (path, { method = "GET", headers = {}, body } = {}) =>
     fetch(base + path, { method, headers, body: body && JSON.stringify(body) }).then(async (r) => ({ status: r.status, json: await r.json().catch(() => null) }));
 }
-const intent = { boss: "lucy", verb: "ping", correlation_id: "t", from: "RSP_001", source: "test" };
+const intent = { boss: "lucy", verb: "ping", correlation_id: "t", from: "RSP001", source: "test" };
 
 test("another website cannot trigger the push or send intents (CSRF)", async () => {
   const call = await daemon({});

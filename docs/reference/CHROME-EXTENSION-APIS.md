@@ -1,8 +1,8 @@
 # Chrome Extension APIs (kept on file)
 
-**Owner:** Robert Stephen Plowman (RSP_001)
+**Owner:** Robert Stephen Plowman (RSP001)
 **Status:** Reference only. No NOIZY extension is planned yet.
-**Source:** a summary RSP_001 pasted on 2026-10-15. **Not yet checked** against Google's docs (developer.chrome.com/docs/extensions/reference). Check before building anything.
+**Source:** a summary RSP001 pasted on 2026-10-15. **Not yet checked** against Google's docs (developer.chrome.com/docs/extensions/reference). Check before building anything.
 
 ---
 

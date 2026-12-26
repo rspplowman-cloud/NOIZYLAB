@@ -1,21 +1,21 @@
 // NOIZYARMY core: a durable task queue on SQLite (built into Node 22.5+). No I/O besides the DB.
 //
 //   dispatch  GABRIEL hands a task to one soldier (an agent with a red-team profile).
-//   approve   RSP_001 approves a task whose risk is not routine (lightning before rain).
+//   approve   RSP001 approves a task whose risk is not routine (lightning before rain).
 //   claim     a soldier leases its next task; expired leases go back to the queue.
 //   complete  the soldier reports the outcome.
 //
 // Every change is an event in an append-only, hash-chained log (the ledger pattern):
 // the DB refuses UPDATE and DELETE on events, and verifyEvents() finds any edited row.
 //
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { DatabaseSync } from "node:sqlite";
 import { createHash, randomUUID } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
-/** Blackboard risk classes (services/blackboard). Only "routine" runs without RSP_001. */
+/** Blackboard risk classes (services/blackboard). Only "routine" runs without RSP001. */
 const RISK_BY_VERB = [
   [/^(consent|license|licence|synth|voice_clone)/i, "consent"],
   [/^(pay|payout|refund|invoice|llt_|ledger_write|contract|sign)/i, "money_legal"],
@@ -95,7 +95,7 @@ export function openArmy(file, roster, now = () => Date.now()) {
         return get(id);
       });
     },
-    approve(id, approver = "RSP_001") {
+    approve(id, approver = "RSP001") {
       return tx(() => {
         const t = get(id);
         if (!t) throw httpError(404, "no such task");

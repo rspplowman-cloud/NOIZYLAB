@@ -1,6 +1,6 @@
 # Cloudflare SDKs, APIs and tools: the full list
 
-**Owner:** Robert Stephen Plowman (RSP_001)
+**Owner:** Robert Stephen Plowman (RSP001)
 **Checked:** 2026-10-15, against Cloudflare's docs, changelog and the npm, PyPI and Go registries.
 **Kept current by:** the daily **CF watch** (bottom of this page). Versions below are a snapshot; the daily check has the live ones.
 
@@ -91,7 +91,7 @@
   - new posts in the Cloudflare changelog;
   - Cloudflare status and open incidents.
 - **Where the news goes:** one GitHub issue, **"Cloudflare daily check"**. A comment is added only on days something changed.
-- **It is read-only.** It never upgrades, deploys or changes anything. RSP_001 decides.
+- **It is read-only.** It never upgrades, deploys or changes anything. RSP001 decides.
 - **HALT:** once the `HALT_URL` secret is set, the job checks HALT first and stops if HALT is on or unreachable.
 - **Optional account check** (also read-only):
   - Add two repository secrets: `CF_WATCH_TOKEN` (a token with **Read** on Account Settings, Workers Scripts, D1, R2 and Zone, nothing else) and `CF_ACCOUNT_ID`.

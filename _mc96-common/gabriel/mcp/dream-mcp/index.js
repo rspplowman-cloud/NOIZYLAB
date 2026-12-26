@@ -2,7 +2,7 @@
 // DREAM MCP — visionary and long-arc strategist. Advises only: never executes, writes,
 // messages out, or touches vault, consent, ledger or HALT (redteam/agents/DREAM.json).
 // Every line DREAM quotes comes from ratified doctrine. Nothing is invented.
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { join } from "node:path";
 import { ROOT, DOCTRINE, read, rel, exists, textFiles, serve, statusOf } from "../lib/noizy-mcp.js";
@@ -48,7 +48,7 @@ const tools = [
       const flags = INVARIANTS.filter((i) => i.test(proposal)).map(({ id, why }) => ({ invariant: id, why }));
       return { aligned: flags.length === 0, flags,
         mission: canon()[Object.keys(canon())[0]]?.[0] || "Every creative person deserves their own NOIZY.ai.",
-        note: "Heuristic check by DREAM. RSP_001 decides." };
+        note: "Heuristic check by DREAM. RSP001 decides." };
     },
   },
   {
@@ -89,7 +89,7 @@ const tools = [
     handler: ({ section, count = 3 }) => {
       const c = canon();
       const keys = Object.keys(c).filter((k) => !section || k.toLowerCase().includes(section.toLowerCase()));
-      return { source: "_mc96-common/gabriel/doctrine/MISSION_CANON.md (ratified by RSP_001)",
+      return { source: "_mc96-common/gabriel/doctrine/MISSION_CANON.md (ratified by RSP001)",
         sections: Object.keys(c), lines: keys.flatMap((k) => c[k].map((line) => ({ section: k, line }))).slice(0, count) };
     },
   },

@@ -2,7 +2,7 @@
 // SHIRLEY MCP — code and file manager: inventory, dependencies, stats, TODOs, formatting.
 // Read-only here. Never deploys, messages out, reads the vault, or touches consent,
 // ledger or HALT (redteam/agents/SHIRLEY.json). Not SHIRL, the consent guardian.
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { join, basename, dirname } from "node:path";
 import { ROOT, walk, rel, ext, read, size, exists, textFiles, serve, statusOf } from "../lib/noizy-mcp.js";

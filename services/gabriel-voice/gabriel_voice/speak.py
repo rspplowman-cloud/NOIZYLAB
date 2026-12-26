@@ -3,7 +3,7 @@
 Order (fail closed at every step):
   1. HALT clear.
   2. Text checked (length, and never-to-AI material refused).
-  3. Consent gate: a recorded, unchanged, consented RSP_001 take with a transcript.
+  3. Consent gate: a recorded, unchanged, consented RSP001 take with a transcript.
   4. Synthesis, locally.
   5. The use is written to the ledger (text hash, take, model, output hash). No record, no audio.
 """
@@ -23,7 +23,7 @@ def out_dir():
     d.mkdir(parents=True, exist_ok=True)
     return d
 
-def speak(text, engine, takes_dir, catalog="RSP_001", owner="RSP_001"):
+def speak(text, engine, takes_dir, catalog="RSP001", owner="RSP001"):
     why = halt_reason()
     if why:
         raise Refused(f"refused: {why}")

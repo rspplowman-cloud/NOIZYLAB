@@ -106,8 +106,8 @@ RSPNOIZY/NOIZYLAB/
 
 ---
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai | repo: NOIZYGIT-MASTER`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai | repo: NOIZYGIT-MASTER`
 
 *Two years of deep work. This work saved his life. Treat it with that weight.*
 
-**GORUNFREE. Built by RSP_001. Protected by HEAVEN. The future is unwritten.**
+**GORUNFREE. Built by RSP001. Protected by HEAVEN. The future is unwritten.**

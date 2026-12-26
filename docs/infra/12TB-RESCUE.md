@@ -1,7 +1,7 @@
 # The 12 TB drive: complete rescue plan
 
-**Owner:** Robert Stephen Plowman (RSP_001). **Written:** 2026-11-11.
-**Why it matters:** RSP_001 says the 12 TB drive is **essential** for the complete rescue (the archive, AQUARIUM, the Voice Vault demos). See NOI-121 and NOI-66.
+**Owner:** Robert Stephen Plowman (RSP001). **Written:** 2026-11-11.
+**Why it matters:** RSP001 says the 12 TB drive is **essential** for the complete rescue (the archive, AQUARIUM, the Voice Vault demos). See NOI-121 and NOI-66.
 **The drive clicks.** That is a mechanical fault, usually the heads. Every power-on can scratch the platters and destroy data.
 
 ---
@@ -26,7 +26,7 @@ Ask every lab, in writing:
 | No data, no fee? | Yes |
 | Do you work on **helium** drives, in your own cleanroom? | Yes, in-house (not sent elsewhere) |
 | Is the helium refill priced separately? | A clear yes or no, in the quote |
-| Firm quote before any work? | Yes, and nothing starts without RSP_001's written OK |
+| Firm quote before any work? | Yes, and nothing starts without RSP001's written OK |
 | Will you return a **full image** on a new drive I supply? | Yes |
 | Confidentiality agreement? | Yes (the drive may hold voice recordings and unreleased music) |
 | Where is the work done? | In Canada, ideally |
@@ -58,7 +58,7 @@ Get at least two quotes (Montréal or Ottawa, and Toronto).
 [Top data recovery companies in Canada](https://askcomputers.ca/data-recovery/top-data-recovery-companies-canada/).
 Prices are vendor ranges, not quotes.
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`
 
 ## Call sheet: labs to phone first (found 2026-11-12, not yet checked by phone)
 

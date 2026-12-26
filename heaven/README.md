@@ -89,11 +89,11 @@ npm run tail       # Tail live logs
 
 | Concept | Definition |
 |---------|-----------|
-| Actor | A real human whose voice is being protected (e.g., RSP_001) |
+| Actor | A real human whose voice is being protected (e.g., RSP001) |
 | Never Clause | A sacred, immutable boundary that can never be crossed |
 | Consent Token | A cryptographic grant of permission for specific voice use |
 | Descendant | A synthetic voice derived from an actor's voice DNA |
 | Kill Switch | Instant revocation of all consent, effective immediately |
 | Ledger | Immutable audit trail of every event in the system |
 
-killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai

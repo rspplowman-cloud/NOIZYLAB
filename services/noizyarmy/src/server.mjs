@@ -8,7 +8,7 @@
 //   POST /task                       dispatch (HALT must be clear)
 //   GET  /task/:id                   task + its events
 //   GET  /tasks?state=queued         list
-//   POST /task/:id/approve           RSP_001 only: needs NOIZYARMY_APPROVER_KEY
+//   POST /task/:id/approve           RSP001 only: needs NOIZYARMY_APPROVER_KEY
 //   POST /claim        {soldier}     soldier leases its next task (HALT must be clear)
 //   POST /task/:id/complete {soldier, ok, result}
 //   GET  /verify                     walk the event hash chain
@@ -74,8 +74,8 @@ export function startArmy({ dbFile, agentsDir = join(ROOT, "redteam", "agents") 
 
       const approveMatch = p.match(/^\/task\/([\w-]+)\/approve$/);
       if (m === "POST" && approveMatch) {
-        if (!APPROVER) return send(res, 403, { error: "approval needs NOIZYARMY_APPROVER_KEY set (RSP_001's key)" });
-        if (!same(bearer(req), APPROVER)) return send(res, 401, { error: "only RSP_001 can approve" });
+        if (!APPROVER) return send(res, 403, { error: "approval needs NOIZYARMY_APPROVER_KEY set (RSP001's key)" });
+        if (!same(bearer(req), APPROVER)) return send(res, 401, { error: "only RSP001 can approve" });
         return send(res, 200, army.approve(approveMatch[1]));
       }
       if (KEY && !same(bearer(req), KEY)) return send(res, 401, { error: "unauthorized" });

@@ -1,6 +1,6 @@
 # NOIZYINDIES: small Canadian indies meet, share, and become NOIZYFRIENDS
 
-**For:** Robert Stephen Plowman (RSP_001). **Written:** 2026-11-11.
+**For:** Robert Stephen Plowman (RSP001). **Written:** 2026-11-11.
 **Idea:** give small independent labels a place to meet, share costs, and keep 75/25 and ownership.
 The opposite of a catalogue buyer: nobody sells their masters to join.
 
@@ -52,8 +52,8 @@ CIMA, ADISQ and provincial music-association member lists.
 
 ## 4. First 90 days
 
-1. **RSP_001 decides:** the name (NOIZYINDIES, with NOIZYFRIENDS as the community) and whether NOIZY takes any fee.
-2. **One-page invite** in English and French, from RSP_001, signed as a peer.
+1. **RSP001 decides:** the name (NOIZYINDIES, with NOIZYFRIENDS as the community) and whether NOIZY takes any fee.
+2. **One-page invite** in English and French, from RSP001, signed as a peer.
 3. **Return to Analog first:** a reissue of one FISHMUSICINC title on 75/25 clean. A real case study.
 4. **First NOIZYFRIENDS circle** online, 8 labels at most.
 5. **Pressing-pool quote** from one Canadian plant for a combined run.
@@ -72,4 +72,4 @@ CIMA, ADISQ and provincial music-association member lists.
   [ensun: record labels in Canada](https://ensun.io/search/record-label/canada), [Mint Records (Wikipedia)](https://en.wikipedia.org/wiki/Mint_Records).
   Directories, not editorial sources: confirm each label is active.
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

@@ -1,11 +1,11 @@
 ---
 name: workflows
-description: The NOIZY workflow menu for RSP_001. Use when RSP_001 types /workflows, asks "what can we run", or asks to find all knowledge about his Claude history (sessions, chats, spend). Lists every NOIZY workflow with its one command, and runs the "history" workflow that gathers everything about RSP_001's months with Claude into a PRIVATE report.
+description: The NOIZY workflow menu for RSP001. Use when RSP001 types /workflows, asks "what can we run", or asks to find all knowledge about his Claude history (sessions, chats, spend). Lists every NOIZY workflow with its one command, and runs the "history" workflow that gathers everything about RSP001's months with Claude into a PRIVATE report.
 ---
 
 # /workflows
 
-Answer RSP_001 in short bullets (CLAUDE.md). First show the menu, then run what he picks. If he named one, run it.
+Answer RSP001 in short bullets (CLAUDE.md). First show the menu, then run what he picks. If he named one, run it.
 
 ## The menu
 
@@ -24,7 +24,7 @@ Answer RSP_001 in short bullets (CLAUDE.md). First show the menu, then run what 
 | **bridge** | iPhone ⇄ M2Ultra door for Siri | `python3 services/noizybridge/bridge.py` |
 | **bots** | Slack and Discord `/noizy` commands into M2Ultra | `node services/noizybots/src/main.mjs` |
 | **sovereign git** | Mirror repos and Notion to Forgejo | `bash scripts/sovereign-git/sync.sh` |
-| **history** | Everything about RSP_001's time and spend with Claude (below) | run by Claude |
+| **history** | Everything about RSP001's time and spend with Claude (below) | run by Claude |
 
 Every workflow checks HALT first where it changes anything. None of them touches the clicking 12 TB drive.
 
@@ -35,7 +35,7 @@ public place. Money, accounts and chat contents are private.
 
 1. **Claude Code sessions:** `list_sessions` (mine: true), page with `after_id` until `has_more` is false. Count by month,
    by origin (web, desktop, iOS, CLI, Remote Control), by status. List the themes from the titles.
-2. **claude.ai chats:** these are not visible to a session. RSP_001 exports them once: claude.ai → Settings → Privacy →
+2. **claude.ai chats:** these are not visible to a session. RSP001 exports them once: claude.ai → Settings → Privacy →
    **Export data**. The export arrives by email as a zip; read `conversations.json` (count by month, themes).
 3. **Spend, from the source:**
    - claude.ai plan: claude.ai → Settings → **Billing** → invoices.

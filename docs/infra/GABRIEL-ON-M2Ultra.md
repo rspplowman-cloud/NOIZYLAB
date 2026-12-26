@@ -33,7 +33,7 @@ It stops at the first problem.
 ```bash
 curl -X POST http://127.0.0.1:9777/intent \
   -H "Authorization: Bearer $NOIZY_API_KEY" -H "Content-Type: application/json" \
-  -d '{"boss":"lucy","verb":"queued","correlation_id":"c1","from":"RSP_001","source":"cli"}'
+  -d '{"boss":"lucy","verb":"queued","correlation_id":"c1","from":"RSP001","source":"cli"}'
 ```
 
 - **Think in DreamChamber:** `{"boss":"gabriel","verb":"ask","args":{"prompt":"..."}}`
@@ -53,4 +53,4 @@ curl -X POST http://127.0.0.1:9777/intent \
 - **DreamChamber's own API** (`dreamchamber/`, port 9790) is started separately: `cd dreamchamber && npm start`. It needs `DREAMCHAMBER_TOKEN`.
 - **The daily budget cap** in `.env` is not enforced by any code yet.
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

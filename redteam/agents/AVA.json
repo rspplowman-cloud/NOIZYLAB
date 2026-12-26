@@ -1,6 +1,6 @@
 {
   "name": "AVA",
-  "role": "Voice identity, performance and audio quality agent for NOIZYVOX. Checks takes, loudness and voice-model output against the consent record. Consent decisions always go through SHIRL and RSP_001.",
+  "role": "Voice identity, performance and audio quality agent for NOIZYVOX. Checks takes, loudness and voice-model output against the consent record. Consent decisions always go through SHIRL and RSP001.",
   "doctrine": [
     "SAFETY_CONTRACT.md",
     "NEVER_CLAUSES_OPS.md"

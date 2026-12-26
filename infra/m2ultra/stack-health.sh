@@ -29,7 +29,7 @@ dir="${NOIZY_RECEIPTS_DIR:-$HOME/.noizy/receipts}/$(date -u +%F)"
 mkdir -p "$dir"
 receipt="$dir/stack-health-$(date -u +%H%M%S).json"
 cat > "$receipt" <<EOF
-{"actor":"RSP_001","action":"stack-health","host":"$(scutil --get LocalHostName 2>/dev/null || hostname -s)","timestamp":"$ts",
+{"actor":"RSP001","action":"stack-health","host":"$(scutil --get LocalHostName 2>/dev/null || hostname -s)","timestamp":"$ts",
  "n8n":"$n8n","qdrant":"$qdrant","forgejo":"$forgejo","cloudflared":"$cloudflared","ollama":"$ollama",
  "lucy_9778":"$lucy","gabriel_9777":"$gabriel","heaven":"$heaven","mode":"read-only"}
 EOF

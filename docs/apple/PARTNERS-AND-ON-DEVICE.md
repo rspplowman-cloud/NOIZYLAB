@@ -1,6 +1,6 @@
 # Anthropic's partners, and LUCY + GABRIEL on the iPhone (checked 2026-11-12)
 
-**For Robert Stephen Plowman (RSP_001).** What is real today, what we can use, and what was built for it.
+**For Robert Stephen Plowman (RSP001).** What is real today, what we can use, and what was built for it.
 
 ## 1. What Anthropic has with the big companies
 

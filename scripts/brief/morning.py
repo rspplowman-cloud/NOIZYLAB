@@ -5,7 +5,7 @@
     python3 scripts/brief/morning.py --json     # for GABRIEL, LUCY, Siri and the bridge
 
   1. RED      what is wrong right now (HALT, drives that need copying, no scan yet)
-  2. WAITING  what only RSP_001 can do, from ~/.noizy/waiting.md (one per line; delete a line when it is done)
+  2. WAITING  what only RSP001 can do, from ~/.noizy/waiting.md (one per line; delete a line when it is done)
   3. SHIP     the one thing to ship today, from ~/.noizy/ship.md (first line)
 
 No AI writes this: it only reads files and HALT, so it cannot make anything up. Standard library only.

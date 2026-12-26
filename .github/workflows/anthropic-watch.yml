@@ -1,6 +1,6 @@
 # Anthropic watch: every Monday, checks that GABRIEL's Anthropic SDKs and model IDs are current.
 # Read-only. Nothing is upgraded: the report goes to the job summary, and upgrades go through
-# a pull request that RSP_001 approves. Fails (red) only when code names a model the API no
+# a pull request that RSP001 approves. Fails (red) only when code names a model the API no
 # longer lists, because that breaks live calls.
 name: anthropic-watch
 on:

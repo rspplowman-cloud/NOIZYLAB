@@ -10,7 +10,7 @@
  *   import { pipeline } from "./voice/index.js";
  *   await pipeline.say("Deploy noizyfish.com", { requireConsent: true });
  *
- * killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+ * killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
@@ -86,7 +86,7 @@ class SovereignVoicePipeline {
     if (opts.requireConsent && opts.consentToken) {
       const consentResult = await consentOracle.validate({
         tokenId: opts.consentToken,
-        actorId: opts.actorId ?? "RSP_001",
+        actorId: opts.actorId ?? "RSP001",
         descendantId: opts.descendantId ?? "",
         useCategory: "voice_synthesis",
         territory: opts.territory ?? "CA",

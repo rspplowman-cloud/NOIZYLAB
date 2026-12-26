@@ -17,7 +17,7 @@ const { closeMcpBosses } = await import("../dist/bosses/mcp-boss.js");
 after(closeMcpBosses);
 
 let n = 0;
-const send = (boss, verb, args) => dispatch({ boss, verb, args, correlation_id: `t-${++n}`, from: "RSP_001", source: "test" });
+const send = (boss, verb, args) => dispatch({ boss, verb, args, correlation_id: `t-${++n}`, from: "RSP001", source: "test" });
 
 test("every boss answers ping from its real MCP server (no stubs left)", async () => {
   const names = listBosses().map((b) => b.name);
@@ -75,7 +75,7 @@ test("GABRIEL's mind loads his doctrine from doctrine/, including LIGHTNING_AND_
   assert.match(prompt, /OC-0/, "Never Clauses loaded");
   assert.match(prompt, /The rain never blocks the lightning/, "LIGHTNING_AND_RAIN loaded");
   assert.match(prompt, /No NOIZY agent drives a stimulator/, "clinical boundary loaded");
-  assert.doesNotMatch(prompt, /Rob is RSP_001/, "not the 4-line fallback");
+  assert.doesNotMatch(prompt, /Rob is RSP001/, "not the 4-line fallback");
 });
 
 test("GABRIEL's instructions carry the knowledge map: every NOIZY document, one line each", async () => {

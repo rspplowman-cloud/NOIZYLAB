@@ -15,7 +15,7 @@
  *   empire_status      — Full empire brand status
  *
  * Port: stdio (spawned by Claude Agent SDK via .mcp.json)
- * killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+ * killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
@@ -360,7 +360,7 @@ server.setRequestHandler(CallToolRequestSchema, async (req) => {
                     },
                   ],
                   rsp_frequency: 396,
-                  note: "396 Hz — liberation frequency, RSP_001 standard",
+                  note: "396 Hz — liberation frequency, RSP001 standard",
                 },
                 null,
                 2,
@@ -374,7 +374,7 @@ server.setRequestHandler(CallToolRequestSchema, async (req) => {
         const status = await voiceHealth();
         const summary =
           args.summary ||
-          `Empire morning brief — voice: ${status} | ${EMPIRE_BRANDS.length} brands active | covenant: OK | RSP_001 reporting`;
+          `Empire morning brief — voice: ${status} | ${EMPIRE_BRANDS.length} brands active | covenant: OK | RSP001 reporting`;
         await voiceSpeak(summary, "gabriel");
         return {
           content: [
@@ -405,7 +405,7 @@ server.setRequestHandler(CallToolRequestSchema, async (req) => {
           brand: args.brand,
           agent: args.agent || "gabriel",
           timestamp: new Date().toISOString(),
-          rspPrincipal: "RSP_001",
+          rspPrincipal: "RSP001",
         };
         return {
           content: [
@@ -425,7 +425,7 @@ server.setRequestHandler(CallToolRequestSchema, async (req) => {
               text: JSON.stringify(
                 {
                   empire: "NOIZY Empire",
-                  killSwitchHolder: "RSP_001",
+                  killSwitchHolder: "RSP001",
                   covenant: "75/25",
                   canon: "noizy.ai",
                   brands: EMPIRE_BRANDS,

@@ -1,6 +1,6 @@
 # sovereign-git: every repo and every Notion page, home on M2Ultra
 
-**Rule:** no public repos anywhere (RSP_001, 2026-11-11). NOIZYGIT-MASTER is canon; Forgejo holds the sovereign private copy of every repo.
+**Rule:** no public repos anywhere (RSP001, 2026-11-11). NOIZYGIT-MASTER is canon; Forgejo holds the sovereign private copy of every repo.
 Private material (Notion vault, board packs, NOIZYKIDZ) needs a private home. **Forgejo on M2Ultra** is that home:
 it is already in `infra/m2ultra/docker-compose.yml` at `git.noizylab.ca`.
 
@@ -36,7 +36,7 @@ Both tools: **HALT first** (unset or unreachable = stop) and **dry run by defaul
 |---|---|---|
 | **Forgejo** (v17, Oct 2026; v15 is LTS) | The private, sovereign git home. Actions run GitHub-style workflows. | Pick **v15 LTS** for `FORGEJO_TAG` unless a v17 feature is needed. |
 | **n8n** | Schedules and glue: run the daily sync, back up n8n's own workflows to Forgejo (community template 2820), react to Forgejo webhooks. | Forgejo node: `n8n-nodes-gitea-forgejo` (community, unofficial). Red-team it before use. |
-| **GitLens** (VS Code) | See who changed what, inline. Ships the **GitKraken MCP server** (v17.5+). | Fine for RSP_001's own editor. |
+| **GitLens** (VS Code) | See who changed what, inline. Ships the **GitKraken MCP server** (v17.5+). | Fine for RSP001's own editor. |
 | **GitKraken CLI `gk`** | `gk mcp --readonly` gives GABRIEL read-only repo, PR and issue tools. | Start **read-only**. Write tools need a red-team profile in `redteam/agents/` first. |
 | **GitKraken Kepler** | Agentic workspace (public preview, free): runs several Claude Code agents across repos, with an agent graph and a commit composer. | Useful for big multi-repo jobs. Agents still go through branches and pull requests. |
 

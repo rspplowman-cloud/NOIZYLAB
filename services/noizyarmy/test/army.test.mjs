@@ -15,7 +15,7 @@ test("roster is the red-team profiles", () => {
   assert.ok(!roster.has("_TEMPLATE"));
 });
 
-test("risk classes follow the Blackboard: only routine runs without RSP_001", () => {
+test("risk classes follow the Blackboard: only routine runs without RSP001", () => {
   assert.equal(riskOf("dream_vision_check"), "routine");
   assert.equal(riskOf("deploy"), "irreversible");
   assert.equal(riskOf("consent_token_issue"), "consent");

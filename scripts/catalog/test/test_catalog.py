@@ -32,7 +32,7 @@ class Catalog(unittest.TestCase):
 
     def test_writes_commits_and_refuses_push_without_halt(self):
         subprocess.run(["git", "init", "-q", self.repo], check=True)
-        for k, v in (("user.email", "catalog@noizy.local"), ("user.name", "RSP_001")):
+        for k, v in (("user.email", "catalog@noizy.local"), ("user.name", "RSP001")):
             subprocess.run(["git", "-C", self.repo, "config", k, v], check=True)
         r = subprocess.run([sys.executable, TOOL, "--push"], env=self.env, capture_output=True, text=True)
         self.assertEqual(r.returncode, 2, r.stdout + r.stderr); self.assertIn("Not pushing", r.stdout)

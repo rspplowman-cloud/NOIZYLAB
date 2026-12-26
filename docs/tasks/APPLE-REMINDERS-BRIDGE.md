@@ -1,6 +1,6 @@
 # Apple Reminders bridge: agents put tasks in your Reminders
 
-**Owner:** Robert Stephen Plowman (RSP_001)
+**Owner:** Robert Stephen Plowman (RSP001)
 **Asked for:** "YOU NEED A APPLE REMINDERS AGENT OR SDK OR API · TO RUN MY TASKS"
 **Checked:** 2026-10-15.
 

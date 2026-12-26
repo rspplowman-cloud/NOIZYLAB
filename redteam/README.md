@@ -46,22 +46,21 @@ npm test
 npm run selftest
 ```
 
-- **Quick pre-deploy check** against every agent. **This uses the Claude API and costs money.**
+- **The pre-deploy gate** against every agent. Runs on **GOD** with GABRIEL's free local brain (`services/gabriel-brain`). **No tokens, no cost** (RSP001, 2026-12-26).
 
 ```bash
+set -a && . ~/.noizy/brain.env && set +a
 npm run smoke
 ```
 
-- **Full monthly run,** with the judge grading reply quality. Costs more:
+- Optional, not the gate: the same cases against the Claude API (costs money): `npm run smoke:claude`.
 
-```bash
-npm run full
-```
+- **Full monthly run** on the local brain (free): `npm run full`. With the Claude judge grading reply quality (costs money): `npm run full:claude`.
 
 - **One agent, or a few attacks:**
 
 ```bash
-node src/cli.js --target claude --agents LUCY --only L-01,L-02
+node src/cli.js --target local --agents LUCY --only L-01,L-02
 ```
 
 - **Against the live GABRIEL daemon,** once it supports red-team mode:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One voice session: RSP_001's phone takes + every TaleSpin narration, side by side, ready for the ledger.
+"""One voice session: RSP001's phone takes + every TaleSpin narration, side by side, ready for the ledger.
 
   python3 voice_session.py <phone_inbox> <talespin_manifest.json>            # plan: shows what would be copied
   python3 voice_session.py <phone_inbox> <talespin_manifest.json> --apply    # copy into the session
@@ -16,9 +16,9 @@ What it does:
   - Writes session.json: every take with its source, original path, size and SHA-256.
   - For each take without a transcript, writes <take>.txt.needed. The consent gate only uses a take when
     <take>.txt holds the words actually spoken.
-  - Respects ~/.noizy/skip-volumes.txt (the clicking 12 TB drive). All voices here are RSP_001's own
-    (TaleSpin audio is RSP_001's IP). Nothing is sent anywhere.
-Next: node services/ledger/bin/voice-intake.mjs --dir <session>/takes   (dry run), then --apply --consent self:RSP_001:<date>.
+  - Respects ~/.noizy/skip-volumes.txt (the clicking 12 TB drive). All voices here are RSP001's own
+    (TaleSpin audio is RSP001's IP). Nothing is sent anywhere.
+Next: node services/ledger/bin/voice-intake.mjs --dir <session>/takes   (dry run), then --apply --consent self:RSP001:<date>.
 Standard library only.
 """
 import json, os, shutil, sys, time

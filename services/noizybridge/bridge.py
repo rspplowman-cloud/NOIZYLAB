@@ -10,7 +10,7 @@ A short list of verbs, nothing else. No shell, no file paths, no free-form comma
   GET  /drives                      NOIZYTEK's latest drive cards (read only)
   POST /ask   {"q": "..."}          GABRIEL and LUCY answer in role through DreamChamber (advice only; HALT first)
   GET  /army                        NOIZYARMY roster and open tasks (read only; the bridge never dispatches)
-  GET  /brief                       the morning brief: what is red, what waits on RSP_001, the one thing to ship (read only)
+  GET  /brief                       the morning brief: what is red, what waits on RSP001, the one thing to ship (read only)
   POST /files/ask   {"q": "..."}    the file catalog: "where is ...?" (read only, via n8n)
   POST /audio/hijack {"session": "TaleSpin VO", "action": "start"|"stop"}    Audio Hijack session (HALT first)
   POST /airfoil     {"speaker": "Kitchen", "action": "connect"|"disconnect"} Airfoil speaker (HALT first)

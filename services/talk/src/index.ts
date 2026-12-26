@@ -48,7 +48,7 @@ export default {
     const text = String(body.text ?? "");
     const device = String(body.device ?? "iphone").replace(/[^a-z0-9_-]/gi, "").slice(0, 32) || "iphone";
 
-    // HALT first, fail closed. Spoken, so RSP_001 hears why.
+    // HALT first, fail closed. Spoken, so RSP001 hears why.
     if (await halted(env.HALT_URL)) return say("HALT is on, so I'm staying quiet. Clear HALT at M2Ultra to talk.");
 
     const check = checkText(text);

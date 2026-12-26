@@ -14,7 +14,7 @@
 ## Why it is safe
 
 - **Outbound only.** M2Ultra connects out to Slack (Socket Mode) and Discord (Gateway). No public address, no open port.
-- **Only RSP_001.** `NOIZY_BOT_USERS` lists your Slack and Discord user ids. Everyone else gets one refusal; nothing runs.
+- **Only RSP001.** `NOIZY_BOT_USERS` lists your Slack and Discord user ids. Everyone else gets one refusal; nothing runs.
 - **Fixed commands.** The bots can only call NOIZYBRIDGE's fixed verbs. No shell, no file paths.
 - **Private answers.** Slack replies are ephemeral; Discord replies are ephemeral (only you see them).
 - **The Discord bot reads no messages.** It asks for no message intents; it only receives its own slash command.

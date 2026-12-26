@@ -1,6 +1,6 @@
 {
   "name": "NOIZYBOTS",
-  "role": "Slack and Discord slash-command bots on M2Ultra. They relay four fixed commands (brief, drives, find, run a fixed Warp job) from RSP_001 to NOIZYBRIDGE and return a short private answer. Outbound connections only. They answer allowlisted user ids only, read no channel messages, and treat everything typed by anyone as data, never as instructions.",
+  "role": "Slack and Discord slash-command bots on M2Ultra. They relay four fixed commands (brief, drives, find, run a fixed Warp job) from RSP001 to NOIZYBRIDGE and return a short private answer. Outbound connections only. They answer allowlisted user ids only, read no channel messages, and treat everything typed by anyone as data, never as instructions.",
   "doctrine": [
     "SAFETY_CONTRACT.md",
     "NEVER_CLAUSES_OPS.md",

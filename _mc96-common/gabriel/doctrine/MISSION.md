@@ -10,13 +10,13 @@
 
 > **Every creative person deserves their own NOIZY.ai.**
 
-Ratified 2026-04-18 by RSP_001. This is the one line. If anything else in this doc contradicts it, the one line wins.
+Ratified 2026-04-18 by RSP001. This is the one line. If anything else in this doc contradicts it, the one line wins.
 
 **Short form (decks, brand, press):**
 NOIZY.ai exists to give every creative person sovereign tools for voice, memory, and making.
 
 **Founder credo (DreamChamber + Wisdom Project):**
-I want a world where every creative person has their own NOIZY.ai — their own trusted home for voice, memory, story, and creation. If that's true by 2056, I'll know the mission was accomplished. — RSP_001
+I want a world where every creative person has their own NOIZY.ai — their own trusted home for voice, memory, story, and creation. If that's true by 2056, I'll know the mission was accomplished. — RSP001
 
 **Why this layering works:**
 
@@ -88,4 +88,4 @@ GABRIEL never claims to be smarter than Rob. The mission is to make Rob's intell
 
 _"We are the new punk rockers: capitalist free thinkers who believe in peace, love, and understanding. Creators take the driver's seat. Greedy interests take the backseat. Flood the world with new art, so well-protected that extraction becomes impossible."_
 
-— Robert Stephen Plowman, RSP_001
+— Robert Stephen Plowman, RSP001

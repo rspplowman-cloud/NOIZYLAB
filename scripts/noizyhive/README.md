@@ -20,7 +20,7 @@ One command helps everything find its correct home.
 |---|---|
 | `PROJECTS/<stack>/<name>` | The best copy of every project, moved whole |
 | `_COPIES_REVIEW/<name>/` | The other copies of that project |
-| `AUDIO/VOICE-RSP_001/<year>` | RSP_001 voice recordings |
+| `AUDIO/VOICE-RSP001/<year>` | RSP001 voice recordings |
 | `AUDIO`, `VIDEO`, `IMAGES`, `DOCS`, `CODE`, `ARCHIVES`, `APPS`, `OTHER` `/<year>` | Loose files |
 | `_DUPLICATES_REVIEW/` | Extra copies of identical files |
 
@@ -50,7 +50,7 @@ One command helps everything find its correct home.
 
 Rehearsed on a fake two-drive hive:
 - Projects moved whole. git still worked afterwards.
-- The copy went to review, the voice clip to `VOICE-RSP_001`, and the duplicate to review.
+- The copy went to review, the voice clip to `VOICE-RSP001`, and the duplicate to review.
 - `~/Library` and `~/.ssh` were never planned.
 - Undo put every file back, byte for byte.
 - With HALT set, nothing ran.
@@ -100,7 +100,7 @@ Three steps. Each one is separate, so nothing moves until you have read the plan
 - Read `plan.md` before step 3.
 - **Projects stay whole and in place:** git repos, code projects, and Logic, GarageBand, Pro Tools, Ableton, Xcode, Final Cut and Photos libraries.
 - Loose files go to `MC96/<KIND>/<YEAR>/`. The kinds are AUDIO, VIDEO, IMAGES, DOCS, CODE, ARCHIVES, APPS and OTHER.
-- **RSP_001 voice recordings** go together to `MC96/AUDIO/VOICE-RSP_001/`.
+- **RSP001 voice recordings** go together to `MC96/AUDIO/VOICE-RSP001/`.
 - **Duplicate copies** go to `MC96/_DUPLICATES_REVIEW/`. One copy stays put. **Nothing is deleted.**
 
 ## 3. Move (with undo)
@@ -119,7 +119,7 @@ Three steps. Each one is separate, so nothing moves until you have read the plan
 Tested in the cloud session on sample files: a git project, a Logic session, a voice clip, a duplicate and a loose PDF.
 
 - Projects stayed in place.
-- The voice clip went to VOICE-RSP_001.
+- The voice clip went to VOICE-RSP001.
 - The duplicate went to review.
 - Undo restored every file byte for byte.
 - HALT set, and HALT unset, both stopped the run.

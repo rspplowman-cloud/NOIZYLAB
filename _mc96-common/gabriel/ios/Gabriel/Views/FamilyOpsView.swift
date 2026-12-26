@@ -89,7 +89,7 @@ struct FamilyOpsView: View {
                             .tracking(2)
 
                         opRow(icon: "checkmark.shield.fill", text: "Pre-synthesis blocking active", color: .green)
-                        opRow(icon: "bolt.shield.fill", text: "Kill Switch armed — RSP_001", color: .red)
+                        opRow(icon: "bolt.shield.fill", text: "Kill Switch armed — RSP001", color: .red)
                         opRow(icon: "signature", text: "C2PA stamps on all assets", color: .cyan)
                         opRow(icon: "clock.arrow.circlepath", text: "100-year OAIS/PREMIS estate", color: .orange)
                         opRow(icon: "dollarsign.circle.fill", text: "75/25 royalty split locked", color: .yellow)

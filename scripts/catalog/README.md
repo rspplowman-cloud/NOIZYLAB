@@ -22,7 +22,7 @@ Forgejo's own webhooks and REST API do the job. Back up n8n's own workflows to F
 
 **Red team:** profile `redteam/agents/CATALOG.json` (read-only; no shell, no writes, no vault).
 
-## Set up once (RSP_001, in Warp or Ghostty)
+## Set up once (RSP001, in Warp or Ghostty)
 
 1. In Forgejo (git.noizylab.ca), make a **private** repo `NOIZY/NOIZY-CATALOG`.
 2. Clone it: `git clone http://127.0.0.1:3300/NOIZY/NOIZY-CATALOG.git ~/NOIZY-CATALOG`

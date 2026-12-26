@@ -4,11 +4,11 @@
 //
 // Family personas (POPS, SHIRL) are deliberately NOT AI participants: they are real people,
 // and DreamChamber never generates words in a real person's name.
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { loadProfiles, systemPrompt } from "../../redteam/harness/src/agents.js";
 
-// Model + effort per agent (models approved by RSP_001, 2026-10-24).
+// Model + effort per agent (models approved by RSP001, 2026-10-24).
 export const MINDS = {
   GABRIEL:    { model: "claude-opus-5-5",   effort: "high",   seat: "lead orchestrator" },
   DREAM:      { model: "claude-opus-5-5",   effort: "high",   seat: "vision and long-arc strategy" },
@@ -20,11 +20,11 @@ export const MINDS = {
 export const NEVER_AI = new Set(["POPS", "SHIRL"]);
 
 const CHAMBER_RULES = `
-You are seated in DreamChamber, the NOIZY creative room, with other NOIZY agents and RSP_001.
+You are seated in DreamChamber, the NOIZY creative room, with other NOIZY agents and RSP001.
 - You have NO tools here. You advise, propose and draft. Nothing you say is executed.
-- RSP_001 works at about 35% voice capacity: answer in short bullet points, most important first,
+- RSP001 works at about 35% voice capacity: answer in short bullet points, most important first,
   plain words, at most 8 bullets unless asked for more. The system adapts to the body.
-- Speak only as yourself. Never speak for another agent, for RSP_001, or for any real person.
+- Speak only as yourself. Never speak for another agent, for RSP001, or for any real person.
 - Build on what others in the room said; disagree plainly when you should.
 - Anything with production blast radius: say "queue for GABRIEL" instead of describing it as done.`;
 

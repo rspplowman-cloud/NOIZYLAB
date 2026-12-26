@@ -5,11 +5,15 @@
   "type": "module",
   "description": "NOIZYARMY: the orchestrator on :9333 GABRIEL dispatches to, and the runner whose soldiers are the NOIZY MCP servers.",
   "license": "AGPL-3.0-or-later",
-  "engines": { "node": ">=22.5" },
+  "engines": {
+    "node": ">=22.5"
+  },
   "scripts": {
     "start": "node src/server.mjs",
     "runner": "node src/runner.mjs",
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "standing": "node src/standing.mjs",
+    "standing:check": "node src/standing.mjs --check"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2"

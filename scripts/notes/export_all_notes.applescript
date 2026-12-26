@@ -4,7 +4,7 @@
 -- Run on the Mac:  osascript scripts/notes/export_all_notes.applescript
 -- Output:          ~/NOIZYBEAST/notes-export/
 -- Locked (password-protected) notes cannot be read and are listed in _skipped.txt.
--- killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+-- killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 on clean(t)
 	set bad to {"/", ":", "\\", "\"", "*", "?", "<", ">", "|", return, linefeed}

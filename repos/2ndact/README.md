@@ -34,7 +34,7 @@ support that transition with zero friction and full sovereignty.
 - All inter-system messages route through the MC96 envelope contract
 - Every action emits a receipt ref traceable back to the originating actor
 - 75/25 covenant enforced at the bridge layer
-- killSwitchHolder: RSP_001 can halt any bridge at any time
+- killSwitchHolder: RSP001 can halt any bridge at any time
 - AIVA voice synthesis requires signed Source Actor consent before activation
 
 ---
@@ -56,4 +56,4 @@ support that transition with zero friction and full sovereignty.
 
 **Community:** [THE GATHERING OF NOIZYFISH](https://whatsapp.com/channel/0029VbC8Ujq96H4OSUbWQA0G) — the WhatsApp channel. Follow for news from every brand.
 
-**killSwitchHolder:** RSP_001 | **covenant:** 75/25 | **canon:** noizy.ai
+**killSwitchHolder:** RSP001 | **covenant:** 75/25 | **canon:** noizy.ai

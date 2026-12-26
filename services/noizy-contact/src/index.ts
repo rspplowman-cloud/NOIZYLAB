@@ -1,15 +1,15 @@
 // src/index.ts
-// NOIZYCONTACT — the Cloudflare Worker that lets a cloud session (Claude, RSP_001)
+// NOIZYCONTACT — the Cloudflare Worker that lets a cloud session (Claude, RSP001)
 // reach M2Ultra through LUCY without opening a single inbound port on the Mac.
 //
 // Shape (one chain, boring on purpose):
 //   LUCY on M2Ultra  --outbound WebSocket-->  Machine Durable Object (one per machine)
-//   Claude / RSP_001  --POST /contact/M2Ultra-->  Worker  --relay-->  DO  --socket-->  LUCY
+//   Claude / RSP001  --POST /contact/M2Ultra-->  Worker  --relay-->  DO  --socket-->  LUCY
 //   Every contact ends in a Rule Zero receipt in D1: who asked, what ran, how to reverse it.
 //
 // Doctrine honoured here:
 //   - Deny by default: only actions in ACTIONS are relayed; everything else is refused.
-//   - asserted_by is always an identifier from the ASSERTED_BY list (RSP_001, CLAUDE, LUCY ...).
+//   - asserted_by is always an identifier from the ASSERTED_BY list (RSP001, CLAUDE, LUCY ...).
 //   - Secrets live in Worker Secrets, never in code; the Mac side reads its token from
 //     the macOS Keychain or the environment.
 //   - HALT first: no request reaches the machine unless $HALT_URL/status says {"halted":false}.
@@ -29,11 +29,11 @@ export interface Env {
   DB: D1Database;
   CONTROL_RL: RateLimit;
   // Secrets (wrangler secret put ...)
-  CONTROL_TOKEN: string; // Claude / RSP_001 -> this Worker
+  CONTROL_TOKEN: string; // Claude / RSP001 -> this Worker
   MACHINE_TOKEN_M2ULTRA: string; // LUCY on M2Ultra -> this Worker (one per machine: MACHINE_TOKEN_<NAME>)
   // Vars (wrangler.jsonc)
   MACHINES: string; // "M2Ultra" or "M2Ultra,MICHAEL"
-  ASSERTED_BY: string; // "RSP_001,CLAUDE,GABRIEL,LUCY,SHIRL,ENGR_KEITH,POPS,DREAM"
+  ASSERTED_BY: string; // "RSP001,CLAUDE,GABRIEL,LUCY,SHIRL,ENGR_KEITH,POPS,DREAM"
   REQUEST_TIMEOUT_MS: string; // "15000"
   HALT_URL: string; // HALT worker base URL; unset or unreachable = halted
 }

@@ -10,7 +10,7 @@ Read only. Standard library Python (comes with macOS). Background priority.
 
 ## TaleSpin finder
 
-All TaleSpin audio (the 2020 VR project) is RSP_001's IP.
+All TaleSpin audio (the 2020 VR project) is RSP001's IP.
 
 1. Open **Warp** or **Ghostty** in `~/NOIZYLAB`.
 2. Run: `python3 scripts/archive/talespin_finder.py "/Volumes/<drive>" --hash`
@@ -80,9 +80,9 @@ Send each take:
 5. Check the list. Then copy: add `--apply` to the same command.
 6. For each take, type the exact words into `<take>.txt` and delete `<take>.txt.needed`.
 7. Ledger, dry run: `node ~/NOIZYLAB/services/ledger/bin/voice-intake.mjs --dir ~/NOIZY-VoiceSession/<date>/takes`
-8. Record them: add `--apply --consent self:RSP_001:<date>` (and `--genesis` the very first time).
+8. Record them: add `--apply --consent self:RSP001:<date>` (and `--genesis` the very first time).
 
-GABRIEL's voice service only uses a take that is in the ledger, is RSP_001's, has a consent reference,
+GABRIEL's voice service only uses a take that is in the ledger, is RSP001's, has a consent reference,
 is unchanged, and has its transcript. A take with no `.txt` is simply not used.
 
 ## Cloud rescue: every healthy drive to the cloud, encrypted
@@ -118,7 +118,7 @@ see `docs/infra/12TB-RESCUE.md`).
 
 ### Several accounts, one rescue
 
-RSP_001 has several Google, Microsoft and Apple accounts. Each one can become an rclone remote, each wrapped in its own
+RSP001 has several Google, Microsoft and Apple accounts. Each one can become an rclone remote, each wrapped in its own
 encrypted `crypt` remote. Names only, never addresses, in this public repo: `gdrive-<label>`, `onedrive-<label>`, `icloud-<label>`.
 
 | Kind | rclone type | Notes |
@@ -146,9 +146,9 @@ drives**. It only measures and writes a plan; the upload is still `cloud_rescue.
 - **Storage is pooled:** seats × 2 TB on Business Standard, seats × 5 TB on Business Plus. The plan says how many
   seats the libraries need.
 - **Sealed drives:** names with consent, kidz, family, vault or voice models get their own shared drive with
-  RSP_001 as the only member. Every file is encrypted on M2Ultra first, so Google's AI features can never read it.
+  RSP001 as the only member. Every file is encrypted on M2Ultra first, so Google's AI features can never read it.
 
-Steps for RSP_001 (Warp or Ghostty):
+Steps for RSP001 (Warp or Ghostty):
 
 1. Check the Workspace subscription is active (admin.google.com → Billing).
 2. Plan: `python3 scripts/archive/workspace_plan.py <library> <library> ... --plan standard`
@@ -164,7 +164,7 @@ Run this **before** the Workspace plan. It looks inside every library and sorts 
 
 | Kind | What it means | What happens |
 |---|---|---|
-| **Original** | RSP_001's own work: session files (.logicx, .ptx, .als, …) or NOIZY names | Rescue first. |
+| **Original** | RSP001's own work: session files (.logicx, .ptx, .als, …) or NOIZY names | Rescue first. |
 | **Mixed** | Your own files next to a bought library (for example your Kontakt patches) | Check by hand. |
 | **Unknown** | No evidence either way | A person decides. |
 | **Commercial** | Bought: maker file types (.nicnt, .nkx, .ewi, .ewc, .ufs, .alp, STEAM) or a maker's folder name | Not uploaded. The report names the maker and where to download the original again. |

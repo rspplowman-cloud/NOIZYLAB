@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!-- THUNDER: the NOIZY voice service on 127.0.0.1:9799. Normal priority: a spoken reply answers RSP_001.
+<!-- THUNDER: the NOIZY voice service on 127.0.0.1:9799. Normal priority: a spoken reply answers RSP001.
      Settings (HALT_URL, NOIZY_LEDGER_DIR, GABRIEL_VOICE_TAKES) live in ~/.noizy/voice.env (chmod 600), not here.
      Install: cp to ~/Library/LaunchAgents/ai.noizy.voice.plist, then
               launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/ai.noizy.voice.plist -->
