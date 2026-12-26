@@ -69,7 +69,7 @@ RSP001's decisions (2026-12-26):
 
 | Where | What it calls | Switch to |
 |---|---|---|
-| `_mc96-common/gabriel/source` (GABRIEL's daemon on GOD) | Claude API | The local brain (`services/gabriel-brain`), in phase 2 |
+| `_mc96-common/gabriel/source` (GABRIEL's daemon on GOD) | ~~Claude API~~ | **Done (phase 2):** `source/brain.ts` on the local brain |
 | `services/talk` (a Cloudflare Worker) | Claude API | GOD's local brain over the private link, or retire it |
 | `redteam/harness` `npm run smoke` (the deploy gate in CLAUDE.md and CI) | Claude API | `npm run smoke:local` on GOD (built in phase 1). Needs RSP001's decision, because CLAUDE.md names the gate |
 | `repos/…` (old imported repos) | Claude API | Archive only; nothing runs from there |
@@ -77,7 +77,7 @@ RSP001's decisions (2026-12-26):
 ## Phases (each one a pull request RSP001 approves)
 
 1. **GOD brain.** Built: `services/gabriel-brain` (Ollama, LM Studio or MLX on 127.0.0.1) and the red-team `local` target (`npm run smoke:local`). RSP001 installs it and the red team picks the model.
-2. **The routing gate.** In GABRIEL: everyday work to the everyday local model, hard work to the big local model, never-to-AI material refused before any model sees it, and **any paid API address refused** (no tokens). Red-team cases for each line of the rule.
+2. **The routing gate. Done (2026-12-26):** `_mc96-common/gabriel/source/brain.ts`, tested in `test/brain.test.mjs`. In GABRIEL: everyday work to the everyday local model, hard work to the big local model, never-to-AI material refused before any model sees it, and **any paid API address refused** (no tokens). Red-team cases for each line of the rule.
 3. **The link.** WireGuard on GOD and the iPhone. LUCY talks to GABRIEL over it. Cloudflare Tunnel stays as fallback.
 4. **GABRIEL's desk tools.** Desktop Commander, Obsidian and DEVONthink as MCP tools on GOD, each red-teamed first.
 5. **LUCY's app.** Foundation Models on the phone, GOD as the custom provider, WhisperKit for listening, Moira for speaking. LUCY still only relays (`redteam/agents/LUCY.json` unchanged).

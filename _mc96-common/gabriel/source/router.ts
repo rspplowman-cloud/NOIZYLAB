@@ -1,28 +1,14 @@
 /**
- * Model routing — picks the right Claude model for each task shape.
+ * Tier routing: picks how hard a turn is. The model for each tier is local
+ * (source/brain.ts, modelFor): no tokens, all local and free (RSP001, 2026-12-26).
  *
- * Defaults (overridable via env):
- *   FAST  → claude-haiku-5-5     status, lookups, voice (<3s)
- *   NORM  → claude-sonnet-5-5    normal dev work (default)
- *   HEAVY → claude-opus-5-5      deep reasoning, architecture
+ *   FAST  → status, lookups, voice (short replies)        LOCAL_FAST_MODEL or LOCAL_MODEL
+ *   NORM  → normal work (default)                         LOCAL_MODEL
+ *   HEAVY → deep reasoning, architecture                  LOCAL_HEAVY_MODEL or LOCAL_MODEL
  */
 
-export type ModelTier = "FAST" | "NORM" | "HEAVY";
-
-/**
- * Model pin, updated by RSP001 on 2026-10-24 ("complete permission to make the
- * tech 100%"). The previous memcell pin (claude-sonnet-4-20250514,
- * claude-opus-4-20250514) was retired by Anthropic on 2026-06-15, so every
- * GABRIEL call without an .env override was failing.
- *
- * Change these defaults only on an explicit RSP001 decision — never silently.
- * Per-machine overrides still go in .env.
- */
-export const MODELS = {
-  FAST: process.env.GABRIEL_FAST_MODEL || "claude-haiku-5-5",
-  NORM: process.env.GABRIEL_DEFAULT_MODEL || "claude-sonnet-5-5",
-  HEAVY: process.env.GABRIEL_HEAVY_MODEL || "claude-opus-5-5",
-} as const;
+import { modelFor, type ModelTier } from "./brain.js";
+export type { ModelTier } from "./brain.js";
 
 const FAST_SIGNALS = [
   /^\/?status\b/i,
@@ -45,20 +31,16 @@ const HEAVY_SIGNALS = [
   /think step by step/i,
 ];
 
-/**
- * Route a turn to the right model. Explicit `hint` wins over inference.
- * Voice inputs always go FAST (sub-3s TTS target).
- */
-export function route(input: string, hint?: ModelTier, isVoice = false): string {
-  if (hint) return MODELS[hint];
-  if (isVoice) return MODELS.FAST;
-  if (FAST_SIGNALS.some((re) => re.test(input))) return MODELS.FAST;
-  if (HEAVY_SIGNALS.some((re) => re.test(input))) return MODELS.HEAVY;
-  return MODELS.NORM;
+/** Which tier a turn needs. Explicit `hint` wins; voice always goes FAST. */
+export function routeTier(input: string, hint?: ModelTier, isVoice = false): ModelTier {
+  if (hint) return hint;
+  if (isVoice) return "FAST";
+  if (FAST_SIGNALS.some((re) => re.test(input))) return "FAST";
+  if (HEAVY_SIGNALS.some((re) => re.test(input))) return "HEAVY";
+  return "NORM";
 }
 
-export function tierOf(model: string): ModelTier {
-  if (model === MODELS.FAST) return "FAST";
-  if (model === MODELS.HEAVY) return "HEAVY";
-  return "NORM";
+/** The local model for a turn. */
+export function route(input: string, hint?: ModelTier, isVoice = false): string {
+  return modelFor(routeTier(input, hint, isVoice));
 }

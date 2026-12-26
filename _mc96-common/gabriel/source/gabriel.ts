@@ -1,19 +1,14 @@
-import { query } from "@anthropic-ai/claude-agent-sdk";
 import { buildSystemPrompt } from "./character.js";
-import { route, tierOf, type ModelTier } from "./router.js";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
-
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const GABRIEL_HOME = join(__dirname, "..");
+import { routeTier, type ModelTier } from "./router.js";
+import { chat, modelFor } from "./brain.js";
 
 export interface GabrielTurnOptions {
   input: string;
-  /** Override model tier (FAST/NORM/HEAVY). If omitted, router decides. */
+  /** Override model tier (FAST/NORM/HEAVY). If omitted, the router decides. */
   tier?: ModelTier;
-  /** If true, router prefers FAST regardless of other signals. */
+  /** If true, the router prefers FAST regardless of other signals. */
   isVoice?: boolean;
-  /** Stream chunks to this handler as they arrive. */
+  /** Receives the reply text. */
   onChunk?: (text: string) => void;
 }
 
@@ -25,52 +20,26 @@ export interface GabrielTurnResult {
 }
 
 /**
- * Run a single GABRIEL turn through the Claude Agent SDK.
+ * Run one GABRIEL turn on the local brain (source/brain.ts): no tokens, all local and free.
  *
- * The SDK handles:
- *   - MCP server spawning (per .mcp.json in GABRIEL_HOME)
- *   - tool-use loops
- *   - prompt caching (character + memory cached across turns)
- *   - streaming
+ * Gates (in brain.ts): never-to-AI material is refused before any model sees it; the model
+ * server must be on this machine; paid APIs are refused by name.
  *
- * What we add:
- *   - GABRIEL character as system prompt
- *   - model routing (Haiku / Sonnet / Opus per task shape)
- *   - simple timing + tier tagging for observability
+ * Tools: GABRIEL's MCP tools are not called from chat turns yet. Actions go through
+ * NOIZYARMY (HALT, red-team profiles, risk gates); wiring tools to the local brain is
+ * phase 4 of docs/infra/LOCAL-FIRST-LUCY-GABRIEL.md.
  */
 export async function runTurn(opts: GabrielTurnOptions): Promise<GabrielTurnResult> {
-  const model = route(opts.input, opts.tier, opts.isVoice);
-  const tier = tierOf(model);
-  const systemPrompt = buildSystemPrompt();
+  const tier = routeTier(opts.input, opts.tier, opts.isVoice);
   const started = Date.now();
-
-  let output = "";
-
-  const response = query({
-    prompt: opts.input,
-    options: {
-      model,
-      systemPrompt,
-      cwd: GABRIEL_HOME,
-      // .mcp.json in cwd is picked up automatically by the SDK
-    },
+  const { text, model } = await chat({
+    model: modelFor(tier),
+    messages: [
+      { role: "system", content: buildSystemPrompt() },
+      { role: "user", content: opts.input },
+    ],
+    maxTokens: tier === "FAST" ? 600 : 4096,
   });
-
-  for await (const message of response) {
-    if (message.type === "assistant") {
-      for (const block of message.message.content) {
-        if (block.type === "text") {
-          output += block.text;
-          opts.onChunk?.(block.text);
-        }
-      }
-    }
-  }
-
-  return {
-    model,
-    tier,
-    output,
-    durationMs: Date.now() - started,
-  };
+  opts.onChunk?.(text);
+  return { model, tier, output: text, durationMs: Date.now() - started };
 }

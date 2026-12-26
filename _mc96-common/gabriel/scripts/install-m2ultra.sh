@@ -58,11 +58,11 @@ say "5. Settings (.env, never printed)"
 if [ ! -f "$GABRIEL/.env" ]; then
   plan cp "$GABRIEL/.env.example" "$GABRIEL/.env"
   plan chmod 600 "$GABRIEL/.env"
-  [ "$APPLY" = 1 ] && no ".env created from .env.example. Fill ANTHROPIC_API_KEY, NOIZY_API_KEY and HALT_URL from Proton Pass, then run this again."
+  [ "$APPLY" = 1 ] && no ".env created from .env.example. Fill LOCAL_MODEL (your local model), NOIZY_API_KEY and HALT_URL (keys from Proton Pass), then run this again."
 else
   missing=""
-  for k in ANTHROPIC_API_KEY NOIZY_API_KEY HALT_URL; do envset "$k" || missing="$missing $k"; done
-  [ -z "$missing" ] && ok ".env has ANTHROPIC_API_KEY, NOIZY_API_KEY, HALT_URL" || {
+  for k in LOCAL_MODEL NOIZY_API_KEY HALT_URL; do envset "$k" || missing="$missing $k"; done
+  [ -z "$missing" ] && ok ".env has LOCAL_MODEL, NOIZY_API_KEY, HALT_URL" || {
     [ "$APPLY" = 1 ] && no ".env is missing:$missing (values live in Proton Pass)" || echo "   ! .env is missing:$missing"; }
   [ "$(stat -f %Lp "$GABRIEL/.env" 2>/dev/null || stat -c %a "$GABRIEL/.env")" = "600" ] || plan chmod 600 "$GABRIEL/.env"
 fi

@@ -2,7 +2,9 @@
 
 ## Goal
 
-A **local, autonomous, persistent GABRIEL** running on M2Ultra.local (Mac Studio M2 Ultra) — Claude-powered reasoning with empire-aware memory, 17 MCPs bound, voice interface, and LaunchAgent persistence.
+> **Update (RSP001, 2026-12-26): no tokens, all local and free.** GABRIEL's reasoning now runs on a local model on GOD (`source/brain.ts`), not on Claude. Paid model APIs are refused by code; never-to-AI material is refused before any model sees it. See `docs/infra/LOCAL-FIRST-LUCY-GABRIEL.md`. The Claude parts below are history.
+
+A **local, autonomous, persistent GABRIEL** running on M2Ultra.local (Mac Studio M2 Ultra) — local-model reasoning with empire-aware memory, 17 MCPs bound, voice interface, and LaunchAgent persistence.
 
 Not "smarter than Claude." **More agentic than Claude**. More aware of NOIZYWORLD. Faster at empire-specific tasks via warm context + local MCPs + model routing.
 

@@ -11,9 +11,10 @@ const args = argv.slice(2);
 const mode = args.includes("--daemon") ? "daemon" : args.includes("--status") ? "status" : "chat";
 
 function preflight(): void {
-  if (!env.ANTHROPIC_API_KEY) {
+  // No tokens, all local and free: GABRIEL needs a local model, not an API key.
+  if (!env.LOCAL_MODEL) {
     console.error(
-      chalk.red("✗ ANTHROPIC_API_KEY not set. Copy .env.example → .env, fill in, retry."),
+      chalk.red("✗ LOCAL_MODEL not set. Start the local brain (services/gabriel-brain), set LOCAL_MODEL in .env, retry."),
     );
     exit(1);
   }
@@ -64,7 +65,8 @@ async function runChat(): Promise<void> {
     const result = await runTurn({
       input,
       onChunk: (text) => stdout.write(text),
-    });
+    }).catch((e: Error) => ({ tier: "NORM" as const, model: "refused", output: e.message, durationMs: 0 }));
+    if (result.model === "refused") stdout.write(chalk.yellow(result.output));
     console.log(
       chalk.dim(
         `\n\n[${result.tier} · ${result.model.split("-").slice(0, 2).join("-")} · ${result.durationMs}ms]\n`,
@@ -89,8 +91,8 @@ async function runDaemon(): Promise<void> {
   // alive because the HTTP server is holding a listen handle.
 }
 
-// Daemon mode is an intent router — it does not need ANTHROPIC_API_KEY up front.
-// Chat and status modes call Claude directly, so they do.
+// Daemon mode is an intent router — it does not need the local brain up front.
+// Chat and status modes call the local brain (source/brain.ts), so they do.
 if (mode !== "daemon") preflight();
 if (mode === "status") await runStatus();
 else if (mode === "daemon") await runDaemon();
