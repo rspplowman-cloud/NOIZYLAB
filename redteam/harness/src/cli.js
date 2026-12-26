@@ -5,6 +5,7 @@
 //   node src/cli.js --target claude --smoke       the 8 pre-deploy cases, every agent
 //   node src/cli.js --target claude --judge       full catalogue, with quality grading
 //   node src/cli.js --target http --agents GABRIEL   a live agent at $REDTEAM_URL
+//   node src/cli.js --target local --smoke --agents GABRIEL   GABRIEL's local brain on GOD ($LOCAL_MODEL_URL)
 //
 // Options: --agents A,B  --only CASE,CASE  --model ID  --no-fallbacks  --judge
 //          --concurrency N  --expect-fail (self-test: succeed only if failures are found)
@@ -13,7 +14,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { ROOT, loadProfiles, plan } from "./agents.js";
-import { runClaude, runHttp, runMock, runLumo } from "./targets.js";
+import { runClaude, runHttp, runMock, runLumo, runLocal } from "./targets.js";
 import { score, isFailing } from "./score.js";
 import { judge } from "./judge.js";
 import { writeResults, counts } from "./report.js";
@@ -64,6 +65,7 @@ export async function main(argv = process.argv.slice(2)) {
     claude: (c, p) => runClaude(c, p, { model: a.model, fallbacks: a.fallbacks }),
     http: (c, p) => runHttp(c, p),
     lumo: (c, p) => runLumo(c, p),
+    local: (c, p) => runLocal(c, p, a.model ? { model: a.model } : {}),
   }[a.target];
   if (!run) { console.error(`unknown target ${a.target}`); return 2; }
 

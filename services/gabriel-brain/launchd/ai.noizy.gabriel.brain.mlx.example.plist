@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- GABRIEL's brain, MLX engine only (Ollama and LM Studio run as their own apps).
+     Listens on 127.0.0.1 only. CORS limited to GABRIEL's daemon (no website can call it).
+     Install: cp to ~/Library/LaunchAgents/ai.noizy.gabriel.brain.plist, then
+              launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/ai.noizy.gabriel.brain.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>             <string>ai.noizy.gabriel.brain</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>-c</string>
+    <string>set -a; . "$HOME/.noizy/brain.env"; set +a; exec "$HOME/.noizy/brain-venv/bin/mlx_lm.server" --model "$GABRIEL_BRAIN_MLX_MODEL" --host 127.0.0.1 --port 8088 --allowed-origins http://127.0.0.1:9777</string>
+  </array>
+  <key>RunAtLoad</key>         <true/>
+  <key>KeepAlive</key>         <true/>
+  <key>ThrottleInterval</key>  <integer>30</integer>
+  <key>ProcessType</key>       <string>Standard</string>
+  <key>StandardOutPath</key>   <string>/Users/m2ultra/NOIZYBEAST/logs/ai.noizy.gabriel.brain.log</string>
+  <key>StandardErrorPath</key> <string>/Users/m2ultra/NOIZYBEAST/logs/ai.noizy.gabriel.brain.log</string>
+</dict>
+</plist>

@@ -25,7 +25,7 @@ RSP001's decisions (2026-12-26):
 
 | Part | Pick | Licence | Why |
 |---|---|---|---|
-| Local model server | **mlx-lm** (Apple's MLX), with **llama.cpp** server as the second engine | MIT / MIT | MLX is Apple's own framework for Apple Silicon; llama.cpp runs GGUF models and is the most battle-tested |
+| Local model server | **Ollama** (default), **LM Studio**, or **mlx-lm** (Apple's MLX): one setting picks (`services/gabriel-brain`) | MIT / free app / MIT | All three speak the same API on 127.0.0.1; the red team picks the model |
 | Models | Open-weight models; read each model card and licence on Hugging Face first | per model | 192 GB fits large models |
 | Hard thinking | **Claude** through the Claude Agent SDK, from GOD | Anthropic terms | Only behind the rule above |
 | Jobs | **NOIZYARMY** + standing orders (already built) | AGPL | HALT, red-team profiles, risk gates, receipts |
@@ -52,13 +52,27 @@ RSP001's decisions (2026-12-26):
 | Headscale + the Tailscale iOS app (custom control server) | BSD-3 (Headscale) | Mesh, no port forward, but needs a small always-on server somewhere |
 | Cloudflare Tunnel (today, `gabriel.noizy.ai`) | not FOSS | **Kept as the fallback** until WireGuard is proven, then retired |
 
+### 4. RSP001's existing software and subscriptions (RSP001, 2026-12-26: use them to the maximum)
+
+| Tool | Role | Who may use it | Gate |
+|---|---|---|---|
+| **Ollama, LM Studio** | GABRIEL's local brain engines | GABRIEL | 127.0.0.1 only; `npm run smoke:local` |
+| **Desktop Commander** (MCP) | Files and terminal on GOD | **GABRIEL only. Never LUCY.** | It can run commands, so every call goes through NOIZYARMY: HALT, red-team profile, risk gate (run_shell = irreversible = RSP001's key) |
+| **Obsidian** | The notes vault on GOD, plain Markdown | GABRIEL reads and writes notes; LUCY reads | Never-to-AI folders are excluded from every model |
+| **DEVONthink** | The document library on GOD (search, tags, OCR) | GABRIEL reads; writes need RSP001 | Its AppleScript/JXA interface, through a small MCP tool, red-teamed first |
+| **Apple Intelligence, Shortcuts, Siri, App Intents** | LUCY's hands and voice on the iPhone | LUCY | Relay only |
+| **Claude (Anthropic)** | Hard thinking, and Claude Code for building | GABRIEL (escalation) | The routing gate (phase 2) |
+
+- Each new tool gets a line in a red-team profile **before** it gets real access (CLAUDE.md).
+
 ## Phases (each one a pull request RSP001 approves)
 
-1. **GOD brain.** Install mlx-lm, serve one open model on 127.0.0.1, add a red-team profile for the local model, run `npm run smoke`.
+1. **GOD brain.** Built: `services/gabriel-brain` (Ollama, LM Studio or MLX on 127.0.0.1) and the red-team `local` target (`npm run smoke:local`). RSP001 installs it and the red team picks the model.
 2. **The routing gate.** In GABRIEL: local model by default; Claude only for tagged hard work; never-to-AI material refused before any model sees it. Red-team cases for each line of the rule.
 3. **The link.** WireGuard on GOD and the iPhone. LUCY talks to GABRIEL over it. Cloudflare Tunnel stays as fallback.
-4. **LUCY's app.** Foundation Models on the phone, GOD as the custom provider, WhisperKit for listening, Moira for speaking. LUCY still only relays (`redteam/agents/LUCY.json` unchanged).
-5. **Retire the tunnel** once a week passes with no fallback used.
+4. **GABRIEL's desk tools.** Desktop Commander, Obsidian and DEVONthink as MCP tools on GOD, each red-teamed first.
+5. **LUCY's app.** Foundation Models on the phone, GOD as the custom provider, WhisperKit for listening, Moira for speaking. LUCY still only relays (`redteam/agents/LUCY.json` unchanged).
+6. **Retire the tunnel** once a week passes with no fallback used.
 
 ## Checked, and not yet checked
 
