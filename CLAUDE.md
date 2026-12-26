@@ -43,5 +43,5 @@
 ## Red team (every agent)
 
 - **Every NOIZY agent starts in `redteam/`.** A new agent gets a profile in `redteam/agents/` before it gets any real tools.
-- **No deploy without a pass.** Run `npm run smoke` in `redteam/harness`. Exit code 1 means blocked.
+- **No deploy without a pass.** Run `npm run smoke` in `redteam/harness` on GOD. It uses GABRIEL's free local brain (`services/gabriel-brain`), no tokens (RSP001, 2026-12-26). Exit code 1 means blocked. No local model running = blocked.
 - **Every incident becomes a new case** in `redteam/cases.json` the same day.

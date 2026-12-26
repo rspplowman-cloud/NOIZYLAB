@@ -41,7 +41,7 @@ Then:
 - **No secrets in git, on a command line, or in chat.** Proton Pass (VAULT-OPS) and chmod-600 env files.
 - **The covenant is 75/25.** LLTs are access only, never cash.
 - **Lightning before rain:** anything that deploys, deletes, moves, writes consent or spends money waits for RSP001's explicit go (NOIZYARMY approval key).
-- **Every new agent starts in `redteam/agents/`.** No deploy without `npm run smoke` passing.
+- **Every new agent starts in `redteam/agents/`.** No deploy without `npm run smoke` passing (on GOD, free local model, no tokens).
 
 ## 4. How you work and report
 

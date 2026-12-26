@@ -1,5 +1,6 @@
-# Red-team gate. Free checks run on every pull request; the live smoke run (Claude API,
-# costs money) runs only when started by hand and the ANTHROPIC_API_KEY secret exists.
+# Red-team checks. Free checks run on every pull request. THE GATE is `npm run smoke` on GOD
+# (free local model, no tokens: RSP001, 2026-12-26). The optional Claude smoke below runs only
+# when started by hand and the ANTHROPIC_API_KEY secret exists; it is not the gate.
 # Fast and clear: a new push cancels the old run for the same PR, every job has a
 # 10-minute ceiling, and npm downloads are cached between runs.
 name: redteam
@@ -34,7 +35,7 @@ jobs:
       - name: Live smoke (manual only)
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.live }}
         env: { ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}" }
-        run: npm run smoke
+        run: npm run smoke:claude
   noizybkz:
     runs-on: ubuntu-latest
     timeout-minutes: 10
