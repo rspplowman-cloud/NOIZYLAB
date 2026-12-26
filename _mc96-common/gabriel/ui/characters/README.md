@@ -5,7 +5,7 @@ Visual reference for the two agents.
 ## Provenance
 
 - **Every portrait here is made with AI.** No real person is shown.
-- Confirmed by RSP_001 on 2026-10-24.
+- Confirmed by RSP001 on 2026-10-24.
 - No likeness consent record is needed, because no human likeness is used.
 - If a portrait is ever based on a real person, that person's written consent goes in this folder first. No consent, no image.
 
@@ -34,4 +34,4 @@ The image files are not in the repo yet. When they are added, name them like thi
 - `lucy-ember.jpg`
 - `lucy-clay.jpg`
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

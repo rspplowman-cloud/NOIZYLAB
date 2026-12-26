@@ -8,7 +8,7 @@
 
 **NOIZYGIT-MASTER** (private) is the **canonical, authoritative repository** for all NOIZYWORLD code, doctrine, shared modules, and infrastructure tooling.
 
-> **Decision, RSP_001, 2026-11-11:** no public repos anywhere. NOIZYGIT-MASTER replaces `RSPNOIZY/NOIZYLAB` as canon. Every other repo below becomes private, then a mirror or an archive. Steps: `docs/identity/NO-PUBLIC-REPOS.md`.
+> **Decision, RSP001, 2026-11-11:** no public repos anywhere. NOIZYGIT-MASTER replaces `RSPNOIZY/NOIZYLAB` as canon. Every other repo below becomes private, then a mirror or an archive. Steps: `docs/identity/NO-PUBLIC-REPOS.md`.
 
 All other repositories in the NOIZY Empire either:
 - Feed **into** this repo (via PR or sync)
@@ -133,4 +133,4 @@ RSPNOIZY/NOIZYLAB/
 
             ---
 
-            `killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai | repo: NOIZYGIT-MASTER`
+            `killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai | repo: NOIZYGIT-MASTER`

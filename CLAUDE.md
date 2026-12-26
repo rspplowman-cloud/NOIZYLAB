@@ -1,4 +1,4 @@
-# Working with RSP_001 (Robert Stephen Plowman)
+# Working with RSP001 (Robert Stephen Plowman)
 
 ## How to communicate
 
@@ -11,7 +11,7 @@
 ## Names (from `_mc96-common/gabriel/doctrine/NEVER_CLAUSES_OPS.md`)
 
 - **NOIZY with a Z**, always. Never "Noisy".
-- In code, directory names, logs and commits use **RSP_001**, never "Rob".
+- In code, directory names, logs and commits use **RSP001**, never "Rob". **Only and always RSP001:** no underscore, no hyphen (RSP001, 2026-12-26). The estate is **EST-RSP001**.
 - The covenant is **75/25**.
 - **NOIZY product names are one word, all caps, no space, Z never S:** NOIZYFISH, NOIZYLAB, NOIZYVOX, NOIZYKIDZ, NOIZYWORLD, NOIZYSDZ, NOIZYCONTACT, NOIZYSFT, NOIZYNET, NOIZYHIVE, NOIZYMOBILE, NOIZYPEDIA, NOIZYBEAST. Never "NOIZY Empire" (it is NOIZYWORLD).
   - Repo and folder paths use the lowercase form: `services/noizyfish/`, `services/noizysdz/`.
@@ -20,14 +20,14 @@
   - "M2 Ultra" (with a space) only for Apple's chip, e.g. "Mac Studio M2 Ultra".
   - ALL_CAPS constant and secret names keep caps, e.g. `MACHINE_TOKEN_M2ULTRA`.
 
-## How things run (RSP_001, 2026-11-11)
+## How things run (RSP001, 2026-11-11)
 
-- **Never the macOS Terminal app.** Steps for RSP_001 say **Warp** or **Ghostty**.
+- **Never the macOS Terminal app.** Steps for RSP001 say **Warp** or **Ghostty**.
 - **No tokens on a command line.** Keys come from an env file (chmod 600) or Proton Pass, never typed or pasted into a command.
-- **Fully automated runs** go to **Google Cloud Shell** (or CI), not RSP_001's machine.
-- **Claude Cowork** for hands-on sessions with RSP_001.
+- **Fully automated runs** go to **Google Cloud Shell** (or CI), not RSP001's machine.
+- **Claude Cowork** for hands-on sessions with RSP001.
 
-## Research first, then build (RSP_001, 2026-11-11)
+## Research first, then build (RSP001, 2026-11-11)
 
 - **Load the `noizyclaude` skill** (`.claude/skills/noizyclaude/`) at the start of NOIZY work.
 - **Before building anything new, look first** at: the n8n community, the Forgejo community, Hugging Face, Kaggle, MIT, and the best open-source projects. Reuse proven work.
@@ -35,7 +35,7 @@
 
 ## Safety
 
-- **No public repos anywhere** (RSP_001, 2026-11-11). Every NOIZY repo is private. The master repo is **NOIZYGIT-MASTER** (`docs/identity/NO-PUBLIC-REPOS.md`).
+- **No public repos anywhere** (RSP001, 2026-11-11). Every NOIZY repo is private. The master repo is **NOIZYGIT-MASTER** (`docs/identity/NO-PUBLIC-REPOS.md`).
 - **Never push straight to `main`.** Use a branch and a pull request.
 - **Never commit secrets.** Keep them in Proton Pass (VAULT-OPS).
 - **Check HALT before any automated job,** and treat "unreachable" as halted.

@@ -13,12 +13,12 @@ Rules
   Logic/GarageBand/Pro Tools/Ableton session, Xcode project, Final Cut library
   or Photos library stays exactly where it is (listed in plan.md).
 - Loose files go to <dest>/<KIND>/<YEAR>/<original name>.
-- RSP_001 voice recordings go together to <dest>/AUDIO/VOICE-RSP_001/. Nothing
+- RSP001 voice recordings go together to <dest>/AUDIO/VOICE-RSP001/. Nothing
   is ever deleted.
 - Extra copies of duplicates go to <dest>/_DUPLICATES_REVIEW/ for a human to
   check. One copy (the shortest path) goes to its normal home.
 
-killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 """
 import csv, os, re, sys
 from collections import Counter
@@ -111,7 +111,7 @@ def main(inv, dest):
                 kind = EXT_KIND.get(ext, "OTHER")
                 year = row["modified"][:4]
                 if kind == "AUDIO" and any(h in src.lower() for h in VOICE_HINTS):
-                    to, why = dest / "AUDIO" / "VOICE-RSP_001" / year / name, "voice recording"
+                    to, why = dest / "AUDIO" / "VOICE-RSP001" / year / name, "voice recording"
                 else:
                     to, why = dest / kind / year / name, f"loose {kind.lower()} file"
             stem, suf, n = to.stem, to.suffix, 1

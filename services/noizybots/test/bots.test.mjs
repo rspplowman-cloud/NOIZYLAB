@@ -19,8 +19,8 @@ const fakeBridge = (calls = []) => Object.assign(async (path, body) => {
 
 test("only allowlisted users get anything, and nothing is called for others", async () => {
   const b = fakeBridge();
-  assert.equal(await handle("brief", "U999", b, ALLOW), "This NOIZY bot answers RSP_001 only.");
-  assert.equal(await handle("run party", "", b, ALLOW), "This NOIZY bot answers RSP_001 only.");
+  assert.equal(await handle("brief", "U999", b, ALLOW), "This NOIZY bot answers RSP001 only.");
+  assert.equal(await handle("run party", "", b, ALLOW), "This NOIZY bot answers RSP001 only.");
   assert.equal(b.calls.length, 0);
   assert.equal(allowed("U123", ""), false, "empty allowlist allows nobody");
 });
@@ -35,7 +35,7 @@ test("brief, drives, find and run map to fixed bridge verbs", async () => {
   assert.deepEqual(b.calls[3][1], { job: "noizytek-scan" });
 });
 
-test("ask reaches GABRIEL and LUCY; army shows the roster and what waits on RSP_001", async () => {
+test("ask reaches GABRIEL and LUCY; army shows the roster and what waits on RSP001", async () => {
   const b = fakeBridge();
   assert.match(await handle("ask what should I ship today", ME, b, ALLOW), /GABRIEL:\n- Lab call first\.\n\nLUCY:\n- Logged\./);
   assert.deepEqual(b.calls[0], ["/ask", { q: "what should I ship today" }]);

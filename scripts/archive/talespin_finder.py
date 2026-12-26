@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""TaleSpin finder: locate every TaleSpin asset (2020 VR project audio: RSP_001's voice
-performances and original music). All TaleSpin audio is RSP_001's IP.
+"""TaleSpin finder: locate every TaleSpin asset (2020 VR project audio: RSP001's voice
+performances and original music). All TaleSpin audio is RSP001's IP.
 
   python3 scripts/archive/talespin_finder.py <folder or drive> [more ...] [--hash]
 

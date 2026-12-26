@@ -6,18 +6,18 @@
 //                                                                  record new takes in the ledger
 //   node bin/voice-intake.mjs --dir <folder> --verify              re-fingerprint and check against the ledger
 //
-// Options: --catalog RSP_001 (default) · --purpose "GABRIEL source voice" (default) · --owner RSP_001 (default)
+// Options: --catalog RSP001 (default) · --purpose "GABRIEL source voice" (default) · --owner RSP001 (default)
 //
 // Rules:
 //   - The recordings are only ever READ. Nothing is moved, renamed, edited, copied or uploaded.
 //   - --apply needs HALT clear (unset or unreachable = refused), a consent reference
-//     (e.g. self:RSP_001:2026-11-11), and a Genesis Record (or --genesis to write it first).
+//     (e.g. self:RSP001:2026-11-11), and a Genesis Record (or --genesis to write it first).
 //   - Only the file name is recorded, never the folder path.
 //   - A take already in the ledger (same fingerprint) is never recorded twice.
 //   - The ledger is a local hash chain: $NOIZY_LEDGER_DIR/<catalog>.jsonl (default ~/.noizy/ledger).
 //     It uses the same entries and checks as services/ledger (makeEntry, verifyChain).
 //
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { createReadStream, readFileSync, readdirSync, statSync, existsSync, mkdirSync, appendFileSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -38,16 +38,16 @@ const opt = (name, dflt) => { const i = args.indexOf(`--${name}`); return i >= 0
 const flag = (name) => args.includes(`--${name}`);
 
 const DIR = opt("dir");
-const CATALOG = opt("catalog", "RSP_001");
+const CATALOG = opt("catalog", "RSP001");
 const PURPOSE = opt("purpose", "GABRIEL source voice");
-const OWNER = opt("owner", "RSP_001");
+const OWNER = opt("owner", "RSP001");
 const CONSENT = opt("consent");
 const LEDGER_DIR = process.env.NOIZY_LEDGER_DIR || join(homedir(), ".noizy", "ledger");
 const LEDGER = join(LEDGER_DIR, `${CATALOG}.jsonl`);
 
 const die = (msg, code = 2) => { console.error(`✗ ${msg}`); process.exit(code); };
 if (!DIR) die("--dir <folder with the recordings> is required");
-if (!/^[A-Za-z0-9_]{2,40}$/.test(CATALOG)) die("--catalog must be a simple name like RSP_001");
+if (!/^[A-Za-z0-9_]{2,40}$/.test(CATALOG)) die("--catalog must be a simple name like RSP001");
 if (!existsSync(DIR) || !statSync(DIR).isDirectory()) die(`not a folder: ${DIR}`);
 
 /** Stream-hash a file: big WAVs never load into memory. */
@@ -109,7 +109,7 @@ if (!flag("apply")) { console.log(`\nDry run: nothing written. ${fresh.length} n
 
 // ── Apply: gates first ──
 if (!fresh.length) { console.log("\nNothing new to record."); process.exit(0); }
-if (!CONSENT) die("--consent <reference> is required: consent comes first (e.g. self:RSP_001:2026-11-11)");
+if (!CONSENT) die("--consent <reference> is required: consent comes first (e.g. self:RSP001:2026-11-11)");
 const halt = await haltClear();
 if (halt) die(`refused: ${halt}`, 3);
 let head = chain.at(-1) || null;

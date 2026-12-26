@@ -234,7 +234,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
             type: "array",
             items: { type: "string" },
             description:
-              'Who is in this conversation: ["RSP_001", "gabriel", "claude_1", etc.]',
+              'Who is in this conversation: ["RSP001", "gabriel", "claude_1", etc.]',
           },
           tags: {
             type: "array",
@@ -245,7 +245,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
           context: {
             type: "string",
             description:
-              "Additional context: where is RSP_001, what triggered this, related threads",
+              "Additional context: where is RSP001, what triggered this, related threads",
           },
         },
         required: ["title"],
@@ -501,7 +501,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       }
 
       case "gabriel_announce": {
-        // Spoken through the NOIZY voice service (services/gabriel-voice): RSP_001's consented
+        // Spoken through the NOIZY voice service (services/gabriel-voice): RSP001's consented
         // clone when it is ready, else GABRIEL's macOS voice. HALT and consent are checked there.
         try {
           const res = await fetch(`${VOICE_URL}/speak`, {
@@ -564,7 +564,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
           type: args.type || "operational",
           type_description:
             CONVERSATION_TYPES[args.type || "operational"],
-          participants: args.participants || ["RSP_001", "gabriel"],
+          participants: args.participants || ["RSP001", "gabriel"],
           tags: args.tags || [],
           context: args.context || null,
           started_at: now(),

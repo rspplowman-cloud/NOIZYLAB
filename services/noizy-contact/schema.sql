@@ -6,7 +6,7 @@ CREATE TABLE IF NOT EXISTS receipts (
   ts          TEXT NOT NULL,             -- ISO 8601 UTC
   machine     TEXT NOT NULL,             -- M2Ultra
   action      TEXT NOT NULL,             -- one of the allowlisted actions
-  asserted_by TEXT NOT NULL,             -- RSP_001 | CLAUDE | GABRIEL | LUCY | SHIRL | ENGR_KEITH | POPS | DREAM
+  asserted_by TEXT NOT NULL,             -- RSP001 | CLAUDE | GABRIEL | LUCY | SHIRL | ENGR_KEITH | POPS | DREAM
   args_json   TEXT NOT NULL DEFAULT '{}',
   ok          INTEGER NOT NULL,          -- 1 success, 0 failure or still pending (result_json {"pending":true})
   result_json TEXT,

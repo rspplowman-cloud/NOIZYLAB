@@ -19,9 +19,9 @@ For GABRIEL's source voice recordings (and any original take). The recordings ar
 
 1. Put the originals in one folder (for example, copied from the phone to `~/NOIZY VAULT/voice/GABRIEL/`).
 2. **Dry run** (writes nothing): `npm run voice-intake -- --dir "<folder>"`
-3. **Record them:** `npm run voice-intake -- --dir "<folder>" --apply --consent self:RSP_001:<date>`
+3. **Record them:** `npm run voice-intake -- --dir "<folder>" --apply --consent self:RSP001:<date>`
    - Needs HALT clear (`HALT_URL` set, worker says `{"halted":false}`).
-   - The first time, add `--genesis` to write the Genesis Record (founder RSP_001, covenant 75/25, not tradable).
+   - The first time, add `--genesis` to write the Genesis Record (founder RSP001, covenant 75/25, not tradable).
 4. **Prove nothing changed, any time:** `npm run voice-intake -- --dir "<folder>" --verify`
 
-Each take becomes one `asset` entry: file name (never the folder path), size, date, SHA-256 fingerprint, voice owner, consent reference. A take already recorded is never added twice. The chain lives in `~/.noizy/ledger/RSP_001.jsonl` (owner-only file) and is checked before and after every run; a broken chain stops everything.
+Each take becomes one `asset` entry: file name (never the folder path), size, date, SHA-256 fingerprint, voice owner, consent reference. A take already recorded is never added twice. The chain lives in `~/.noizy/ledger/RSP001.jsonl` (owner-only file) and is checked before and after every run; a broken chain stops everything.

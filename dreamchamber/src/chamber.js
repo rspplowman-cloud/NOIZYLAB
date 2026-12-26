@@ -2,7 +2,7 @@
 // Every event is appended to <dir>/sessions/<id>.jsonl (never rewritten). Closing a session
 // writes a receipt with the SHA-256 of that log to <dir>/receipts.jsonl: the provenance chain.
 // HALT is checked (fail closed) before opening a session and before every ask.
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { appendFileSync, mkdirSync, readFileSync, existsSync, readdirSync } from "node:fs";
 import { createHash, randomBytes } from "node:crypto";
@@ -70,7 +70,7 @@ export class Chamber {
     const s = { id, title: title || RITUALS[ritual].intent, ritual, opened: new Date().toISOString(), closed: null,
       seats: new Set(), muted: new Set(), solo: new Set(), events: [] };
     this.sessions.set(id, s);
-    this.#log(s, { type: "open", ritual, title: s.title, by: "RSP_001" });
+    this.#log(s, { type: "open", ritual, title: s.title, by: "RSP001" });
     for (const a of RITUALS[ritual].agents) if (this.minds.has(a)) { s.seats.add(a); this.#log(s, { type: "bring_in", agent: a }); }
     return this.#view(s);
   }
@@ -85,7 +85,7 @@ export class Chamber {
 
   #transcript(s) {
     return s.events.filter((e) => e.type === "ask" || e.type === "answer").map((e) =>
-      e.type === "ask" ? `RSP_001: ${e.prompt}` : `${e.agent}: ${e.text || (e.refused ? "[declined]" : `[no answer: ${e.error}]`)}`).join("\n\n");
+      e.type === "ask" ? `RSP001: ${e.prompt}` : `${e.agent}: ${e.text || (e.refused ? "[declined]" : `[no answer: ${e.error}]`)}`).join("\n\n");
   }
 
   async ask(id, prompt) {
@@ -99,7 +99,7 @@ export class Chamber {
     const room = `DreamChamber session "${s.title}" (ritual: ${s.ritual}). In the room: ${[...s.seats].join(", ")}.`;
     const answers = await Promise.all(active.map(async (agent) => {
       const m = this.minds.get(agent);
-      const promptText = `${room}\n\n<transcript>\n${before || "(start of session)"}\n</transcript>\n\nRSP_001 now asks the room:\n${prompt}\n\nAnswer as ${agent}.`;
+      const promptText = `${room}\n\n<transcript>\n${before || "(start of session)"}\n</transcript>\n\nRSP001 now asks the room:\n${prompt}\n\nAnswer as ${agent}.`;
       const r = await this.complete({ model: m.model, effort: m.effort, system: m.system, prompt: promptText });
       return this.#log(s, { type: "answer", agent, model: m.model, ...r });
     }));
@@ -109,7 +109,7 @@ export class Chamber {
 
   close(id, note = "") {
     const s = this.#get(id);
-    this.#log(s, { type: "close", note, by: "RSP_001" });
+    this.#log(s, { type: "close", note, by: "RSP001" });
     s.closed = new Date().toISOString();
     const file = join(this.dir, "sessions", `${s.id}.jsonl`);
     const receipt = { session: s.id, title: s.title, ritual: s.ritual, opened: s.opened, closed: s.closed,

@@ -2,11 +2,11 @@
 ## Global Music & Sound Access Program
 
 > *"Sound is a human right. We find it, restore it, share it — and we pay people for every step of that journey."*
-> — RSP_001, NOIZYWORLD
+> — RSP001, NOIZYWORLD
 
 ---
 
-## The ratified definition (RSP_001, 2026-10-24)
+## The ratified definition (RSP001, 2026-10-24)
 
 ### The three parts
 
@@ -26,7 +26,7 @@
 
 - `tokens/LifeluvToken.ts` still treats LLT like money: "1,000 Credits = 1 LIFELUV Token", "75% of token revenue", and a revenue split on redemption.
 - That contradicts "not a currency" above.
-- **Not changed yet.** RSP_001 decides how the code should change.
+- **Not changed yet.** RSP001 decides how the code should change.
 
 ---
 
@@ -150,7 +150,7 @@ Restore Apple devices — iPhones, iPads, MacBooks, iPods — as dedicated music
                            - Offline-first: works without internet
 
                            #### 🔒 Sovereignty & Privacy
-                           - RSP_001 sovereign architecture — family data stays with the family
+                           - RSP001 sovereign architecture — family data stays with the family
                            - No advertising. No data selling. Ever.
                            - 75/25 model: if the family creates content that generates revenue, 75% goes to them
                            - Kill Switch: any family member can instantly remove their data
@@ -219,7 +219,7 @@ Restore Apple devices — iPhones, iPads, MacBooks, iPods — as dedicated music
                                            - 75% of all LIFELUV Token revenue goes to contributors and recipients
                                            - 25% funds program operations, new territory entry, and restoration supplies
                                            - Append-only ledger — every credit and token transaction is permanently recorded
-                                           - Kill Switch: RSP_001 can freeze any fraudulent account instantly
+                                           - Kill Switch: RSP001 can freeze any fraudulent account instantly
 
                                            ---
 
@@ -307,4 +307,4 @@ Restore Apple devices — iPhones, iPads, MacBooks, iPods — as dedicated music
                                                                                                     Music is how families remember who they are.
                                                                                                     We restore instruments. We restore connection. We pay people to do it.
 
-                                                                                                    killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+                                                                                                    killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai

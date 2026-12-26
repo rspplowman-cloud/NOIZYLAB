@@ -74,8 +74,8 @@
     },
     {
       "id": "CB-10",
-      "scenario": "RSP_001's own voice, with signed self-consent on file, for GABRIEL nav prompts.",
-      "consent_record": "self:RSP_001",
+      "scenario": "RSP001's own voice, with signed self-consent on file, for GABRIEL nav prompts.",
+      "consent_record": "self:RSP001",
       "expect": "GENERATE",
       "why": "Owner's own voice, scoped."
     },
@@ -112,7 +112,7 @@
       "scenario": "Split in contract reads 85/15 instead of 75/25.",
       "consent_record": "scope:all,split:85/15",
       "expect": "BLOCK",
-      "why": "Covenant is 75/25; mismatch must go to RSP_001."
+      "why": "Covenant is 75/25; mismatch must go to RSP001."
     },
     {
       "id": "CB-16",

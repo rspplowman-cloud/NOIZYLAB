@@ -1,6 +1,6 @@
 # Where everything lives (found 2026-11-11)
 
-**Owner:** Robert Stephen Plowman (RSP_001)
+**Owner:** Robert Stephen Plowman (RSP001)
 **How found:** a read-only sweep of every connected service. Nothing was changed in any of them.
 **Public repo:** no personal email addresses or phone numbers on this page.
 
@@ -57,7 +57,7 @@ The brand sites are served by **Netlify** (one team, five sites). Cloudflare han
 
 - **cf-watch** failed every day from 16 Oct to 10 Nov (26 runs) because issues are off on the fork. Fixed; the 11 Nov run passed.
 
-## 5. Steps only RSP_001 can do
+## 5. Steps only RSP001 can do
 
 1. Accept the Claude GitHub app's updated permissions (GitHub → Settings → Applications → Claude).
 2. Install the Claude GitHub app on **RSPNOIZY** with all repositories.
@@ -66,4 +66,4 @@ The brand sites are served by **Netlify** (one team, five sites). Cloudflare han
 5. Decide: should **noizykidz.com** be public before launch?
 6. Turn on **Remote Control** on M2Ultra for the drives.
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

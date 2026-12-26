@@ -1,6 +1,6 @@
 # GABRIEL's living avatar (found 2026-11-12)
 
-`gabriel-avatar.html` is RSP_001's own earlier work, **found in THE GATHERING** (the Google Drive copy,
+`gabriel-avatar.html` is RSP001's own earlier work, **found in THE GATHERING** (the Google Drive copy,
 `public/web/designs/avatar_enhanced.html`) and brought home unchanged.
 
 - **What it is:** "Gabriel - AAA Enhanced Avatar". A 3D head drawn in the browser (three.js, WebGL), with five moods

@@ -8,7 +8,7 @@ GABRIEL's CrewAI swarm with 3 sub-agents:
 - Frontend Wizard
 - DevOps Engineer
 
-Chain of Command: Rob (RSP_001) -> Claude -> GABRIEL -> Agent Mesh
+Chain of Command: Rob (RSP001) -> Claude -> GABRIEL -> Agent Mesh
 """
 
 # TODO: Import CrewAI dependencies

@@ -1,6 +1,6 @@
 # GABRIEL's voice
 
-GABRIEL speaks in **RSP_001's own voice**, cloned from consented recordings, **locally on M2Ultra**. The voice never leaves the machine.
+GABRIEL speaks in **RSP001's own voice**, cloned from consented recordings, **locally on M2Ultra**. The voice never leaves the machine.
 
 This is also the **NOIZY voice service on `127.0.0.1:9799`** that GABRIEL, the bosses, `VoiceEngine` and the voice MCP server already call. Until now nothing listened there.
 
@@ -10,7 +10,7 @@ This is also the **NOIZY voice service on `127.0.0.1:9799`** that GABRIEL, the b
 2. **Text check:** 1 to 2,000 characters; consent, children's and vault material is never spoken.
 3. **Consent gate:** a take that is
    - recorded in the ledger as an original voice recording,
-   - owned by RSP_001, with a consent reference,
+   - owned by RSP001, with a consent reference,
    - **unchanged** (its fingerprint still matches),
    - next to a transcript (`<take>.txt`).
 4. **Synthesis, locally** (Qwen3-TTS).
@@ -42,4 +42,4 @@ The first run downloads the model once (about 2 GB). After that it can run offli
 
 `python3 -m unittest discover -s services/gabriel-voice/test` (4 tests): the full path end to end; the ledger chain checked again by the Node ledger after Python writes to it; every gate refusing; a tampered ledger stopping everything; and the service on 9799.
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

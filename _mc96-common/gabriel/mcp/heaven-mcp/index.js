@@ -1,15 +1,15 @@
 #!/usr/bin/env node
 // HEAVEN MCP — the consent kernel API, READ-ONLY.
 // Only GET endpoints are exposed. Issuing or revoking consent, licences and synthesis requests
-// is deliberately absent: every consent write needs RSP_001's approval first (OC-2,
+// is deliberately absent: every consent write needs RSP001's approval first (OC-2,
 // SAFETY_CONTRACT). Auth: X-NOIZY-Key from $HEAVEN_KEY or $NOIZY_API_KEY (never echoed).
 //
 // Cloudflare side (h17_cf_*): the HEAVEN Worker itself — scripts, live deployment, versions,
 // binding names, D1 and KV — read through the Cloudflare API with a READ-ONLY token
 // ($CLOUDFLARE_API_TOKEN: Workers Scripts Read, D1 Read, Workers KV Storage Read) on
 // $CLOUDFLARE_ACCOUNT_ID. Nothing here deploys. h17_cf_rollback_plan only writes the plan;
-// running it is a NOIZYARMY task that waits for RSP_001's approval key.
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// running it is a NOIZYARMY task that waits for RSP001's approval key.
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { isSet, serve, statusOf } from "../lib/noizy-mcp.js";
 
@@ -70,7 +70,7 @@ const cfTools = [
       d1: items(await cf("/d1/database")).map((d) => ({ name: d.name, id: d.uuid || d.id })),
       kv: items(await cf("/storage/kv/namespaces")).map((k) => ({ title: k.title, id: k.id })),
     }) },
-  { name: "h17_cf_rollback_plan", description: "Write the exact plan to send 100% of HEAVEN's traffic to an earlier version. Does NOT deploy: running it is a NOIZYARMY task that waits for RSP_001's approval.",
+  { name: "h17_cf_rollback_plan", description: "Write the exact plan to send 100% of HEAVEN's traffic to an earlier version. Does NOT deploy: running it is a NOIZYARMY task that waits for RSP001's approval.",
     inputSchema: { type: "object", required: ["version_id"], properties: { version_id: { type: "string" } } },
     handler: async ({ version_id }) => {
       const v = items(await cf(`${script()}/versions`)).find((x) => x.id === id(version_id));
@@ -79,7 +79,7 @@ const cfTools = [
         request: { method: "POST", path: `/accounts/<CLOUDFLARE_ACCOUNT_ID>${script()}/deployments`,
           body: { strategy: "percentage", versions: [{ version_id: v.id, percentage: 100 }] } },
         how_to_run: ["Check HALT is clear.", "Dispatch to NOIZYARMY as verb deploy_heaven_version (risk: irreversible).",
-          "RSP_001 approves with the approval key.", "Run it with a deploy-scoped token, never this read-only one.",
+          "RSP001 approves with the approval key.", "Run it with a deploy-scoped token, never this read-only one.",
           "Then h17_cf_worker to confirm the live deployment."] };
     } },
 ];
@@ -104,7 +104,7 @@ tools.push({ name: "h17_status", description: "HEAVEN MCP configuration and reac
     return statusOf("HEAVEN", "Consent kernel API · read-only access", tools.map((t) => t.name),
       { base_url: BASE(), key: isSet("HEAVEN_KEY") || isSet("NOIZY_API_KEY") ? "set" : "MISSING", reachable,
         cloudflare: { account: CF_ACCOUNT() ? "set" : "MISSING", token: isSet("CLOUDFLARE_API_TOKEN") ? "set" : "MISSING", worker: WORKER() },
-        writes: "none exposed: consent, licence and synthesis writes need RSP_001 approval and go through HEAVEN directly" });
+        writes: "none exposed: consent, licence and synthesis writes need RSP001 approval and go through HEAVEN directly" });
   } });
 
 await serve({ name: "heaven-mcp", tools });

@@ -13,7 +13,7 @@
   // `wrangler secret put <NAME>` and never appear in this file or in the code.
   "vars": {
     "MACHINES": "M2Ultra",
-    "ASSERTED_BY": "RSP_001,CLAUDE,GABRIEL,LUCY,SHIRL,ENGR_KEITH,POPS,DREAM",
+    "ASSERTED_BY": "RSP001,CLAUDE,GABRIEL,LUCY,SHIRL,ENGR_KEITH,POPS,DREAM",
     "REQUEST_TIMEOUT_MS": "15000",
     // HALT worker base URL. Required: unset or unreachable = halted, and nothing reaches the machine.
     "HALT_URL": ""

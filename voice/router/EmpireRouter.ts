@@ -7,7 +7,7 @@
  * Brands: NOIZY.AI · NOIZYFISH · NOIZYKIDZ · NOIZYVOX · NOIZYLAB
  *         DREAMCHAMBER · THE-OLD-GUARD · THE-GATHERING · NOIZYANTHROPIC · THE-AQUARIUM
  *
- * killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+ * killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
  * ─────────────────────────────────────────────────────────────────────────────
  */
 

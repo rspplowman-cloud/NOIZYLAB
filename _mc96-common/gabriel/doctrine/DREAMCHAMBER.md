@@ -2,7 +2,7 @@
 
 > DreamChamber is not an app. It is the name for a **layered production environment** where the M2Ultra becomes a secure, voice-first, switch-accessible creative organism for a partially paralyzed creator — and, by extension, any creator operating at reduced physical capacity. Loaded into GABRIEL's system prompt so every turn knows which layer the current action lives on.
 >
-> Source: RSP_001 layered synthesis, 2026-04-18, grounded in current Cloudflare Zero Trust, Apple accessibility, Logic Pro, Final Cut Pro, and n8n documentation.
+> Source: RSP001 layered synthesis, 2026-04-18, grounded in current Cloudflare Zero Trust, Apple accessibility, Logic Pro, Final Cut Pro, and n8n documentation.
 
 ## The frame
 
@@ -61,7 +61,7 @@ Apple provides first-class accessibility systems that make macOS itself the firs
 
 | Feature                                            | Role                                                            | GABRIEL's use                                               |
 | -------------------------------------------------- | --------------------------------------------------------------- | ----------------------------------------------------------- |
-| **Voice Control**                                  | voice-driven system + app control; custom commands + vocabulary | primary way RSP_001 invokes GABRIEL, LUCY, Logic, Final Cut |
+| **Voice Control**                                  | voice-driven system + app control; custom commands + vocabulary | primary way RSP001 invokes GABRIEL, LUCY, Logic, Final Cut |
 | **Switch Control**                                 | low-motion navigation via adaptive switches; custom panels      | fatigue mode; each panel maps to one GABRIEL action set     |
 | **Accessibility Keyboard**                         | large-target onscreen keyboard + macros                         | transport controls, scene changes, one-press-many-actions   |
 | **Live Speech / Personal Voice / Vocal Shortcuts** | speech output + low-friction trigger phrases                    | emergency commands, TTS handoff when typing is too costly   |
@@ -120,7 +120,7 @@ Apple documents direct voiceover recording + Voice Isolation + Loudness + Backgr
 
 ### AI Branding Toolchain (full rubric in CREATIVE_ECOSYSTEM.md)
 
-Looka, Brandmark, Logoai, Canva Magic Studio, Adobe Firefly, Figma AI, etc. — all evaluated on the accessibility-first rubric (voice input? one-hand operation? API/webhook?). Unevaluated until RSP_001 picks or a research agent scores them.
+Looka, Brandmark, Logoai, Canva Magic Studio, Adobe Firefly, Figma AI, etc. — all evaluated on the accessibility-first rubric (voice input? one-hand operation? API/webhook?). Unevaluated until RSP001 picks or a research agent scores them.
 
 ---
 
@@ -246,8 +246,8 @@ Order matters. Later layers depend on earlier ones.
 
 ## The DreamChamber Layer Map (operational)
 
-Full tabular map — app × hostname × device × control × ZT status — lives at `ops/DREAMCHAMBER_LAYER_MAP.md`. That file changes as tools ship; this file is doctrine and changes only with RSP_001's direction.
+Full tabular map — app × hostname × device × control × ZT status — lives at `ops/DREAMCHAMBER_LAYER_MAP.md`. That file changes as tools ship; this file is doctrine and changes only with RSP001's direction.
 
 ---
 
-_"Dreams take shape. Creativity knows no barriers. Every idea has the potential to change the world."_ — RSP_001
+_"Dreams take shape. Creativity knows no barriers. Every idea has the potential to change the world."_ — RSP001

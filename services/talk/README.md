@@ -1,6 +1,6 @@
 # talk: GABRIEL and LUCY by voice, from the iPhone
 
-**Owner:** Robert Stephen Plowman (RSP_001). **Built:** 2026-11-11.
+**Owner:** Robert Stephen Plowman (RSP001). **Built:** 2026-11-11.
 
 - Say **"Hey Siri, Gabriel"** or **"Hey Siri, Lucy"**.
 - Talk. The reply is read aloud in **Kate** (British English).
@@ -111,7 +111,7 @@ If something goes wrong, it tells you out loud:
 
 ## Voices
 
-- **Kate, for both GABRIEL and LUCY, on the iPhone:** RSP_001's decision, 2026-11-11.
+- **Kate, for both GABRIEL and LUCY, on the iPhone:** RSP001's decision, 2026-11-11.
 - Each shortcut starts by saying its name, so you always know who is talking.
 - GABRIEL's own consented voice (`services/gabriel-voice`) runs on M2Ultra. It is not used here.
 

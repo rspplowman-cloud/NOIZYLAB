@@ -37,7 +37,7 @@ const noizyLedgerAppend = tool(
   "noizy_ledger_append",
   "Append an audit entry to the NOIZY ledger via Heaven API",
   {
-    actor_id: z.string().describe("RSP_001, GABRIEL, LUCY, HEAVEN, etc."),
+    actor_id: z.string().describe("RSP001, GABRIEL, LUCY, HEAVEN, etc."),
     event_kind: z.string().describe("command.issued / consent.revoked / ..."),
     payload: z.record(z.any()).describe("Event body, serialized to JSON"),
   },
@@ -69,7 +69,7 @@ const noizyServer = createSdkMcpServer({
 });
 
 for await (const message of query({
-  prompt: "Log that RSP_001 triggered the consent kernel audit.",
+  prompt: "Log that RSP001 triggered the consent kernel audit.",
   options: {
     mcpServers: { noizy: noizyServer },
     allowedTools: ["mcp__noizy__noizy_ledger_append"],

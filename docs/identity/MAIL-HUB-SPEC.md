@@ -114,7 +114,7 @@ catch_all: reject                       # unknown addresses bounce; nothing is a
 ## 5. Decisions
 
 - **D1 (decided 2026-10-15):** **all brand mail** also goes to the **brand Gmail**, which Spark reads on every device.
-  - **Kept off Gmail, pending RSP_001's explicit OK:** the three `ai: never` addresses (`consent@noizyvox.com`, `hello@noizyvox.com`, NOIZYKIDZ).
+  - **Kept off Gmail, pending RSP001's explicit OK:** the three `ai: never` addresses (`consent@noizyvox.com`, `hello@noizyvox.com`, NOIZYKIDZ).
     - They hold consent records, and children's and families' mail.
     - Google would store them, and Spark AI could read them.
   - **To include them anyway:** change `to:` to `[proton, spark]` and remove `ai: never`.
@@ -125,15 +125,15 @@ catch_all: reject                       # unknown addresses bounce; nothing is a
     - A Proton filter files all hub-forwarded mail under a **"Brand mail"** label, away from Proton's own messages.
     - **Never click sign-in links in brand mail opened in this account.**
     - Turn off **"Load remote content"** in Proton → Settings → Messages.
-  - **The three `ai: never` addresses** (consent, NOIZYKIDZ) land **only** here, encrypted, unless RSP_001 decides otherwise.
-- **D7 (decided 2026-10-15 by RSP_001: "YES D7, MOVE NOIZY.AI TO THE HUB"):** noizy.ai mail moves from Proton to the Cloudflare hub, like the other brands.
+  - **The three `ai: never` addresses** (consent, NOIZYKIDZ) land **only** here, encrypted, unless RSP001 decides otherwise.
+- **D7 (decided 2026-10-15 by RSP001: "YES D7, MOVE NOIZY.AI TO THE HUB"):** noizy.ai mail moves from Proton to the Cloudflare hub, like the other brands.
   - **Why:** it's the only way to run `support@`, `hello@`, `press@` and `partners@noizy.ai` from Spark. A domain's mail goes to one place only (§2).
   - **What changes:** `rsp@noizy.ai` is a hub alias to `[proton, spark]`. Replies as `rsp@noizy.ai` go through Gmail "Send mail as" via Cloudflare SMTP.
   - **Accepted trade-off:** mail *sent* as `rsp@noizy.ai` is no longer Proton-encrypted end to end. Incoming mail still gets an encrypted Proton copy.
   - **New risk this creates (must fix first):** `ops@noizy.ai` is the login email for **Cloudflare** and GitHub. If noizy.ai mail runs through Cloudflare, a Cloudflare lockout or a broken hub would also block the emails you need to get back into Cloudflare.
     - **Fix:** before the switch, change the **Cloudflare** account's login email to `noizyworld@proton.me` (Proton-native, hardware keys). Do the same for the **registrar** that holds noizy.ai.
     - GitHub and other services may stay on `ops@noizy.ai`, which forwards to Proton only, with no AI.
-  - **Cut-over steps (in this order, by RSP_001 in the browser):**
+  - **Cut-over steps (in this order, by RSP001 in the browser):**
     1. Move the Cloudflare and registrar login emails to `noizyworld@proton.me`. Confirm you can sign in.
     2. Lower the TTL on noizy.ai's MX records to 5 minutes. Wait a day.
     3. Merge the alias map with the noizy.ai rows into `noizy-identity`, and deploy `mail-hub`.

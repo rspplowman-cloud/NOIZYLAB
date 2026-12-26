@@ -1,6 +1,6 @@
 # Apple Intelligence, App Intents, Creator Studio and UA LUNA: what NOIZY can build on
 
-**Owner:** Robert Stephen Plowman (RSP_001)
+**Owner:** Robert Stephen Plowman (RSP001)
 **Checked:** 2026-11-11, from public sources (listed at the end). Re-check before building: Apple's iOS 27 / macOS 27 details still move.
 
 ---
@@ -63,7 +63,7 @@
    - `AskGabrielIntent` and `AskLucyIntent`: talk, by calling `services/talk`. Replaces the hand-built shortcuts.
    - `NoteIntent`: "Note…" to the inbox.
    - `HaltStatusIntent`: "Is HALT on?" (read-only).
-   - **Read-only first.** Any intent that changes something needs RSP_001's confirmation, and never runs from CarPlay.
+   - **Read-only first.** Any intent that changes something needs RSP001's confirmation, and never runs from CarPlay.
 4. **Foundation Models inside the app:**
    - On-device Apple model for quick, private jobs (summaries, sorting notes). Nothing leaves the phone.
    - Claude through the Language Model protocol for GABRIEL and LUCY.
@@ -72,7 +72,7 @@
    Review the community Logic Pro MCP servers (one says "fail-closed"). Any one picked gets a red-team profile in `redteam/agents/` before it gets near a real session.
 6. **Red team:** every new intent gets a case in the harness. App Intents Testing runs in CI on a Mac runner.
 
-## 6. Open questions for RSP_001
+## 6. Open questions for RSP001
 
 1. Is there an Apple Developer Program account already? Under which Apple ID?
 2. Which entity publishes NOIZY apps: FISHMUSICINC or NOIZY.AI?
@@ -87,4 +87,4 @@
 - MCP: [AppleInsider](https://appleinsider.com/articles/25/09/22/ios-26-could-get-a-major-ai-boost-with-the-model-context-protocol), [MacTech on WWDC26 / Xcode 27](https://www.mactech.com/2026/06/08/apple-accelerates-app-development-with-new-intelligence-frameworks-and-advanced-tools/)
 - Community Logic Pro MCP (unofficial): [JaredSylviaArt/logic-pro-mcp](https://github.com/JaredSylviaArt/logic-pro-mcp), [rosasynthesiz/logic-pro-mcp](https://github.com/rosasynthesiz/logic-pro-mcp)
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

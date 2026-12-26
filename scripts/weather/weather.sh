@@ -8,7 +8,7 @@
 #   scripts/weather/weather.sh run <cmd...>   # start a command as rain (nice 15 + background)
 #
 # Only touches your own processes. Never kills anything. Patterns live in rain.list.
-# killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+# killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 set -uo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"

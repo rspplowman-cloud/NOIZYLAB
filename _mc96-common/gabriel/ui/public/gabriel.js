@@ -17,7 +17,7 @@ const GABRIEL = {
 
 // ── STANDING ORDERS ────────────────────────────────────────────
 const STANDING_ORDERS = [
-  'DAZEFLOW active — 2026-03-27 | RSP_001 session running',
+  'DAZEFLOW active — 2026-03-27 | RSP001 session running',
   'Chain: Robert → Claude → GABRIEL → world',
   'HEAVEN Worker: pending deploy → wrangler login required',
   'Voice Bridge: http://M2Ultra.local:8080 — awaiting keepalive',

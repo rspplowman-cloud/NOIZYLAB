@@ -1,6 +1,6 @@
 # NOIZYCONTACT
 
-The Worker that lets a cloud session (Claude, RSP_001) make contact with M2Ultra through LUCY,
+The Worker that lets a cloud session (Claude, RSP001) make contact with M2Ultra through LUCY,
 with **no inbound port on the Mac** and a **Rule Zero receipt** for every contact.
 
 - **HALT first.** Nothing reaches the Mac unless `$HALT_URL/status` says `{"halted":false}`.
@@ -9,7 +9,7 @@ with **no inbound port on the Mac** and a **Rule Zero receipt** for every contac
 First built Oct 25 2026 (chat "Lucy and Gabriel M2Ultra"), moved into the repo Oct 29 2026.
 
 ```
-Claude / RSP_001 ──POST /contact/M2Ultra──▶ noizy-contact Worker ──▶ Machine DO (M2Ultra)
+Claude / RSP001 ──POST /contact/M2Ultra──▶ noizy-contact Worker ──▶ Machine DO (M2Ultra)
                                                │                        ▲
                                                ▼                        │ outbound WebSocket
                                           D1 receipts             LUCY on M2Ultra (lucy_link.py)
@@ -20,7 +20,7 @@ Claude / RSP_001 ──POST /contact/M2Ultra──▶ noizy-contact Worker ─�
 ## Rules it follows
 
 - **One front door.** Deny by default: only the allowlisted actions are relayed.
-- **`asserted_by` is always an identifier** (RSP_001, CLAUDE, GABRIEL, LUCY, SHIRL, ENGR_KEITH, POPS, DREAM).
+- **`asserted_by` is always an identifier** (RSP001, CLAUDE, GABRIEL, LUCY, SHIRL, ENGR_KEITH, POPS, DREAM).
 - **Secrets never in code.** Worker secrets on Cloudflare; the Keychain on the Mac.
 - **Every contact ends in a receipt**, linked or not.
 - **v1 is read-only** on the Mac, plus `say` (a message into LUCY's inbox). Write actions come later, behind SHIRL's gate.
@@ -83,7 +83,7 @@ curl -s $CONTACT/health                                              # Worker up
 curl -s -H "Authorization: Bearer $TOKEN" $CONTACT/status/M2Ultra    # LUCY linked?
 
 curl -s -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
-  -d '{"action":"ping","asserted_by":"RSP_001"}' $CONTACT/contact/M2Ultra
+  -d '{"action":"ping","asserted_by":"RSP001"}' $CONTACT/contact/M2Ultra
 
 curl -s -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
   -d '{"action":"gabriel.health","asserted_by":"CLAUDE"}' $CONTACT/contact/M2Ultra
@@ -104,7 +104,7 @@ Status codes: 200 ok · 400 bad body · 401 bad token · 403 action not allowed 
 LUCY → Worker   {"type":"hello","machine":"M2Ultra","agent":"LUCY","version":"1.0.1"}
 Worker → LUCY   {"type":"welcome","ts":"…"}
 LUCY → Worker   {"type":"heartbeat","ts":"…"}                         every 30 s
-Worker → LUCY   {"type":"request","id":"…","action":"ping","args":{},"asserted_by":"RSP_001","ts":"…"}
+Worker → LUCY   {"type":"request","id":"…","action":"ping","args":{},"asserted_by":"RSP001","ts":"…"}
 LUCY → Worker   {"type":"reply","id":"…","ok":true,"result":{…}}      or {"ok":false,"error":"…"}
 ```
 
@@ -122,7 +122,7 @@ npx wrangler dev                                   # http://127.0.0.1:8787
 CONTACT_URL=ws://127.0.0.1:8787 MACHINE=M2Ultra MACHINE_TOKEN_M2ULTRA=devtoken \
   CONTACT_HOME=/tmp/noizy-contact /usr/bin/python3 m2ultra/lucy_link.py &
 curl -s -H "Authorization: Bearer devcontrol" \
-  -d '{"action":"ping","asserted_by":"RSP_001"}' http://127.0.0.1:8787/contact/M2Ultra
+  -d '{"action":"ping","asserted_by":"RSP001"}' http://127.0.0.1:8787/contact/M2Ultra
 ```
 
 `.dev.vars` for local runs (gitignored, never committed):

@@ -36,7 +36,7 @@
 >
 > Let's not just dream of the future — let's create it.
 >
-> — RSP_001
+> — RSP001
 
 ## The Honest Translation (what this means Gabriel actually does)
 
@@ -95,4 +95,4 @@ That is buildable. That is what we are building.
 
 ---
 
-_"Let's not just dream of the future — let's create it."_ — RSP_001
+_"Let's not just dream of the future — let's create it."_ — RSP001

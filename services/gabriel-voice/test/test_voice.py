@@ -36,18 +36,18 @@ class Voice(unittest.TestCase):
         return r.returncode, r.stdout + r.stderr
 
     def record(self):
-        code, out = self.intake("--apply", "--genesis", "--consent", "self:RSP_001:2026-11-11")
+        code, out = self.intake("--apply", "--genesis", "--consent", "self:RSP001:2026-11-11")
         self.assertEqual(code, 0, out)
 
     def test_speak_end_to_end_and_the_chain_holds_across_languages(self):
         from gabriel_voice import speak, engine, ledger
         self.record()
-        r = speak.speak("Good morning, RSP_001. HALT is clear.", engine.load("test"), self.takes)
+        r = speak.speak("Good morning, RSP001. HALT is clear.", engine.load("test"), self.takes)
         self.assertTrue(os.path.exists(r["path"])); self.assertEqual(r["reference_take"], "GABRIEL take 1.wav")
         entries = ledger.read()
         self.assertEqual([e["kind"] for e in entries], ["genesis", "asset", "asset", "use"])
         use = json.loads(entries[-1]["body"])
-        self.assertEqual((use["voice_owner"], use["consent_ref"], use["local_only"]), ("RSP_001", "self:RSP_001:2026-11-11", True))
+        self.assertEqual((use["voice_owner"], use["consent_ref"], use["local_only"]), ("RSP001", "self:RSP001:2026-11-11", True))
         self.assertNotIn("Good morning", entries[-1]["body"], "only the text's fingerprint is recorded")
         self.assertEqual(ledger.verify(entries), -1)
         code, out = self.intake()            # Node re-checks the whole chain, including the Python entry
@@ -76,8 +76,8 @@ class Voice(unittest.TestCase):
     def test_tampered_ledger_stops_everything(self):
         from gabriel_voice import speak, engine
         self.record()
-        p = os.path.join(self.ledger, "RSP_001.jsonl"); s = open(p).read()
-        open(p, "w").write(s.replace("self:RSP_001", "self:SOMEONE"))
+        p = os.path.join(self.ledger, "RSP001.jsonl"); s = open(p).read()
+        open(p, "w").write(s.replace("self:RSP001", "self:SOMEONE"))
         with self.assertRaisesRegex(speak.Refused, "broken"): speak.speak("hello", engine.load("test"), self.takes)
 
     def test_service_on_9799(self):
@@ -94,7 +94,7 @@ class Voice(unittest.TestCase):
             h = json.loads(urllib.request.urlopen(base + "/health", timeout=10).read())
             self.assertTrue(h["gabriel_clone_ready"]); self.assertEqual(h["halt"], "clear")
             s, b = post({"agent": "gabriel", "text": "The lightning decides. The rain carries."})
-            self.assertEqual((s, b["voice"]), (202, "RSP_001 clone"))
+            self.assertEqual((s, b["voice"]), (202, "RSP001 clone"))
             self.assertEqual(post({"agent": "nobody", "text": "x"})[0], 400)
             self.assertEqual(post({"agent": "gabriel", "text": "my recovery phrase is"})[0], 400)
             self.assertEqual(post({"agent": "gabriel", "text": "x"}, {"Sec-Fetch-Site": "cross-site"})[0], 403)
@@ -102,7 +102,7 @@ class Voice(unittest.TestCase):
                 last = json.loads(urllib.request.urlopen(base + "/health", timeout=10).read())["last"]
                 if last: break
                 time.sleep(0.1)
-            self.assertEqual(last["voice"], "RSP_001 clone", last)
+            self.assertEqual(last["voice"], "RSP001 clone", last)
             from gabriel_voice import ledger
             self.assertEqual(ledger.read()[-1]["kind"], "use")
         finally:

@@ -1,6 +1,6 @@
 # MOBILE CONTINUITY — GABRIEL ↔ LUCY spillover protocol
 
-> When RSP_001 is not at M2Ultra (Mac Studio M2 Ultra), LUCY is the mobile face — on iPhone and iPad. This file defines what spills over to LUCY, what stays with GABRIEL, and how the two hand off cleanly. Loaded into GABRIEL's system prompt so every turn knows whether the current surface can act or must spill.
+> When RSP001 is not at M2Ultra (Mac Studio M2 Ultra), LUCY is the mobile face — on iPhone and iPad. This file defines what spills over to LUCY, what stays with GABRIEL, and how the two hand off cleanly. Loaded into GABRIEL's system prompt so every turn knows whether the current surface can act or must spill.
 
 ## The two agents, the two surfaces
 
@@ -15,7 +15,7 @@ LUCY is already built (per CLAUDE.md: "BUILT · PWA + native SwiftUI app"). This
 
 **GABRIEL executes. LUCY relays.** Consent-touching work, D1 writes, deploys, and anything with production blast-radius always lands on GABRIEL at M2Ultra. LUCY's job on mobile is **inbox + outbox + memory-reader** — capture intent, surface status, never mutate production state directly.
 
-This asymmetry is deliberate. Mobile contexts are chaotic, thumb-prone, and RSP_001 is often moving. Fail-closed on mobile means: don't let a pocket-typed "revoke token 99" reach `noizy_ledger` without a confirmation path back through GABRIEL.
+This asymmetry is deliberate. Mobile contexts are chaotic, thumb-prone, and RSP001 is often moving. Fail-closed on mobile means: don't let a pocket-typed "revoke token 99" reach `noizy_ledger` without a confirmation path back through GABRIEL.
 
 ## What spills over to LUCY (mobile-appropriate)
 
@@ -81,7 +81,7 @@ LUCY is fail-closed by design. On mobile, she:
 
 LUCY on iPhone uses Moira (British voice per `feedback_lucy_british_voice` memory) as the interim TTS until the NOIZY custom voice ships. GABRIEL on M2Ultra uses Daniel.
 
-**iPhone voice talk (2026-11-11, RSP_001's decision):** on the hands-free Siri path (`services/talk`), GABRIEL and LUCY both speak in **Kate** (en-GB). Each shortcut opens by saying its name ("Gabriel here." / "Lucy here."), which replaces the voice change as the cue for who is talking. That path is read-only: no tools for either agent.
+**iPhone voice talk (2026-11-11, RSP001's decision):** on the hands-free Siri path (`services/talk`), GABRIEL and LUCY both speak in **Kate** (en-GB). Each shortcut opens by saying its name ("Gabriel here." / "Lucy here."), which replaces the voice change as the cue for who is talking. That path is read-only: no tools for either agent.
 
 Rob never hears Moira and Daniel in the same exchange unless a handoff is happening — that's a deliberate audio cue: _if the voice just changed, the surface just changed, and with it the authority level._
 

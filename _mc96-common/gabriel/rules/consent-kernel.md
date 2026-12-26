@@ -13,7 +13,7 @@ globs:
 
 > **Skill**: Run `.claude/skills/consent-audit/SKILL.md` before any deploy touching consent logic.
 
-## Never Clauses (RSP_001 — 9 total)
+## Never Clauses (RSP001 — 9 total)
 
 These are **immovable**. No code path may bypass, weaken, or reinterpret them.
 
@@ -58,7 +58,7 @@ The Covenant validator (inline in `src/index.js`) runs on every synth request:
 
 ## Kill Switch Protocol
 
-- RSP_001 can revoke ANY consent token instantly
+- RSP001 can revoke ANY consent token instantly
 - Revocation is immediate and permanent
 - All pending/future synthesis using that token fails
 - Revocation event logged to ledger with timestamp and reason

@@ -1,6 +1,6 @@
 # Claude's new tools (released 10 Nov 2026) and how NOIZY uses them
 
-For RSP_001. Checked 2026-11-12. Short lines, most important first.
+For RSP001. Checked 2026-11-12. Short lines, most important first.
 
 ## The four tools
 
@@ -18,7 +18,7 @@ For RSP_001. Checked 2026-11-12. Short lines, most important first.
 
 - **No secrets, no keys, no personal emails, no open-vulnerability details** on any page.
 - **Never-to-AI material stays out:** consent records, NOIZYKIDZ, family, the vault.
-- **Do not share a page** until the repos are private and RSP_001 says so.
+- **Do not share a page** until the repos are private and RSP001 says so.
 - Anyone who can open the Data page can read its two attached files. They hold only item names and counts.
 
 ## How each one stays true

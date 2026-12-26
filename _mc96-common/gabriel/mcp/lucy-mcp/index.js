@@ -3,7 +3,7 @@
 // LUCY reads GABRIEL's state (conversation cache, handoffs, watch list) and queues work for
 // GABRIEL. Queueing is the only write, append-only, and it executes nothing.
 // State: $GABRIEL_STATE_DIR (default ~/NOIZYLAB/gabriel-state), shared with gabriel-mcp.
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { readdirSync, readFileSync, appendFileSync, mkdirSync, existsSync, statSync } from "node:fs";
 import { join } from "node:path";

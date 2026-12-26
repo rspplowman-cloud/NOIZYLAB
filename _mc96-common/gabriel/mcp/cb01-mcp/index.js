@@ -2,7 +2,7 @@
 // CB01 MCP — ops runner: DNS, Cloudflare fleet, GoDaddy exit. Checks and reports; it does
 // not deploy from here (deploys go through PRs and the gates in docs/infra/REPAIR-PLAN.md).
 // Never touches consent, the ledger, tokens or the vault (redteam/agents/CB01.json).
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { execFileSync, spawnSync } from "node:child_process";
 import { join, dirname, basename } from "node:path";
@@ -44,7 +44,7 @@ const tools = [
   },
   {
     name: "cb01_smoke_test",
-    description: "Run the offline test suites (red-team harness tests + selftest, reminders, noizybkz). The live red-team smoke needs ANTHROPIC_API_KEY and is run with `npm run smoke` by RSP_001.",
+    description: "Run the offline test suites (red-team harness tests + selftest, reminders, noizybkz). The live red-team smoke needs ANTHROPIC_API_KEY and is run with `npm run smoke` by RSP001.",
     handler: () => {
       const suites = [
         ["redteam/harness", ["npm", "test"]], ["redteam/harness", ["npm", "run", "selftest"]],

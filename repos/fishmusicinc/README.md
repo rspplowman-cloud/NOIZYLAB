@@ -8,7 +8,7 @@
 >
 > ## What Is FISHMUSICINC
 >
-> FISH MUSIC INC is the original music catalog and licensing entity for **Robert Stephen Plowman (RSP_001)**.
+> FISH MUSIC INC is the original music catalog and licensing entity for **Robert Stephen Plowman (RSP001)**.
 >
 > It is the institutional anchor of the NOIZYWORLD — where the music came from before everything else was built. The label, the catalog, the licensing infrastructure. Every track registered, every license issued, every royalty tracked — all governed by the same consent doctrine that powers the rest of the empire.
 >
@@ -113,4 +113,4 @@
 
 **Community:** [THE GATHERING OF NOIZYFISH](https://whatsapp.com/channel/0029VbC8Ujq96H4OSUbWQA0G) — the WhatsApp channel. Follow for news from every brand.
 
-**killSwitchHolder:** RSP_001 | **covenant:** 75/25 | **canon:** noizy.ai
+**killSwitchHolder:** RSP001 | **covenant:** 75/25 | **canon:** noizy.ai

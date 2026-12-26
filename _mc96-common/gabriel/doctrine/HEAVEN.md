@@ -22,7 +22,7 @@
 
 Heaven owns:
 
-- **hvs_actors** — every human voice is registered here first. RSP_001 is actor #1.
+- **hvs_actors** — every human voice is registered here first. RSP001 is actor #1.
 - **hvs_never_clauses** — 9 immovable prohibitions. Burned into law.
 - **hvs_voice_dna** — encrypted spectral fingerprints. Consent-locked.
 - **hvs_descendants** — synthetic voice models. Every one traced to a consenting actor.
@@ -31,7 +31,7 @@ Heaven owns:
 - **hvs_licenses** + **hvs_licensees** — license registry with 75/25 split enforcement.
 - **hvs_rate_table** — 10 use categories with union-tier pricing.
 - **hvs_union_tiers** — 5 tiers (2% → 10%).
-- **hvs_estates** — EST-RSP-001 is the first. 100-year archival plan.
+- **hvs_estates** — EST-RSP001 is the first. 100-year archival plan.
 - **hvs_premis_events** — OAIS/PREMIS archival event log.
 - **noizy_ledger** — append-only, tamper-proof audit trail. **Never UPDATE. Never DELETE.**
 - **jurisdiction_rules** — per-territory legal gating (CIRA for .ca, GDPR for EU, etc.)
@@ -43,15 +43,15 @@ Heaven owns:
 | Database       | ID                                     | GABRIEL access                                                   |
 | -------------- | -------------------------------------- | ---------------------------------------------------------------- |
 | `agent-memory` | `b5b58cc9-1f37-4000-adc5-12f9e419662f` | **READ + WRITE** — GABRIEL's persistent memory store             |
-| `gabriel_db`   | `68ac0f08-c4ee-43ff-9480-366406d41b37` | **READ ONLY** — requires explicit RSP_001 approval for any write |
+| `gabriel_db`   | `68ac0f08-c4ee-43ff-9480-366406d41b37` | **READ ONLY** — requires explicit RSP001 approval for any write |
 
-> ⚠️ **Prior doc claims of `a31d68e2-f2d4-4203-a803-8039fdff31cb` as `gabriel_db` were stale.** Live D1 pull dated 2026-04-18 supersedes. If you find a wrangler.toml / .jsonc pointing at `a31d68e2…`, it's drift — flag to RSP_001, do not act on it.
+> ⚠️ **Prior doc claims of `a31d68e2-f2d4-4203-a803-8039fdff31cb` as `gabriel_db` were stale.** Live D1 pull dated 2026-04-18 supersedes. If you find a wrangler.toml / .jsonc pointing at `a31d68e2…`, it's drift — flag to RSP001, do not act on it.
 
 ## Data GABRIEL needs to flag (not touch)
 
-- `hvs_actors.email` for RSP_001 is currently `rsp@noizyfish.com` — **dead 550 bounce address**
+- `hvs_actors.email` for RSP001 is currently `rsp@noizyfish.com` — **dead 550 bounce address**
 - Correct value: `rsp@noizy.ai` (per `.claude/rules/contact.md` and `project_domain_empire` memory)
-- GABRIEL **must not** write this fix without explicit RSP_001 approval — gabriel_db is read-only by doctrine
+- GABRIEL **must not** write this fix without explicit RSP001 approval — gabriel_db is read-only by doctrine
 - Until approved: flag the gap at boot, propose the fix, wait for explicit "go"
 
 ## The 9 Never Clauses (enumerated — memorize)
@@ -161,7 +161,7 @@ noizy_ledger(id INTEGER PK AUTOINCREMENT, event_type, actor_id, payload_json, ts
 
 ## Kill Switch — the ultimate authority
 
-The Kill Switch is RSP_001's absolute veto:
+The Kill Switch is RSP001's absolute veto:
 
 - `POST /api/v1/consent-tokens/:id/revoke` — any token, any time, instant
 - **No override.** Not by lawyer. Not by court. Not by API grant. Not by emergency flag.

@@ -1,6 +1,6 @@
 # repos/: every NOIZY repo, brought home into NOIZYGIT-MASTER
 
-**Imported:** 2026-11-11, by Claude for Robert Stephen Plowman (RSP_001).
+**Imported:** 2026-11-11, by Claude for Robert Stephen Plowman (RSP001).
 **Rule:** no public repos anywhere. Once these folders are here, the source repos can be made private, then archived.
 
 | Folder | From | Files |

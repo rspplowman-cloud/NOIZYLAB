@@ -61,7 +61,7 @@ Routes: `noizy.ai/*` and `noizy.ai`
 5. **D1 database ID**: `a31d68e2-f2d4-4203-a803-8039fdff31cb` — verify in `wrangler.toml`
 6. **deploy.sh URL**: must point to `rsp-5f3.workers.dev` (not `rsplowman` or `noizylab`)
 7. **macOS BSD compatibility**: use `sed '$d'` not `head -n -1` in shell scripts
-8. **CLOUDFLARE LOGIN**: Super Administrator `rsp@noizy.ai`, break-glass Super Administrator `noizyworld@proton.me` (RSP_001, 2026-11-11). See `docs/identity/NOIZY-AI-SUPERADMIN-AND-COMMS-REBUILD.md`
+8. **CLOUDFLARE LOGIN**: Super Administrator `rsp@noizy.ai`, break-glass Super Administrator `noizyworld@proton.me` (RSP001, 2026-11-11). See `docs/identity/NOIZY-AI-SUPERADMIN-AND-COMMS-REBUILD.md`
 9. **Agent dispatch**: For complex deploys, use `gabriel-ops` skill to dispatch parallel agents
 
 > **Skills**: `noizy-deploy`, `consent-audit`, `empire-status` — use before every deploy.

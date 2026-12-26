@@ -1,6 +1,6 @@
 # NOIZY VAULT Spec
 
-**Owner:** Robert Stephen Plowman (RSP_001)
+**Owner:** Robert Stephen Plowman (RSP001)
 **Status:** Draft, for review by voice
 **Builds on:** `NOIZY-MAIL-AND-IDENTITY.md` (Rings 0–2) and `MAIL-HUB-SPEC.md`
 
@@ -15,7 +15,7 @@ NOIZY VAULT/
   00-CONTINUITY/        the master copy of the continuity page (a printed copy lives offline)
   10-CONSENT/           LEGAL HOLD: voice actor consent records, NOIZYVOX tokens (as exported records)
   20-AGREEMENTS/        LEGAL HOLD: artist agreements, licences, the 75/25 split terms
-  30-LEGAL/             incorporation, trademarks, estate (EST-RSP-001)
+  30-LEGAL/             incorporation, trademarks, estate (EST-RSP001)
   40-RECOVERY/          recovery *instructions*, never the recovery secrets themselves
   50-LICENSES/          Prune00 ScanCode reports and the GPL attribution trail
   90-INBOX/             files waiting to be filed
@@ -195,5 +195,5 @@ The page lives in `CONTINUITY-PAGE.md`. It is a fill-in template: print it, fill
 
 Two items need people outside the system:
 
-- **A trusted human** who agrees to the role, and a **lawyer** to turn it into a proper legal instrument, such as a power of attorney or digital executor, linked to EST-RSP-001.
+- **A trusted human** who agrees to the role, and a **lawyer** to turn it into a proper legal instrument, such as a power of attorney or digital executor, linked to EST-RSP001.
 - **Proton's own emergency-access features:** check whether your Proton plan offers a trusted-contact or emergency-access option, and if so set it up to match the page.

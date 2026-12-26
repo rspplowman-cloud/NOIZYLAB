@@ -16,7 +16,7 @@ Commercial libraries (bought from a maker, see library_finder.py) are left out a
 them again; add --include-commercial to upload them anyway.
 
 Consent material (names with consent, kidz, family, vault, voice-models) goes to its own "sealed" shared drive:
-only RSP_001 as a member. Every upload goes through cloud_rescue.sh, so it is encrypted (rclone crypt) before it
+only RSP001 as a member. Every upload goes through cloud_rescue.sh, so it is encrypted (rclone crypt) before it
 leaves M2Ultra, and Google's own AI features can never read it.
 
 Never touches the clicking drive (skip-volumes). Writes to ~/.noizy/workspace-plan/. Standard library only.
@@ -159,7 +159,7 @@ def markdown(p):
     for i, day in enumerate(p["days"], 1):
         L.append(f"- **Day {i}:** " + ", ".join(f"{x['drive']} ({gb(x['bytes'])})" for x in day))
     L += ["", "## Steps (Warp or Ghostty)", "",
-          "1. In admin.google.com, make each shared drive above. Sealed drives: RSP_001 is the only member.",
+          "1. In admin.google.com, make each shared drive above. Sealed drives: RSP001 is the only member.",
           "2. In Warp, run `rclone config`. For each drive, add a `drive` remote named like the crypt remote without the `c`",
           "   (for example `gw-samples`), and choose the shared drive when rclone asks \"Configure this as a Shared Drive?\".",
           "3. Add a `crypt` remote on top of it (the name in the table). The crypt password goes into Proton Pass.",

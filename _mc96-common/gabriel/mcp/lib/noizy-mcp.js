@@ -6,7 +6,7 @@
 //   - Secrets are never echoed: env checks report set/unset only.
 //   - Anything that writes calls haltClear() first and fails closed.
 //
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { Server } from "@modelcontextprotocol/sdk/server/index.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
@@ -109,6 +109,6 @@ export function statusOf(agent, role, toolNames, extra = {}) {
     uptime_min: Math.round((Date.now() - STARTED) / 60000),
     tools: toolNames,
     ...extra,
-    killSwitchHolder: "RSP_001", covenant: "75/25",
+    killSwitchHolder: "RSP001", covenant: "75/25",
   };
 }

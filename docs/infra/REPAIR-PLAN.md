@@ -1,6 +1,6 @@
 # M2Ultra repair plan: gates, evidence, manifest
 
-> Agreed by RSP_001, 2026-10-24. **Nothing is marked fixed without evidence:** a passing health check, a restore test, or a signed receipt.
+> Agreed by RSP001, 2026-10-24. **Nothing is marked fixed without evidence:** a passing health check, a restore test, or a signed receipt.
 
 ## Run order (read-only first)
 
@@ -59,7 +59,7 @@ Attach the three reports. **Leave out:** API keys, bearer and OAuth tokens, priv
 
 ```yaml
 schemaVersion: "1.0"
-owner: RSP_001
+owner: RSP001
 mode: staged_repair
 broken:      [{ id, evidence, severity, repair }]
 uncommitted: [{ repository, paths, recommendedCommit }]
@@ -68,4 +68,4 @@ atRisk:      [{ asset, reason, requiredBackup }]
 blocked:     [{ action, reason, unblockCondition }]
 ```
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

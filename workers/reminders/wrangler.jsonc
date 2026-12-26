@@ -1,7 +1,7 @@
 {
   // NOIZY Reminders bridge. Spec: docs/tasks/APPLE-REMINDERS-BRIDGE.md
   // Secrets (values live in VAULT-OPS, never in git):
-  //   npx wrangler secret put AGENT_KEY   # agents and RSP_001 add tasks
+  //   npx wrangler secret put AGENT_KEY   # agents and RSP001 add tasks
   //   npx wrangler secret put PHONE_KEY   # the iPhone Shortcut only
   // KV: npx wrangler kv namespace create TASKS_KV  → paste the id below.
   "name": "noizy-reminders",

@@ -78,6 +78,6 @@ Built from `_mc96-common/gabriel/doctrine/DREAMCHAMBER.md` (Layer 5, interaction
 
 - **Voice:** spoken input and output through the voice pipeline (`voice/`).
 - **Audio:** live audio routing to Logic Pro (the original DreamChamber audio MCP). Both need the Mac and the audio code from the drives.
-- **Ledger:** receipts are local. Mirroring them to `noizy_ledger` through HEAVEN needs RSP_001's approval (OC-2).
+- **Ledger:** receipts are local. Mirroring them to `noizy_ledger` through HEAVEN needs RSP001's approval (OC-2).
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

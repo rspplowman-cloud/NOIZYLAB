@@ -11,20 +11,20 @@ const S = "test-secret";
 const exp = Math.floor(Date.now() / 1000) + 60;
 
 test("a valid token verifies", async () => {
-  const t = await sign({ room: "jam1", peer: "RSP_001", exp }, S);
-  assert.deepEqual(await verify(t, S), { room: "jam1", peer: "RSP_001", exp });
+  const t = await sign({ room: "jam1", peer: "RSP001", exp }, S);
+  assert.deepEqual(await verify(t, S), { room: "jam1", peer: "RSP001", exp });
 });
 test("wrong secret is rejected", async () => {
-  const t = await sign({ room: "jam1", peer: "RSP_001", exp }, S);
+  const t = await sign({ room: "jam1", peer: "RSP001", exp }, S);
   assert.equal(await verify(t, "other"), null);
 });
 test("tampered payload is rejected", async () => {
-  const t = await sign({ room: "jam1", peer: "RSP_001", exp }, S);
+  const t = await sign({ room: "jam1", peer: "RSP001", exp }, S);
   const forged = (await sign({ room: "jam1", peer: "MALLORY", exp }, "x")).split(".")[0] + "." + t.split(".")[1];
   assert.equal(await verify(forged, S), null);
 });
 test("expired token is rejected", async () => {
-  const t = await sign({ room: "jam1", peer: "RSP_001", exp: 1 }, S);
+  const t = await sign({ room: "jam1", peer: "RSP001", exp: 1 }, S);
   assert.equal(await verify(t, S), null);
 });
 test("garbage is rejected", async () => {

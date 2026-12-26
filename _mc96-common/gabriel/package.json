@@ -30,7 +30,7 @@
   "engines": {
     "node": ">=20.0.0"
   },
-  "author": "Robert Stephen Plowman (RSP_001)",
+  "author": "Robert Stephen Plowman (RSP001)",
   "license": "UNLICENSED",
   "private": true
 }

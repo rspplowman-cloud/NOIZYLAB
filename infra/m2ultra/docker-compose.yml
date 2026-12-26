@@ -10,7 +10,7 @@
 # to start if any of them is missing, so nothing silently falls back to
 # `latest` or to an empty data folder.
 #
-# killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+# killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 name: noizy-m2ultra
 

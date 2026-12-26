@@ -8,7 +8,7 @@
 # .env check → LaunchAgent com.noizy.gabriel (24/7, restarts on crash) → health check on :9777.
 # Stops at the first failure. Never prints a key. Never touches anything outside this repo,
 # ~/Library/LaunchAgents/com.noizy.gabriel.plist and ~/NOIZYBEAST/logs.
-# killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+# killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 set -euo pipefail
 GABRIEL="$(cd "$(dirname "$0")/.." && pwd)"

@@ -15,7 +15,7 @@
 //   INFOMANIAK_AI_BASE_URL    Optional override of https://api.infomaniak.com/2/ai/<id>/openai/v1
 //   INFOMANIAK_MODEL          Optional default model (else the first from /models).
 //
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { serve, statusOf, isSet, haltClear } from "../lib/noizy-mcp.js";
 

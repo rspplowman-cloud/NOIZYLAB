@@ -82,7 +82,7 @@ test("webhooks need a key, the collection reset runs once, and no secret is writ
   for (const n of wfs.index.nodes.filter((n) => n.name.startsWith("Fresh collection"))) assert.equal(n.executeOnce, true);
 });
 
-test("morning brief: posts only to the webhooks RSP_001 set, and nothing when none is set", () => {
+test("morning brief: posts only to the webhooks RSP001 set, and nothing when none is set", () => {
   const b = { red: ["Nothing red."], waiting: ["Call the lab"], ship: "Record voice" };
   assert.equal(run(wfs.brief, "Format", [b], { Config: [{ SLACK_WEBHOOK: "", DISCORD_WEBHOOK: "" }] }).length, 0);
   const out = run(wfs.brief, "Format", [b], { Config: [{ SLACK_WEBHOOK: "https://hooks.slack.example/x", DISCORD_WEBHOOK: "https://discord.example/y" }] });

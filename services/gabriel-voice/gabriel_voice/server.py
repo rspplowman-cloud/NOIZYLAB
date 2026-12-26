@@ -1,7 +1,7 @@
 """The NOIZY voice service on 127.0.0.1:9799: the endpoint GABRIEL, the bosses, VoiceEngine
 and the voice MCP server already call (POST /speak {agent, text}).
 
-  GABRIEL      RSP_001's own cloned voice, when consented takes exist (speak.py: HALT, consent,
+  GABRIEL      RSP001's own cloned voice, when consented takes exist (speak.py: HALT, consent,
                local synthesis, ledger record). Otherwise his macOS voice, Jamie.
   other agents their macOS voices from voice/engine/VoiceEngine.ts (Serena, Fred, ...). No cloning.
 
@@ -43,7 +43,7 @@ def worker():
                 r = speak(text, state["engine"], TAKES)
                 if PLAY and shutil.which("afplay"):
                     subprocess.run(["afplay", r["path"]], check=False)
-                state["last"] = {"agent": agent, "voice": "RSP_001 clone", **r}
+                state["last"] = {"agent": agent, "voice": "RSP001 clone", **r}
             elif shutil.which("say"):
                 subprocess.run(["say", "-v", MAC_VOICES[agent], text], check=False)
                 state["last"] = {"agent": agent, "voice": MAC_VOICES[agent]}
@@ -101,7 +101,7 @@ class Handler(BaseHTTPRequestHandler):
             jobs.put_nowait((agent, text))
         except queue.Full:
             return self.send(429, {"error": "busy: too many lines waiting"})
-        voice = "RSP_001 clone" if agent == "gabriel" and clone_ready()[0] else MAC_VOICES[agent]
+        voice = "RSP001 clone" if agent == "gabriel" and clone_ready()[0] else MAC_VOICES[agent]
         self.send(202, {"accepted": True, "agent": agent, "voice": voice, "sample_rate": 48000})
 
 def main():

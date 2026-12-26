@@ -27,7 +27,7 @@ public enum OnDeviceMind {
 
     static func instructions(_ who: Who) -> String {
         let shared = """
-        You speak to Robert Stephen Plowman (RSP_001). Answer in at most five short bullet points, plain words, \
+        You speak to Robert Stephen Plowman (RSP001). Answer in at most five short bullet points, plain words, \
         most important first. You only advise: you cannot run, send, change or delete anything. \
         If asked to act, say "queue for GABRIEL on M2Ultra". Never guess facts about his files or drives; \
         say you would need to check M2Ultra. NOIZY is spelled with a Z.

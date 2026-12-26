@@ -8,7 +8,7 @@
 //    without it this part is skipped, not guessed).
 // Writes a report to stdout and, in GitHub Actions, to the job summary.
 // Exit 1 only when code names a model the API no longer lists (that breaks calls).
-// Nothing is upgraded here: upgrades go through a pull request that RSP_001 approves.
+// Nothing is upgraded here: upgrades go through a pull request that RSP001 approves.
 
 import { readFileSync, readdirSync, appendFileSync } from "node:fs";
 import { join, relative } from "node:path";
@@ -65,7 +65,7 @@ const gone = live ? retired([...used.keys()], live) : [];
 const icon = { current: "✅", minor: "🟡", major: "🔴", unknown: "❔" };
 const lines = [
   `# Anthropic watch — ${new Date().toISOString().slice(0, 10)}`, "",
-  "Read-only. Upgrades go through a pull request that RSP_001 approves.", "",
+  "Read-only. Upgrades go through a pull request that RSP001 approves.", "",
   "## SDK packages", "", "| | Package | Where | Declared | Latest |", "|---|---|---|---|---|",
   ...pkgRows.map((r) => `| ${icon[r.state]} | \`${r.name}\` | \`${r.where}\` | ${r.declared} | ${r.latest} |`), "",
   "## Models named in code", "", `Live list: ${liveNote}.`, "",

@@ -3,7 +3,7 @@
 // Layer 0 (DREAMCHAMBER.md): binds 127.0.0.1 only; reach it from iPad/iPhone through the
 // Cloudflare Tunnel with Access in front. Every route except /health needs
 // `Authorization: Bearer $DREAMCHAMBER_TOKEN`, and the server refuses to start without one.
-// killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+// killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 import { createServer } from "node:http";
 import { timingSafeEqual } from "node:crypto";

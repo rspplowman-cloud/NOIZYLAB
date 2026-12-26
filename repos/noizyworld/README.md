@@ -19,7 +19,7 @@ ownership to any platform, label, or intermediary.
 |---|---|
 | Sovereignty | No brand surrenders ownership to any outside platform |
 | 75/25 Covenant | Artists receive 75% of every revenue event, always |
-| Kill Switch | RSP_001 holds final authority on every system decision |
+| Kill Switch | RSP001 holds final authority on every system decision |
 | Anti-Deepfake | Voice and likeness are never synthesized without consent |
 | 10-Year Horizon | Build infrastructure that outlasts any single trend cycle |
 
@@ -56,4 +56,4 @@ ownership to any platform, label, or intermediary.
 
 ---
 
-**killSwitchHolder:** RSP_001 | **covenant:** 75/25 | **horizon:** 10 years | **canon:** noizy.ai
+**killSwitchHolder:** RSP001 | **covenant:** 75/25 | **horizon:** 10 years | **canon:** noizy.ai

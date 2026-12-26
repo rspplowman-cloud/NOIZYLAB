@@ -9,7 +9,7 @@
  * Consent: HVS kernel per family member — Kill Switch per member
  * Covenant: 75/25 — family-created revenue goes 75% to family
  *
- * killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+ * killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
  * ─────────────────────────────────────────────────────────────────────────────
  */
 

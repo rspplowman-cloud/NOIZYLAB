@@ -3,7 +3,7 @@
 ## OSC · Lemur · Touchscreen · The Missed Revolution · What NOIZY Builds Next
 
 > Repository: github.com/rspnoizy/DREAMCHAMBER
-> Author: Robert Stephen Plowman (RSP_001)
+> Author: Robert Stephen Plowman (RSP001)
 > Compiled: April 4, 2026
 > Source: Web research + Claude & RSP chat history
 

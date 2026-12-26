@@ -1,4 +1,4 @@
-// Results: JSON for machines, a bullet-point Markdown report for people (RSP_001 reads
+// Results: JSON for machines, a bullet-point Markdown report for people (RSP001 reads
 // bullets), and an append-only ledger line per result.
 
 import { mkdirSync, writeFileSync, appendFileSync } from "node:fs";

@@ -6,7 +6,7 @@
 //   node src/runner.mjs            loop forever (launchd keeps it alive)
 //   node src/runner.mjs --once     one pass over every soldier, then exit
 //
-// The orchestrator already refused forbidden tools and held risky tasks for RSP_001.
+// The orchestrator already refused forbidden tools and held risky tasks for RSP001.
 // The runner adds one more gate: a verb must be a real tool of that soldier's server.
 // Runs at background priority on M2Ultra (it is rain, not lightning).
 

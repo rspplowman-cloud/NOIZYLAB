@@ -1,6 +1,6 @@
 # MANIFESTO — NOIZY.ai
 
-> Ratified 2026-04-19 by RSP_001.
+> Ratified 2026-04-19 by RSP001.
 > Companion docs: [`MISSION.md`](./MISSION.md) (technical doctrine) · [`MISSION_CANON.md`](./MISSION_CANON.md) (line library)
 >
 > This file is the movement voice of NOIZY.ai. Stage-readable. Website-ready. Read it aloud.
@@ -74,7 +74,7 @@ We are flooding the world with new art, protected so completely that extraction 
 
 ## Closing lines (carved-in-stone options)
 
-Pick one. The repo treats the first as default until RSP_001 chooses otherwise.
+Pick one. The repo treats the first as default until RSP001 chooses otherwise.
 
 1. **Every creative person deserves their own NOIZY.ai. By 2056, every one will have one.** ← default
 2. **The future is unwritten. We are going to write it — with you, with consent, and forever.**
@@ -84,11 +84,11 @@ Pick one. The repo treats the first as default until RSP_001 chooses otherwise.
 
 ## Rules for using this manifesto
 
-- **Never edit without RSP_001 approval.** This file is doctrine, not copy.
+- **Never edit without RSP001 approval.** This file is doctrine, not copy.
 - **Quote whole paragraphs, not fragments.** The rhythm is load-bearing.
 - **Do not translate into corporate language.** If a deck reviewer asks you to soften "greedy interests" or "punk rockers," the answer is no.
 - **The one line outranks everything else in this file.** If a closing line, a hero line, or an edit contradicts _"Every creative person deserves their own NOIZY.ai,"_ the one line wins.
 
 ---
 
-_Authority: Robert Stephen Plowman (RSP_001) · Ratified 2026-04-19 · Jurisdiction: Canada_
+_Authority: Robert Stephen Plowman (RSP001) · Ratified 2026-04-19 · Jurisdiction: Canada_

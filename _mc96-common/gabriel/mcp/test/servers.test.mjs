@@ -37,7 +37,7 @@ test("engr-keith-mcp: schema check, endpoint map, architecture, migration plan",
     const arch = (await call("engr_keith_architecture")).json;
     assert.ok(arch.mcp_servers.some((p) => p.includes("dream-mcp")));
     const plan = (await call("engr_keith_migration_plan")).json;
-    assert.ok(plan[0].steps.some((s) => s.includes("RSP_001 approval")));
+    assert.ok(plan[0].steps.some((s) => s.includes("RSP001 approval")));
   } finally { await client.close(); }
 });
 
@@ -100,7 +100,7 @@ test("family-mcp: never invents POPS quotes; quotes recorded lines; logs wins", 
   } finally { await f.client.close(); }
   writeFileSync(join(dir, "pops-lines.txt"), "A recorded line.\n");
   f = await open("family-mcp", { FAMILY_DIR: dir });
-  try { assert.deepEqual((await f.call("family_pops_wisdom")).json, { from: "POPS (recorded by RSP_001)", line: "A recorded line." }); }
+  try { assert.deepEqual((await f.call("family_pops_wisdom")).json, { from: "POPS (recorded by RSP001)", line: "A recorded line." }); }
   finally { await f.client.close(); }
 });
 
@@ -260,7 +260,7 @@ test("knowledge: GABRIEL and LUCY search, read and map the same NOIZY documents;
       assert.ok(map.some((d) => d.path.startsWith("repos/the-old-guard/")), "curated imports are in");
       assert.equal((await call(`${p}_knowledge_read`, { path: "repos/noizylab-io/LEGACY-EKKOS-CLAUDE.md" })).error, true);
       const doc = (await call(`${p}_knowledge_read`, { path: "CLAUDE.md" })).json;
-      assert.match(doc.text, /RSP_001/);
+      assert.match(doc.text, /RSP001/);
       assert.equal((await call(`${p}_knowledge_read`, { path: "../../../../../etc/passwd" })).error, true);
       assert.equal((await call(`${p}_knowledge_read`, { path: "_mc96-common/gabriel/.env.example" })).error, true, "only Markdown documents");
     } finally { await client.close(); }

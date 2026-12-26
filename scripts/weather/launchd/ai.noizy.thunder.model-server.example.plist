@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!-- THUNDER template: a local model server that answers RSP_001 live (voice replies, DreamChamber).
+<!-- THUNDER template: a local model server that answers RSP001 live (voice replies, DreamChamber).
      It stays at normal priority so replies are fast. Do NOT set ProcessType Background here:
      that moves inference to the efficiency cores and makes every answer slow.
      Batch work on the same models (indexing, embeddings) runs separately, as rain. -->

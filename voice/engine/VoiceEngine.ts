@@ -6,7 +6,7 @@
  * Produces: spoken responses through Jamie Premium en-GB on M2Ultra.local
  *
  * Doctrine: Consent as executable code. Voice DNA is non-transferable.
- * killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+ * killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
@@ -31,7 +31,7 @@ export interface VoiceRequest {
   persona?: VoicePersona;
   sampleRate?: number; // default: 48000
   bitDepth?: number; // default: 32
-  frequencyHz?: number; // default: 396 (liberation frequency — RSP_001 standard)
+  frequencyHz?: number; // default: 396 (liberation frequency — RSP001 standard)
   priority?: "normal" | "urgent" | "background";
 }
 

@@ -1,6 +1,6 @@
 # _mc96-common/gabriel
 
-**Source of truth:** `NOIZYANTHROPIC` monorepo on M2Ultra.local, maintained by RSP_001.
+**Source of truth:** `NOIZYANTHROPIC` monorepo on M2Ultra.local, maintained by RSP001.
 **Synced:** 2026-04-20T17:47:36Z via `ops/gabriel-to-all-brands.sh`.
 **One for all, all for one** — this payload appears identically in every RSPNOIZY brand repo so any brand can pull shared Gabriel doctrine + source + UI + agents + skills + rules without cross-repo dependencies.
 
@@ -18,4 +18,4 @@
 - `rules/` — 4 canonical rules (agents, consent-kernel, voice-pipeline, deployment)
 
 ## Doctrine
-RSP_001 · rsp@noizy.ai · 75/25 royalty · Never Clauses immovable · 396 Hz.
+RSP001 · rsp@noizy.ai · 75/25 royalty · Never Clauses immovable · 396 Hz.

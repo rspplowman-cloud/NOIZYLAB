@@ -1,6 +1,6 @@
 # Infomaniak AI: Swiss-hosted models for NOIZY
 
-**Owner:** Robert Stephen Plowman (RSP_001)
+**Owner:** Robert Stephen Plowman (RSP001)
 **Checked:** 2026-11-11, from web search. Infomaniak's own pages and third-party listings; nothing here is an independent audit.
 
 ## What Infomaniak offers
@@ -39,7 +39,7 @@ Rules it enforces:
 2. **Never-to-AI material is refused** before anything leaves the machine.
 3. **The token is never shown.**
 
-## Steps for RSP_001
+## Steps for RSP001
 
 1. Sign in to the Infomaniak Manager.
 2. Order or open **AI Tools**. Note its **product ID**.
@@ -50,4 +50,4 @@ Rules it enforces:
 
 The endpoint used is `https://api.infomaniak.com/2/ai/<product id>/openai/v1` (from a 2026 developer guide). If Infomaniak's docs show a different one, set `INFOMANIAK_AI_BASE_URL`.
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

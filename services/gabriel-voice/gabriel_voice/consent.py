@@ -2,7 +2,7 @@
 
 A reference take may be used only if:
   1. it is recorded in the ledger as an original voice recording,
-  2. its voice owner is the voice being made (RSP_001 for GABRIEL),
+  2. its voice owner is the voice being made (RSP001 for GABRIEL),
   3. it carries a consent reference,
   4. its fingerprint still matches the file (the original is unchanged),
   5. it has a transcript next to it (<take>.txt), which voice cloning needs.
@@ -21,7 +21,7 @@ def sha256(path):
             h.update(b)
     return h.hexdigest()
 
-def consented_takes(takes_dir, owner="RSP_001", catalog="RSP_001", purpose="GABRIEL source voice"):
+def consented_takes(takes_dir, owner="RSP001", catalog="RSP001", purpose="GABRIEL source voice"):
     entries = ledger.read(catalog)
     if not entries:
         raise ConsentError("no ledger: record the takes with the voice intake first")

@@ -2,7 +2,7 @@
 
 The fish was here first.
 
-Music Catalog and Licensing for Robert Plowman (RSP_001).
+Music Catalog and Licensing for Robert Plowman (RSP001).
 Part of NOIZYWORLD. Canonical code in NOIZYGIT-MASTER (private).
 
 ## Four Sacred Invariants
@@ -23,7 +23,7 @@ NC_POLITICAL | NC_SEXUAL | NC_WEAPONS | NC_DECEPTION | NC_HATE | NC_TRANSFER | N
 - D1 DB: fishmusicinc-db (6d568a02-7301-45ad-8254-33cfe09ae1ea)
 - Consent Kernel: HEAVEN Worker
 
-killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 
 ## Community
 [THE GATHERING OF NOIZYFISH](https://whatsapp.com/channel/0029VbC8Ujq96H4OSUbWQA0G) — the WhatsApp channel. Follow for news from every brand.

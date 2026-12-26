@@ -11,9 +11,9 @@
 | 5 | Lisbon Lux Records | Montréal | Label, management and publishing under one roof |
 
 **Before sending:** find one named person at each label (their own contact page). Write to a person, not "info@".
-RSP_001 sends these himself. Nothing is sent by an agent.
+RSP001 sends these himself. Nothing is sent by an agent.
 
-## The invitation (draft, RSP_001's voice, to edit)
+## The invitation (draft, RSP001's voice, to edit)
 
 > Subject: An invitation from one Canadian indie to another
 >
@@ -36,7 +36,7 @@ RSP_001 sends these himself. Nothing is sent by an agent.
 > Robert Stephen Plowman
 > NOIZY · Fish Music Inc.
 
-**Honest notes for RSP_001**
+**Honest notes for RSP001**
 - The shared pressing pool, grant calendar and royalty tools are **plans**, not live. The letter only promises a call
   and the principles. Keep it that way until the tools exist.
 - Check Canada's anti-spam law (CASL): a first business-to-business message is allowed when it is relevant to the

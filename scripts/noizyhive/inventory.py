@@ -14,7 +14,7 @@ Writes to ~/NOIZYBEAST/inventory/<timestamp>/:
     summary.md       sizes per top folder, file types, empty folders,
                      broken links, duplicate space that could be freed
 
-killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai
+killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai
 """
 import csv, hashlib, os, sys, time
 from concurrent.futures import ThreadPoolExecutor

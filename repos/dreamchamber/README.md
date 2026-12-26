@@ -77,7 +77,7 @@
 > >> |---|---|---|
 > >> | 1 | **75/25 Royalty Split** | Creators keep 75¢ of every dollar. Founding Actors get 85%. Always. |
 > >> | 2 | **Consent Required** | No voice, likeness, or synthesis without explicit, recorded, revocable consent. |
-> >> | 3 | **Revocation is Sacred** | RSP_001 can revoke any consent token at any time. Kill Switch is instant. |
+> >> | 3 | **Revocation is Sacred** | RSP001 can revoke any consent token at any time. Kill Switch is instant. |
 > >> | 4 | **Compensation is Automatic** | No invoices, no net-90. When a creator earns, they get paid. |
 > >>
 > >> ---
@@ -136,4 +136,4 @@
 
 **Community:** [THE GATHERING OF NOIZYFISH](https://whatsapp.com/channel/0029VbC8Ujq96H4OSUbWQA0G) — the WhatsApp channel. Follow for news from every brand.
 
-**killSwitchHolder:** RSP_001 | **covenant:** 75/25 | **canon:** noizy.ai
+**killSwitchHolder:** RSP001 | **covenant:** 75/25 | **canon:** noizy.ai

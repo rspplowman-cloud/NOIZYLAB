@@ -5,7 +5,7 @@
 //   POST /tasks                AGENT_KEY  add a task {title, notes?, due?, list?, priority?, from}
 //   GET  /tasks/pending        PHONE_KEY  tasks not yet on the phone
 //   POST /tasks/delivered      PHONE_KEY  {ids:[...]} the Shortcut added these to Reminders
-//   POST /tasks/done           PHONE_KEY  {ids:[...]} RSP_001 ticked these off in Reminders
+//   POST /tasks/done           PHONE_KEY  {ids:[...]} RSP001 ticked these off in Reminders
 //   GET  /tasks                PHONE_KEY  everything still open (for a summary)
 //
 // Rules: tasks are text for a person. Nothing here runs a task. Agents can add, never

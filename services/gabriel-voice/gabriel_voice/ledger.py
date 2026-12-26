@@ -22,10 +22,10 @@ def canonical(v):
 def entry_hash(e):
     return hashlib.sha256("|".join([e["catalog"], str(e["seq"]), e["kind"], e["prev_hash"], e["body"]]).encode()).hexdigest()
 
-def ledger_path(catalog="RSP_001"):
+def ledger_path(catalog="RSP001"):
     return Path(os.environ.get("NOIZY_LEDGER_DIR", Path.home() / ".noizy" / "ledger")) / f"{catalog}.jsonl"
 
-def read(catalog="RSP_001"):
+def read(catalog="RSP001"):
     p = ledger_path(catalog)
     return [json.loads(l) for l in p.read_text().splitlines() if l.strip()] if p.exists() else []
 

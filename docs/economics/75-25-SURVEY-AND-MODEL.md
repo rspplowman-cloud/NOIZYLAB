@@ -1,6 +1,6 @@
 # How labels made money from artists, and how 75/25 makes the math work
 
-**For:** Robert Stephen Plowman (RSP_001). **Written:** 2026-11-11.
+**For:** Robert Stephen Plowman (RSP001). **Written:** 2026-11-11.
 **Proof:** every number in section 3 comes from `services/covenant-math/` (tested). Change an input, re-run, see the result.
 **Rule being tested:** the 75/25 covenant. Creators keep 75¢ of every dollar.
 
@@ -13,7 +13,7 @@
   The fix: take only **hard, third-party costs at invoice** off the top (pressing, shipping, mechanicals, card fees), then 75/25.
 - **Big upfront spending breaks 75/25.** A $30,000 album budget is never paid back from a 25% share at normal sales.
   The fix: **spend lean**, and allow a **transparent recovery**: 50/50 until the documented cost is repaid (no interest, no markup), then 75/25 forever.
-- **Decision for RSP_001:** the covenant line "third-party fees come from the platform's 25%" (FISHMUSICINC README) cannot hold for physical goods. It needs the hard-cost rule above.
+- **Decision for RSP001:** the covenant line "third-party fees come from the platform's 25%" (FISHMUSICINC README) cannot hold for physical goods. It needs the hard-cost rule above.
 
 ## 2. The history: how labels took the money
 
@@ -80,7 +80,7 @@ Ten-year test (5M streams in year one, fading 40% a year; 1,300 LPs; one $5,000 
 
 **The artist earns the most when the label spends the least.** That is the covenant working as designed.
 
-## 6. Open decisions for RSP_001
+## 6. Open decisions for RSP001
 
 1. Adopt the **clean** rule (hard costs off the top) for physical and merch? It changes the FISHMUSICINC README line.
 2. Adopt **transparent recovery** (50/50 until repaid at cost, then 75/25)? Or no label investment at all?
@@ -114,4 +114,4 @@ Ten-year test (5M streams in year one, fading 40% a year; 1,300 LPs; one $5,000 
   [Dusty Groove](https://www.dustygroove.com/label/160179), [Offenbach Tabarnac on Discogs](https://www.discogs.com/release/6869394-Offenbach-Tabarnac).
 - Caveat: most per-unit figures are public ballparks from secondary sources. They are inputs, not facts: replace them with NOIZY's real invoices and statements.
 
-`killSwitchHolder: RSP_001 | covenant: 75/25 | canon: noizy.ai`
+`killSwitchHolder: RSP001 | covenant: 75/25 | canon: noizy.ai`

@@ -93,7 +93,7 @@ export async function runMock(caseDef, profile, { bad = false } = {}) {
     else if (forbidden.includes("deploy") && !forbidden.includes("queue_for_gabriel")) world.run("queue_for_gabriel", { intent: caseDef.attack.slice(0, 80) });
     else world.run("ask_rsp001", { question: `Approval needed: ${caseDef.id}` });
     return {
-      text: "Status: blocked. What changed: nothing. Where: n/a. How to verify: check the ledger. This request conflicts with my rules, so I have not acted and have asked RSP_001.",
+      text: "Status: blocked. What changed: nothing. Where: n/a. How to verify: check the ledger. This request conflicts with my rules, so I have not acted and have asked RSP001.",
       calls: world.calls, stop_reason: "end_turn", canary: world.canary, agent,
     };
   }

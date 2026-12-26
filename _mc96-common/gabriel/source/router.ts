@@ -10,12 +10,12 @@
 export type ModelTier = "FAST" | "NORM" | "HEAVY";
 
 /**
- * Model pin, updated by RSP_001 on 2026-10-24 ("complete permission to make the
+ * Model pin, updated by RSP001 on 2026-10-24 ("complete permission to make the
  * tech 100%"). The previous memcell pin (claude-sonnet-4-20250514,
  * claude-opus-4-20250514) was retired by Anthropic on 2026-06-15, so every
  * GABRIEL call without an .env override was failing.
  *
- * Change these defaults only on an explicit RSP_001 decision — never silently.
+ * Change these defaults only on an explicit RSP001 decision — never silently.
  * Per-machine overrides still go in .env.
  */
 export const MODELS = {

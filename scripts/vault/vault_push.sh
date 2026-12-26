@@ -70,4 +70,4 @@ fi
 command -v "$CLI" >/dev/null || { echo "✗ Proton Drive CLI not found ($CLI). Install it from proton.me and run: $CLI auth login" >&2; exit 1; }
 "$CLI" filesystem upload --conflict-strategy skip "${FILES[@]}" "$DEST"
 echo "• Uploaded ${#FILES[@]} file(s) to $DEST"
-[ "$HOLD" -eq 0 ] || echo "• Next: record the fingerprints above in the HEAVEN ledger (SHIRL proposes, RSP_001 approves)."
+[ "$HOLD" -eq 0 ] || echo "• Next: record the fingerprints above in the HEAVEN ledger (SHIRL proposes, RSP001 approves)."
