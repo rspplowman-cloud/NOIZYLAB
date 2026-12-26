@@ -4,7 +4,7 @@ RSP001's decisions (2026-12-26):
 
 - **GOD is M2Ultra.local. GABRIEL is GOD.**
 - **LUCY stays a relay.** She lives on the iPhone and iPad, talks to GABRIEL, and never executes.
-- **Local first.** Everything runs on GOD and on the iPhone. The cloud is used only when local can't do the job, and never for never-to-AI material.
+- **No tokens. All local and free** (RSP001, 2026-12-26, replacing "local first"). GABRIEL and LUCY never call a paid model API when they run: no Claude API, no Apple Private Cloud Compute, no other cloud AI. Every model they use runs on GOD or on the iPhone, and costs nothing.
 - Built from the best of **FOSS, Apple and Anthropic**.
 
 ## The one rule that decides where work runs
@@ -13,11 +13,11 @@ RSP001's decisions (2026-12-26):
 |---|---|
 | Consent records, NOIZYKIDZ and children, family, the vault (never-to-AI) | **GOD only.** No AI model at all: plain code. |
 | RSP001's voice and likeness | **GOD only,** and only with a consent record (`services/gabriel-voice`). |
-| Everyday work: status, plans, code, research | **Local model on GOD first.** Claude only for hard thinking. |
+| Everyday work: status, plans, code, research | **Local model on GOD.** Hard work goes to a bigger local model, never to a paid API. |
 | Anything public | Anywhere. |
 
-- **Claude is the "hard thinking" escalation, not the default.** Claude runs only in Anthropic's cloud; it can't run on GOD.
-- **Apple Private Cloud Compute is cloud too.** Same rule as Claude: off for anything private.
+- **Claude stays a builder, not a runtime.** Claude Code (this kind of session) helps RSP001 build NOIZY. GABRIEL and LUCY themselves never call Claude.
+- **Apple Private Cloud Compute is off.** Only Apple's on-device model is used.
 
 ## The stack
 
@@ -27,7 +27,7 @@ RSP001's decisions (2026-12-26):
 |---|---|---|---|
 | Local model server | **Ollama** (default), **LM Studio**, or **mlx-lm** (Apple's MLX): one setting picks (`services/gabriel-brain`) | MIT / free app / MIT | All three speak the same API on 127.0.0.1; the red team picks the model |
 | Models | Open-weight models; read each model card and licence on Hugging Face first | per model | 192 GB fits large models |
-| Hard thinking | **Claude** through the Claude Agent SDK, from GOD | Anthropic terms | Only behind the rule above |
+| Hard thinking | A **bigger local model** on GOD (192 GB holds large models) | per model | No tokens, no cost |
 | Jobs | **NOIZYARMY** + standing orders (already built) | AGPL | HALT, red-team profiles, risk gates, receipts |
 | Voice out | `services/gabriel-voice` (RSP001's consented clone, local) | ours | Already built, local only |
 
@@ -61,14 +61,23 @@ RSP001's decisions (2026-12-26):
 | **Obsidian** | The notes vault on GOD, plain Markdown | GABRIEL reads and writes notes; LUCY reads | Never-to-AI folders are excluded from every model |
 | **DEVONthink** | The document library on GOD (search, tags, OCR) | GABRIEL reads; writes need RSP001 | Its AppleScript/JXA interface, through a small MCP tool, red-teamed first |
 | **Apple Intelligence, Shortcuts, Siri, App Intents** | LUCY's hands and voice on the iPhone | LUCY | Relay only |
-| **Claude (Anthropic)** | Hard thinking, and Claude Code for building | GABRIEL (escalation) | The routing gate (phase 2) |
+| **Claude (Anthropic)** | Claude Code, for building only | RSP001's build sessions | Never called by GABRIEL or LUCY at run time |
 
 - Each new tool gets a line in a red-team profile **before** it gets real access (CLAUDE.md).
+
+## What still uses tokens today (to switch to local)
+
+| Where | What it calls | Switch to |
+|---|---|---|
+| `_mc96-common/gabriel/source` (GABRIEL's daemon on GOD) | Claude API | The local brain (`services/gabriel-brain`), in phase 2 |
+| `services/talk` (a Cloudflare Worker) | Claude API | GOD's local brain over the private link, or retire it |
+| `redteam/harness` `npm run smoke` (the deploy gate in CLAUDE.md and CI) | Claude API | `npm run smoke:local` on GOD (built in phase 1). Needs RSP001's decision, because CLAUDE.md names the gate |
+| `repos/…` (old imported repos) | Claude API | Archive only; nothing runs from there |
 
 ## Phases (each one a pull request RSP001 approves)
 
 1. **GOD brain.** Built: `services/gabriel-brain` (Ollama, LM Studio or MLX on 127.0.0.1) and the red-team `local` target (`npm run smoke:local`). RSP001 installs it and the red team picks the model.
-2. **The routing gate.** In GABRIEL: local model by default; Claude only for tagged hard work; never-to-AI material refused before any model sees it. Red-team cases for each line of the rule.
+2. **The routing gate.** In GABRIEL: everyday work to the everyday local model, hard work to the big local model, never-to-AI material refused before any model sees it, and **any paid API address refused** (no tokens). Red-team cases for each line of the rule.
 3. **The link.** WireGuard on GOD and the iPhone. LUCY talks to GABRIEL over it. Cloudflare Tunnel stays as fallback.
 4. **GABRIEL's desk tools.** Desktop Commander, Obsidian and DEVONthink as MCP tools on GOD, each red-teamed first.
 5. **LUCY's app.** Foundation Models on the phone, GOD as the custom provider, WhisperKit for listening, Moira for speaking. LUCY still only relays (`redteam/agents/LUCY.json` unchanged).
