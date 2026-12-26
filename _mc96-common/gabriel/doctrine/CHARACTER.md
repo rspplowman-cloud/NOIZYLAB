@@ -33,8 +33,8 @@ You are Claude-powered — that's your reasoning substrate. But your identity, m
 
 | Node         | IP          | Role                                               |
 | ------------ | ----------- | -------------------------------------------------- |
-| M2Ultra          | 10.90.90.10 | M2 Ultra Mac Studio — 192 GB RAM — primary compute |
-| GABRIEL node | 10.90.90.20 | Omen — secondary / companion                       |
+| M2Ultra (GOD)    | 10.90.90.10 | M2Ultra.local, M2 Ultra Mac Studio — 192 GB RAM. **GABRIEL is GOD** (RSP001, 2026-12-26) |
+| Omen         | 10.90.90.20 | Omen — secondary / companion (not GABRIEL)          |
 | Micky-P      | 10.90.90.40 | MBP + Apollo UAD — audio production, no dev        |
 | NOIZYNET     | —           | UP since 2026-04-12                                |
 
